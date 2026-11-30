@@ -1,3 +1,4 @@
+import { readLibraryWorldSources } from './library-world-sources.mjs'
 import { describe, it, expect } from 'vitest'
 // The same gate the revision scripts use, so the rule and the fixes cannot drift apart.
 import { readerTexts, sortKeys, firstSeen } from '../scripts/lib/reader-gate.mjs'
@@ -22,9 +23,7 @@ import { readerTexts, sortKeys, firstSeen } from '../scripts/lib/reader-gate.mjs
  * secret — the Count of Monte Cristo — and is not held to it.
  */
 
-const worldFiles = import.meta.glob('../library/*.pwk', {
-  eager: true, query: '?raw', import: 'default',
-}) as Record<string, string>
+const worldFiles = readLibraryWorldSources()
 const catalogue = JSON.parse(
   (import.meta.glob('../library/index.json', { eager: true, query: '?raw', import: 'default' }) as Record<string, string>)['../library/index.json'],
 ) as { entries: Array<{ data: string; title: string }> }
@@ -53,6 +52,37 @@ const books = Object.entries(worldFiles).map(([path, text]) => {
 })
 
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+
+const maloryContextualNames: Record<string, readonly string[]> = {
+  // Book VII names Arnold’s brother Gauter of Cornwall. Gaunter belongs to a different family.
+  'Gaunter/Gauter': [
+    'morte-relationship-arnold-gauter-cornwall.description',
+    'morte-book-7-chapter-28-source-3.title',
+    'morte-book-7-chapter-26-source-10-morte-character-arnold-cornwall.statusNotes',
+    'morte-book-7-chapter-28-source-3-morte-character-gauter-cornwall.statusNotes',
+  ],
+  // The Book IX references belong to Pellounes’s son, Persides of Bloise.
+  'Persides in the Corbin adventures/Persides': [
+    'morte-relationship-pellounes-persides-bloise.description',
+    'morte-book-9-chapter-26-source-6.title',
+    'morte-book-9-chapter-26-source-7.title',
+    'morte-book-9-chapter-27-source-4.title',
+    'morte-book-9-chapter-29-source-3.title',
+    'morte-book-9-chapter-26-source-6-morte-character-pellounes-persides-return-messenger.statusNotes',
+    'morte-book-9-chapter-27-source-morte-character-tristram.statusNotes',
+    'morte-book-9-chapter-27-source-2-morte-character-tristram.statusNotes',
+    'morte-book-9-chapter-27-source-3-morte-character-palamides.statusNotes',
+    'morte-book-9-chapter-27-source-3-morte-character-tristram.statusNotes',
+    'morte-book-9-chapter-29-source-2-morte-character-tristram.statusNotes',
+    'morte-book-9-chapter-31-source-13-morte-character-gouvernail.statusNotes',
+    'morte-book-9-chapter-33-source-10-morte-character-tristram.statusNotes',
+  ],
+  // Percivale’s sister names Mordrains in an account of Nacien before the later encounter.
+  'Evelake/Mordrains': [
+    'morte-book-17-chapter-4-source-7.title',
+    'morte-book-17-chapter-4-source-8.title',
+  ],
+}
 
 describe('names over the book', () => {
   it('are used, so the rules below are about something', () => {
@@ -102,25 +132,38 @@ describe('names over the book', () => {
     for (const { book, title, w } of books) {
       const key = sortKeys(w)
       const met = firstSeen(w)
-      const texts = readerTexts(w)
+      const tables = new Map<string, Map<unknown, Record<string, unknown>>>()
+      const texts = readerTexts(w).map((text: { table: string; id: string; field: string; from?: number }) => {
+        let rows = tables.get(text.table)
+        if (!rows) {
+          rows = new Map(((w[text.table] as Array<Record<string, unknown>>) ?? []).map(row => [row.id, row]))
+          tables.set(text.table, rows)
+        }
+        return {...text, value: rows.get(text.id)?.[text.field]}
+      })
       const later: Array<{ who: string; name: string; at: number }> = []
       for (const c of w.characters ?? []) {
         const first = met.get(c.id) ?? -Infinity
-        for (const n of c.nameChanges ?? []) later.push({ who: c.name, name: n.name, at: key.get(n.eventId)! })
+        const known = new Set([c.name.toLowerCase()])
+        for (const n of c.nameChanges ?? []) {
+          const name = n.name.toLowerCase()
+          if (!known.has(name)) later.push({ who: c.name, name: n.name, at: key.get(n.eventId)! })
+          known.add(name)
+        }
         for (const a of c.aliasesFrom ?? []) later.push({ who: c.name, name: a.alias, at: key.get(a.eventId)! })
         // A name in effect when the character is first met is how the reader meets them, not a reveal.
         for (let i = later.length - 1; i >= 0 && later[i].who === c.name; i--) if (!(later[i].at > first)) later.splice(i, 1)
       }
       for (const { who, name, at } of later) {
         if (title.toLowerCase().includes(name.toLowerCase())) continue
+        const contextualNames = book === 'le-morte-darthur' ? maloryContextualNames[`${who}/${name}`] : undefined
         checked++
         const rx = new RegExp(`\\b${escape(name)}\\b`, 'i')
         if (rx.test(w.world.description ?? '')) early.push(`${book}: "${name}" (${who}) in the world description`)
         for (const t of texts) {
           if (t.from === undefined || t.from >= at) continue
-          const record = ((w[t.table] as Array<Record<string, unknown>>) ?? []).find((r) => r.id === t.id)
-          const text = record?.[t.field]
-          if (typeof text === 'string' && rx.test(text)) early.push(`${book}: "${name}" (${who}) in ${t.table} ${t.id}.${t.field}`)
+          if (contextualNames?.includes(`${t.id}.${t.field}`)) continue
+          if (typeof t.value === 'string' && rx.test(t.value)) early.push(`${book}: "${name}" (${who}) in ${t.table} ${t.id}.${t.field}`)
         }
       }
     }

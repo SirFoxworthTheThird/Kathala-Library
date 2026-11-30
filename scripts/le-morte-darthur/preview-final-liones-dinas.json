@@ -1,0 +1,28 @@
+{
+  "fixtureSha256": "1cc0ded8bc8f8dc10cbef42da9baeca74b580c19dbb6975f91e6fe435d80521f",
+  "mapLayers": [
+    {
+      "id": "morte-map-liones-muster",
+      "eventId": "morte-book-10-chapter-50-source-13"
+    }
+  ],
+  "gateways": [],
+  "itemArt": [],
+  "portraits": [
+    {
+      "id": "morte-character-dinas-urre-unqualified-roster",
+      "imageId": "morte-image-portrait-dinas-urre-unqualified-roster",
+      "eventId": "morte-book-19-chapter-11-source-7"
+    }
+  ],
+  "lionesDisclosure": [
+    {
+      "eventId": "morte-book-10-chapter-50-source-11",
+      "visible": false
+    },
+    {
+      "eventId": "morte-book-10-chapter-50-source-13",
+      "visible": true
+    }
+  ]
+}

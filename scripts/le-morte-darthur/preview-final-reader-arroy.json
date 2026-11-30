@@ -1,0 +1,58 @@
+{
+  "fixtureSha256": "fb2bdb6a24827981e7fec08d32b9418f9b02a66780203e28c17b7635c0c88285",
+  "mapLayers": [
+    {
+      "id": "morte-map-arroy-crossroads",
+      "eventId": "morte-book-4-chapter-19-source-2",
+      "markerAudit": {
+        "renderedIcons": [
+          {
+            "lines": [
+              "+5",
+              "6 characters",
+              "Meeting of the ways"
+            ],
+            "position": "translate3d(484px, 330px, 0px)"
+          },
+          {
+            "lines": [
+              "Meeting of the ways",
+              "Landmark"
+            ],
+            "position": "translate3d(484px, 330px, 0px)"
+          }
+        ],
+        "matchedLabelIds": [
+          "morte-place-arroy-crossroads-junction"
+        ],
+        "unverifiedLabelIds": [
+          "morte-place-arroy-crossroads-north",
+          "morte-place-arroy-crossroads-south",
+          "morte-place-arroy-crossroads-west"
+        ]
+      }
+    }
+  ],
+  "gateways": [],
+  "itemArt": [],
+  "portraits": [],
+  "libraryDownload": {
+    "url": "http://127.0.0.1:4218/library/le-morte-darthur.pwk",
+    "coverURL": "http://127.0.0.1:4218/library/le-morte-darthur/art/generated/cover.webp",
+    "status": 200
+  },
+  "readerPages": [
+    "dashboard",
+    "timeline",
+    "calendar",
+    "characters",
+    "maps",
+    "items",
+    "relationships",
+    "arc",
+    "lore",
+    "factions",
+    "knowledge",
+    "settings"
+  ]
+}

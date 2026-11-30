@@ -1,0 +1,17 @@
+{
+  "fixtureSha256": "1727eaf4ae01f93956b64bf51fdafe44d5cdcf3a7fb3e6882c073f65c9898199",
+  "mapLayers": [
+    {
+      "id": "morte-map-castle-bliant",
+      "eventId": "morte-book-12-chapter-6-source-5"
+    }
+  ],
+  "gateways": [],
+  "itemArt": [],
+  "portraits": [],
+  "libraryDownload": {
+    "url": "http://localhost:4219/library/le-morte-darthur.pwk",
+    "coverURL": "http://localhost:4219/library/le-morte-darthur/art/generated/cover.webp",
+    "status": 200
+  }
+}

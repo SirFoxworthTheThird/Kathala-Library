@@ -1,3 +1,4 @@
+import { readLibraryWorldSources } from './library-world-sources.mjs'
 import { describe, it, expect } from 'vitest'
 
 /**
@@ -15,9 +16,7 @@ import { describe, it, expect } from 'vitest'
  * so the rule lives here now.
  */
 
-const worldFiles = import.meta.glob('../library/*.pwk', {
-  eager: true, query: '?raw', import: 'default',
-}) as Record<string, string>
+const worldFiles = readLibraryWorldSources()
 
 interface World {
   characters?: Array<{ id: string }>

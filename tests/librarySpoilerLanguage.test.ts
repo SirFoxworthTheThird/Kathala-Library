@@ -1,3 +1,4 @@
+import { readLibraryWorldSources } from './library-world-sources.mjs'
 import { describe, it, expect } from 'vitest'
 
 /**
@@ -22,14 +23,9 @@ import { describe, it, expect } from 'vitest'
  * and use no tell-tale construction at all. A reader found those and a reader
  * will have to find the next ones. These are a floor, not the rule.
  *
- * Read through `import.meta.glob` rather than `node:fs`, which passes vitest
- * and then fails `tsc -b` for want of node types. This project has been caught
- * by that twice.
  */
 
-const worldFiles = import.meta.glob('../library/*.pwk', {
-  eager: true, query: '?raw', import: 'default',
-}) as Record<string, string>
+const worldFiles = readLibraryWorldSources()
 
 interface Named { id: string; name: string; description?: string }
 interface Character extends Named { aliases?: string[] }

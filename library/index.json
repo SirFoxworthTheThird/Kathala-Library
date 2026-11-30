@@ -382,6 +382,24 @@
       "hasProse": true
     },
     {
+      "id": "le-morte-darthur",
+      "title": "Le Morte d’Arthur",
+      "author": "Thomas Malory",
+      "blurb": "Arthur gathers the knights of the Round Table. Their quests, loyalties, and rivalries carry the fellowship from its founding to its last days.",
+      "data": "le-morte-darthur.pwk",
+      "dataBytes": 15404969,
+      "counts": {
+        "characters": 840,
+        "chapters": 507,
+        "events": 5130,
+        "locations": 1331
+      },
+      "notice": "Unofficial reading edition of the public-domain text of Everyman’s Library nos. 45 and 46, first published in 1906. The modernized spelling follows the 1935 and 1934 reprints (Internet Archive scans lemortedarthur01malo and lemortedarthur02malo). Editorial scene divisions, illustrated maps, and artwork provenance are documented in Lore.",
+      "worldId": "le-morte-darthur-world",
+      "cover": "library/le-morte-darthur/art/generated/cover.webp",
+      "hasProse": true
+    },
+    {
       "id": "little-women",
       "title": "Little Women",
       "author": "Louisa May Alcott",

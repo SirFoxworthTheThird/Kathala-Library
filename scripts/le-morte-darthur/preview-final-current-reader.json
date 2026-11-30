@@ -1,0 +1,26 @@
+{
+  "fixtureSha256": "00ecc075b5b8b74338417551442c79c0f4b93312c04265f115019c960e7b5c38",
+  "mapLayers": [],
+  "gateways": [],
+  "itemArt": [],
+  "portraits": [],
+  "libraryDownload": {
+    "url": "http://localhost:4219/library/le-morte-darthur.pwk",
+    "coverURL": "http://localhost:4219/library/le-morte-darthur/art/generated/cover.webp",
+    "status": 200
+  },
+  "readerPages": [
+    "dashboard",
+    "timeline",
+    "calendar",
+    "characters",
+    "maps",
+    "items",
+    "relationships",
+    "arc",
+    "lore",
+    "factions",
+    "knowledge",
+    "settings"
+  ]
+}

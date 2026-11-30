@@ -1,3 +1,4 @@
+import { readLibraryWorldSources } from './library-world-sources.mjs'
 import { describe, it, expect } from 'vitest'
 
 /**
@@ -26,13 +27,9 @@ import { describe, it, expect } from 'vitest'
  * artwork its attribution is a condition of use; a page explaining why this
  * book has two timelines answers a question the companion itself raises.
  *
- * Read through `import.meta.glob` rather than `node:fs`, which passes vitest
- * and then fails `tsc -b` for want of node types.
  */
 
-const worldFiles = import.meta.glob('../library/*.pwk', {
-  eager: true, query: '?raw', import: 'default',
-}) as Record<string, string>
+const worldFiles = readLibraryWorldSources()
 
 /*
   The shelf blurb is the same surface as a Lore page and was the gap in the

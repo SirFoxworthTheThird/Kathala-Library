@@ -1,0 +1,52 @@
+{
+  "fixtureSha256": "3f138e8ca95f36ded61e5635bc45bebbedf6e3f21f49ad42b2cb8ef5434ab171",
+  "mapLayers": [
+    {
+      "id": "morte-map-castle-bliant",
+      "eventId": "morte-book-12-chapter-6-source-5",
+      "capture": "morte-map-castle-bliant.png"
+    }
+  ],
+  "gateways": [],
+  "itemArt": [],
+  "portraits": [],
+  "corbinMapPlayback": [
+    {
+      "eventId": "morte-book-12-chapter-4-source-6",
+      "layerId": "morte-map-corbin",
+      "capture": "morte-book-12-chapter-4-source-6-playback.png"
+    },
+    {
+      "eventId": "morte-book-12-chapter-4-source-7",
+      "layerId": "morte-map-corbin-garden",
+      "capture": "morte-book-12-chapter-4-source-7-playback.png"
+    },
+    {
+      "eventId": "morte-book-12-chapter-4-source-9",
+      "layerId": "morte-map-corbin-garden",
+      "capture": "morte-book-12-chapter-4-source-9-playback.png"
+    },
+    {
+      "eventId": "morte-book-12-chapter-4-source-10",
+      "layerId": "morte-map-corbin-recovery",
+      "capture": "morte-book-12-chapter-4-source-10-playback.png"
+    }
+  ],
+  "bliantMapPlayback": [
+    {
+      "eventId": "morte-book-12-chapter-6-source-4",
+      "layerId": "morte-map-corbin-recovery",
+      "capture": "morte-book-12-chapter-6-source-4-playback.png"
+    },
+    {
+      "eventId": "morte-book-12-chapter-6-source-5",
+      "layerId": "morte-map-castle-bliant",
+      "capture": "morte-book-12-chapter-6-source-5-playback.png"
+    },
+    {
+      "eventId": "morte-book-12-chapter-6-source-6",
+      "layerId": "morte-map-castle-bliant",
+      "capture": "morte-book-12-chapter-6-source-6-playback.png"
+    }
+  ]
+}

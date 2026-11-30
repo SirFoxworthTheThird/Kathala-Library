@@ -1,0 +1,63 @@
+{
+  "fixtureSha256": "fb2bdb6a24827981e7fec08d32b9418f9b02a66780203e28c17b7635c0c88285",
+  "mapLayers": [
+    {
+      "id": "morte-map-meliagrance-castle",
+      "eventId": "morte-book-19-chapter-1-source-4",
+      "markerAudit": {
+        "renderedIcons": [
+          {
+            "lines": [
+              "Meliagaunce",
+              "Inner court"
+            ],
+            "position": "translate3d(387px, 351px, 0px)"
+          },
+          {
+            "lines": [
+              "Inner court",
+              "Landmark"
+            ],
+            "position": "translate3d(387px, 351px, 0px)"
+          }
+        ],
+        "matchedLabelIds": [
+          "morte-place-meliagrance-castle-court"
+        ],
+        "unverifiedLabelIds": [
+          "morte-place-meliagrance-castle-approach",
+          "morte-place-meliagrance-castle-gate",
+          "morte-place-meliagrance-castle-passage",
+          "morte-place-meliagrance-castle-armour",
+          "morte-place-meliagrance-castle-stables",
+          "morte-place-meliagrance-castle-bedchamber",
+          "morte-place-meliagrance-castle-guest-chamber",
+          "morte-place-meliagrance-castle-knights-rooms",
+          "morte-place-meliagrance-castle-captive-chamber",
+          "morte-place-meliagrance-castle-bay-window",
+          "morte-place-meliagrance-castle-garden"
+        ]
+      }
+    }
+  ],
+  "gateways": [],
+  "itemArt": [],
+  "portraits": [],
+  "authorPages": [
+    "dashboard",
+    "timeline",
+    "calendar",
+    "characters",
+    "maps",
+    "items",
+    "relationships",
+    "arc",
+    "lore",
+    "factions",
+    "knowledge",
+    "settings",
+    "manuscript",
+    "corkboard",
+    "structure"
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "status": "SELECTED VERIFIED SOURCE FINDINGS; not an exhaustive or approved state audit",
+  "findings": [
+    {
+      "id": "turquine-carados-later-tournament",
+      "kind": "chronology-conflict",
+      "references": [
+        {
+          "section": "book-6-chapter-8",
+          "anchor": "he slew my brother, Sir Carados",
+          "offset": 1546,
+          "sourceSha256": "d013583f81c3075068888f52d74ff2ecf98e2e64f2df576eaaf61ef1e98d9a92",
+          "context": "ou so hatest above all other? Faithfully, said Sir Turquine, his name is Sir Launcelot du Lake, for he slew my brother, Sir Carados, at the dolorous tower, that was one of the best knights on live; and therefore him I expect of all knights, for may I once meet with him, the one of"
+        },
+        {
+          "section": "book-6-chapter-9",
+          "anchor": "smote his neck in sunder",
+          "offset": 380,
+          "sourceSha256": "b8d134cf9248ecb20dd2433499947b1456259cb4a36d30bb59fc5d159e805676",
+          "context": "by the beaver of his helmet, and plucked him down on his knees, and anon he rased off his helm, and smote his neck in sunder. And when Sir Launcelot had done this, he yode unto the damosel and said, Damosel, I am ready to go with you where ye will have me, but I have no hor"
+        },
+        {
+          "section": "book-7-chapter-26",
+          "anchor": "Sir Carados of the dolorous tower, a noble knight, and Sir Turquine his brother",
+          "offset": 5472,
+          "sourceSha256": "56a9a4aae9c68d220c0066ca7e872f9ee6bd335e83a5690a9a4f323812d8c52c",
+          "context": "Sir Brian de les Isles, a noble knight, and Sir Grummore Grummursum, a good knight of Scotland, and Sir Carados of the dolorous tower, a noble knight, and Sir Turquine his brother, and Sir Arnold and Sir Gauter, two brethren, good knights of Cornwall, there came Sir Tristram de Liones, and with him Sir Dinadan, the Seneschal, a"
+        }
+      ],
+      "finding": "Book VI reports Carados dead and narrates Turquine’s death; Book VII lists both brothers as active tournament participants.",
+      "treatment": "Preserve the reading-order discontinuity and both source accounts. Do not invent a resurrection or duplicate brothers merely to force a linear chronology.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "gilbert-corpse-location-gap",
+      "kind": "unreported-custody-transition",
+      "references": [
+        {
+          "section": "book-6-chapter-14",
+          "anchor": "in middes of a great hall",
+          "offset": 753,
+          "sourceSha256": "899882b68ee133470ffcf8509badcf0b9b78ace01f3ed73c6adb033345668810",
+          "context": "o over the bridge. So Sir Launcelot rode over that bridge that was old and feeble; and when he came in middes of a great hall, there he saw lie a dead knight that was a seemly man, and that brachet licked his wounds. And therewithal came out a lady weeping and wringing her h"
+        },
+        {
+          "section": "book-6-chapter-15",
+          "anchor": "that knight that lieth there dead in yonder chapel, Sir Gilbert the Bastard",
+          "offset": 2440,
+          "sourceSha256": "23feb8de6f39cc754fe60f54e843795be222367747450be3896d14b1cfefa018",
+          "context": "hy sake, and for Sir Gawaine. And once I had Sir Gawaine within me, and at that time he fought with that knight that lieth there dead in yonder chapel, Sir Gilbert the Bastard; and at that time he smote the left hand off of Sir Gilbert the Bastard. And, Sir Launcelot, now I tell thee, I have loved thee this seven year, but "
+        }
+      ],
+      "finding": "Launcelot first sees Gilbert’s corpse in a manor hall, then the chapel corpse is identified as Gilbert without a narrated transfer.",
+      "treatment": "Keep the two witnessed endpoints and the missing transition explicit. Do not invent a named escort, a second Gilbert, or an on-page funeral procession.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "merlin-heading-and-living-voice",
+      "kind": "heading-narrative-tension",
+      "references": [
+        {
+          "section": "book-4-chapter-1",
+          "anchor": "UNDER A STONE AND THERE DIED",
+          "offset": 119,
+          "sourceSha256": "48620f528d2980c0263bee440cad17a301f7fd42a1aeddb4b9baec73245b7171",
+          "context": "\nHOW MERLIN WAS ASSOTTED AND DOATED ON ONE OF THE LADIES OF THE LAKE, AND HOW HE WAS SHUT IN A ROCK UNDER A STONE AND THERE DIED\n\nSo after these quests of Sir Gawaine, Sir Tor, and King Pellinore, it fell so that Merlin fell in a dotage on the damosel that King Pellinore brough"
+        },
+        {
+          "section": "book-4-chapter-5",
+          "anchor": "he bad leave his labour",
+          "offset": 2283,
+          "sourceSha256": "ae0512b0ac7f6f0dd7d58c7b52b87509ad9464c4ac4df0d34444b94902f310d2",
+          "context": "stone, and it was so heavy that an hundred men might not lift it up. When Merlin wist he was there, he bad leave his labour, for all was in vain, for he might never be holpen but by her that put him there. And so Bagdemagus departed and did many adventures, and proved afte"
+        }
+      ],
+      "finding": "The heading announces Merlin’s death, but Bagdemagus subsequently hears Merlin explain his live confinement.",
+      "treatment": "Retain the heading and gate the main action as imprisonment alive. The later speech is not a resurrection.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "marhaus-admission-order",
+      "kind": "chronology-conflict",
+      "references": [
+        {
+          "section": "book-4-chapter-24",
+          "anchor": "I am a knight of King Arthur’s and knight of the Table Round",
+          "offset": 1564,
+          "sourceSha256": "8da68ec0c7619d68c09e390b0c1561f862c5af172bbd6b338e0aaa19180edf26",
+          "context": " this lord asked him what he hyghte, and from whence he came, and with whom he dwelt. Sir, he said, I am a knight of King Arthur’s and knight of the Table Round, and my name is Sir Marhaus, and born I am in Ireland. And then said the duke to him, That me sore repenteth: the cause is this, for I love not thy l"
+        },
+        {
+          "section": "book-4-chapter-28",
+          "anchor": "Sir Pelleas and Sir Marhaus were made knights of the Table Round",
+          "offset": 1463,
+          "sourceSha256": "f0f883df1105c71f23ce56c22192f3730a83864686970523aea09a94a37a16c3",
+          "context": "eas was so strong there might but few knights sit him a buffet with a spear. And at that next feast Sir Pelleas and Sir Marhaus were made knights of the Table Round, for there were two sieges void, for two knights were slain that twelvemonth, and great joy had King Arthur of Sir Pelleas and of Sir Marhaus. But Pe"
+        }
+      ],
+      "finding": "Marhaus calls himself a Round Table knight during his quest, before the narrated joint admission at the next feast.",
+      "treatment": "Retain the self-description and the later formal admission separately. Do not rewrite the earlier claim or silently move the ceremony.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "gawaine-guide-return-gap",
+      "kind": "unreported-return",
+      "references": [
+        {
+          "section": "book-4-chapter-20",
+          "anchor": "let us two go whilst they fight",
+          "offset": 3103,
+          "sourceSha256": "a1182c7ec1f7b9803c9a5cce725245b2fb2aec673011d857dda987660c867bb7",
+          "context": "ere was one knight discomfited ten knights, and at the last he was cowardly led away; and therefore let us two go whilst they fight. And Sir Gawaine fought with that other knight long, but at the last they accorded both. And then the knight prayed Sir Gawaine to lodge with him tha"
+        },
+        {
+          "section": "book-4-chapter-27",
+          "anchor": "Sir Gawaine had lost his damosel",
+          "offset": 2149,
+          "sourceSha256": "ad7d86f92f755784cb97dfd66df9d4bfccdcdcadafe772c3ee10afa8fb6390ef",
+          "context": "is promise that they had made; and Sir Marhaus and Sir Uwaine brought their damosels with them, but Sir Gawaine had lost his damosel, as it is afore rehearsed.\n\n"
+        },
+        {
+          "section": "book-4-chapter-28",
+          "anchor": "the damosel that Sir Gawaine had could say but little worship of him",
+          "offset": 205,
+          "sourceSha256": "f0f883df1105c71f23ce56c22192f3730a83864686970523aea09a94a37a16c3",
+          "context": "ight so at the twelvemonths’ end they met all three knights at the fountain and their damosels, but the damosel that Sir Gawaine had could say but little worship of him; so they departed from the damosels and rode through a great forest, and there they met with a messenger that came from King Arthur, that had sought "
+        }
+      ],
+      "finding": "The young guide leaves Gawaine and he returns without her, but the anniversary scene nevertheless describes her judgement among the guides.",
+      "treatment": "Retain the reported reappearance. Do not invent a reunion scene, new escort route or second guide merely to reconcile the transition.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "pelleas-early-grail-claim",
+      "kind": "tradition-conflict",
+      "references": [
+        {
+          "section": "book-4-chapter-28",
+          "anchor": "was one of the four that achieved the Sangreal",
+          "offset": 2160,
+          "sourceSha256": "f0f883df1105c71f23ce56c22192f3730a83864686970523aea09a94a37a16c3",
+          "context": "he he might recover, and lay at a nunnery half a year. And Sir Pelleas was a worshipful knight, and was one of the four that achieved the Sangreal, and the damosel of the Lake made by her means that never he had ado with Sir Launcelot de Lake, for where Sir Launcelot was at any jousts or any tou"
+        },
+        {
+          "section": "book-17-chapter-23",
+          "anchor": "that was Launcelot, Percivale, Galahad, and himself",
+          "offset": 1516,
+          "sourceSha256": "db64565e7758c71ef6fecca13235abde4e56b305efac8b28f501261e02a5037b",
+          "context": "ors had told him of the adventures of the Sangreal, such as had befallen him and his three fellows, that was Launcelot, Percivale, Galahad, and himself, there Launcelot told the adventures of the Sangreal that he had seen. All this was made in great books, and put up in almeryes at Salisbury. And ano"
+        }
+      ],
+      "finding": "The early summary includes Pelleas among four Grail achievers; the later closing account names a different four including Bors as narrator.",
+      "treatment": "Preserve the early anticipation as the narrator’s claim without adding Pelleas to later Grail scenes where the source does not put him.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "scabbard-battlefield-pickup-gap",
+      "kind": "unreported-custody-transition",
+      "references": [
+        {
+          "section": "book-4-chapter-10",
+          "anchor": "threw it from him as far as he might throw it",
+          "offset": 1923,
+          "sourceSha256": "822ce975b78565b7162640541b91449f358f0ae2f7baff98b03cd255e6f0aa0a",
+          "context": "e scabbard hanging by his side, and suddenly he sterte to him and pulled the scabbard from him, and threw it from him as far as he might throw it. O knight, said Arthur, this day hast thou done me great damage with this sword; now are ye come unto your death, for I shall not warrant you but ye "
+        },
+        {
+          "section": "book-4-chapter-12",
+          "anchor": "I have my sword Excalibur and the scabbard",
+          "offset": 3487,
+          "sourceSha256": "38c2339861010baba1f48e11157f20f9b47d9391aaf81a8b9706809327a6adfa",
+          "context": "d said: Bear him to my sister Morgan le Fay, and say that I send her him to a present, and tell her I have my sword Excalibur and the scabbard; so they departed with the body.\n\n"
+        }
+      ],
+      "finding": "Arthur throws the true scabbard away in the duel, then reports possessing it at the abbey without a narrated retrieval.",
+      "treatment": "Keep the thrown endpoint until the later possession report. Do not invent a named retriever or confuse this throw with Morgan’s later permanent sinking.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "accolon-sword-custody-duration",
+      "kind": "custody-ambiguity",
+      "references": [
+        {
+          "section": "book-4-chapter-8",
+          "anchor": "she hath sent you here Excalibur Arthur’s sword",
+          "offset": 943,
+          "sourceSha256": "e0b5538204cbf6c8eb4204f15f7870e2fb2e7a780c5f375c604af23a48abf21a",
+          "context": " be of strong heart, for ye shall fight to morrow with a knight at the hour of prime, and therefore she hath sent you here Excalibur Arthur’s sword, and the scabbard, and she biddeth you as ye love her, that ye do the battle to the uttermost, without any mercy, like as ye had promised her when ye"
+        },
+        {
+          "section": "book-4-chapter-11",
+          "anchor": "this sword hath been in my keeping the most part of this twelvemonth",
+          "offset": 291,
+          "sourceSha256": "017bb790586b27c18fc9a063f21da2e088789a0aaafca71ea427d737073d12f8",
+          "context": " by it have I got my death. It may well be, said the king. Now, sir, said Accolon, I will tell you; this sword hath been in my keeping the most part of this twelvemonth; and Morgan le Fay, King Uriens’ wife, sent it me yesterday by a dwarf, to this intent, that I should slay King Arthur, her brother. For ye shall und"
+        }
+      ],
+      "finding": "The messenger delivers Excalibur, while Accolon later claims custody for most of a year and also repeats that Morgan sent it yesterday.",
+      "treatment": "Retain both the witnessed delivery and Accolon’s duration statement. A detailed earlier custody chain is not supplied and must not be fabricated.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "uwaine-later-roster",
+      "kind": "contradiction",
+      "references": [
+        {
+          "section": "book-16-chapter-3",
+          "anchor": "departed the soul from the body",
+          "offset": 575,
+          "sourceSha256": "c31392cf108f68a6decd77ccabf5993d44702e11a354e24f64150e5cc5e424fc",
+          "context": "d Ector also. And then Uwaine himself and Sir Gawaine drew out the truncheon of the spear, and anon departed the soul from the body. Then Sir Gawaine and Sir Ector buried him as men ought to bury a king’s son, and made write upon his name, and by whom he was slain. Then departed G"
+        },
+        {
+          "section": "book-19-chapter-11",
+          "anchor": "Sir Uwaine les Avoutres",
+          "offset": 2234,
+          "sourceSha256": "fa18fa06e70b800f6273b59c0bf6870dce9874ace5d31beaf9b1324e47a5cfa5",
+          "context": "Logris, Sir Petipase of Winchelsea, Sir Galleron of Galway, Sir Melion of the Mountain, Sir Cardok, Sir Uwaine les Avoutres, and Sir Ozanna le Cure Hardy. Then came in Sir Astamor, and Sir Gromere, Grummor’s son, Sir Crosselm, Sir Servause le Breuse, that was called a pass"
+        }
+      ],
+      "finding": "Uwaine les Avoutres dies after Gawaine’s joust but is named in the later healing roster.",
+      "treatment": "Retain both passages. Do not infer resurrection or invent another person solely to reconcile the roster.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "colgrevance-two-deaths",
+      "kind": "identity-conflict",
+      "references": [
+        {
+          "section": "book-16-chapter-16",
+          "anchor": "he had slain Colgrevance",
+          "offset": 694,
+          "sourceSha256": "0ac3440344d51a0617b662e3054452f55c6a151f48e0eb3bc8cbd26bc13e5aee",
+          "context": "ce unto my soul’s health. At these words Lionel smote him so sore that he bare him to the earth. So he had slain Colgrevance he ran upon his brother as a fiendly man, and gave him such a stroke that he made him stoop. And he that was full of humility prayed him for God’s lo"
+        },
+        {
+          "section": "book-20-chapter-4",
+          "anchor": "his name was Colgrevance of Gore",
+          "offset": 847,
+          "sourceSha256": "17717fdb5aa904c17c67e54b19a911129c38071de741f79cf19a8056f0063551",
+          "context": " one man might come in at once; and so there came striding a good knight, a much man and large, and his name was Colgrevance of Gore, and he with a sword struck at Sir Launcelot mightily; and he put aside the stroke and gave him such a buffet upon the helmet, that he fell grovellin"
+        }
+      ],
+      "finding": "Lionel kills Colgrevance; a later Colgrevance of Gore is killed by Launcelot.",
+      "treatment": "Keep the two source claims explicit. Whether the later qualifier distinguishes a person is unresolved; neither automatic merging nor invented genealogy is approved.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "bagdemagus-after-tomb",
+      "kind": "contradiction",
+      "references": [
+        {
+          "section": "book-17-chapter-17",
+          "anchor": "Here lieth King Bagdemagus",
+          "offset": 706,
+          "sourceSha256": "c804716eead6717b5dc8256cf3dc168e5e31e295c54ce2109aea333ef8e1ba72",
+          "context": " tomb, which was newly made; and then he took heed, and saw the sides written with gold which said: Here lieth King Bagdemagus of Gore, which King Arthur’s nephew slew; and named him, Sir Gawaine. Then was he not a little sorry, for Launcelot loved him much more than any othe"
+        },
+        {
+          "section": "book-20-chapter-19",
+          "anchor": "Then spake King Bagdemagus",
+          "offset": 1494,
+          "sourceSha256": "d671beedb033b38fd651c4b67b24121a481feaa71e5a619aa9b1b04a4d0c9828",
+          "context": " them down as sheep in a field, that aliens may take example for ever how they land upon our lands. Then spake King Bagdemagus to Sir Launcelot: Sir, your courtesy will shende us all, and thy courtesy hath waked all this sorrow; for an they thus over our lands ride, they shal"
+        }
+      ],
+      "finding": "Launcelot reads Bagdemagus’ death inscription, but Bagdemagus subsequently speaks in the continental war council.",
+      "treatment": "Retain the contradiction and gate the earlier death report at its discovery. No unrecorded resurrection is authorized.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "lamorak-same-chapter",
+      "kind": "contradiction",
+      "references": [
+        {
+          "section": "book-18-chapter-23",
+          "anchor": "Sir Lamorak de Galis had been alive",
+          "offset": 5524,
+          "sourceSha256": "f812e41515680b0865f1661f124c1ebf9a34567ba62b7329e77549b3c7d20122",
+          "context": " down twenty knights. Also Sir Launcelot knew not Sir Gareth, for an Sir Tristram de Liones, outher Sir Lamorak de Galis had been alive, Sir Launcelot would have deemed he had been one of them twain. So ever as Sir Launcelot, Sir Gareth, Sir Lavaine fought, and on the one side Sir Bor"
+        },
+        {
+          "section": "book-18-chapter-23",
+          "anchor": "Sir Lionel, Sir Lamorak de Galis",
+          "offset": 5732,
+          "sourceSha256": "f812e41515680b0865f1661f124c1ebf9a34567ba62b7329e77549b3c7d20122",
+          "context": "as Sir Launcelot, Sir Gareth, Sir Lavaine fought, and on the one side Sir Bors, Sir Ector de Maris, Sir Lionel, Sir Lamorak de Galis, Sir Bleoberis, Sir Galihud, Sir Galihodin, Sir Pelleas, and with more other of King Ban’s blood fought upon another party, and held the King with th"
+        }
+      ],
+      "finding": "The same tournament chapter says Lamorak is dead and then names him among the active company.",
+      "treatment": "Preserve both readings. The active roster cannot silently override his narrated murder.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "arthur-burial-identity",
+      "kind": "explicit-uncertainty",
+      "references": [
+        {
+          "section": "book-21-chapter-6",
+          "anchor": "the hermit knew not in certain",
+          "offset": 2373,
+          "sourceSha256": "003e8aac896fc336dfe322ecdb56f2a22b7883984c1f82ef4ff0ab574ee191e8",
+          "context": " one was buried there, that the hermit bare witness that sometime was Bishop of Canterbury, but yet the hermit knew not in certain that he was verily the body of King Arthur: for this tale Sir Bedivere, knight of the Table Round, made it to be written.\n\n"
+        }
+      ],
+      "finding": "Bedivere identifies the buried man as Arthur, while the hermit cannot certify the identity.",
+      "treatment": "Keep witnessed departure alive, reported burial and uncertain corpse identity distinct. The narrator also reports competing return traditions.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "ship-child-reading",
+      "kind": "printed-ambiguity",
+      "references": [
+        {
+          "section": "book-17-chapter-2",
+          "anchor": "a fair child and rich",
+          "offset": 783,
+          "sourceSha256": "aa9cb4b494fcc1626cbe962c5b6806ce73d98c29745720fae3746d49f80683b8",
+          "context": "d him, and armed him by torchlight. And when the maid was horsed and he both, the lady took Galahad a fair child and rich; and so they departed from the castle till they came to the seaside; and there they found the ship where Bors and Percivale were in, the which cried "
+        }
+      ],
+      "finding": "The opened printed page confirms child, despite the unusual wording and lack of a subsequent child narrative.",
+      "treatment": "Do not silently emend to shield or invent a named passenger. The exact printed reading and scan are retained.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "child-versus-shield-rescue",
+      "kind": "tradition-conflict",
+      "references": [
+        {
+          "section": "book-8-chapter-20",
+          "anchor": "a fair child and a rich",
+          "offset": 2033,
+          "sourceSha256": "f33c812bf3e8359d2dae09d52407742e7631b2e70263df9826a9f083f8d475a3",
+          "context": "the lady, I am ashamed unless that some good knight help me; for a great lady of worship sent by me a fair child and a rich, unto Sir Launcelot du Lake, and hereby there met with me a knight, and threw me down from my palfrey, and took away the child from me. Well, my lady"
+        },
+        {
+          "section": "book-8-chapter-21",
+          "anchor": "bring the child to the lady again",
+          "offset": 337,
+          "sourceSha256": "6935e9b373430f9a7f139c0cb183b847b834005db5493ae07574b4821caf6c37",
+          "context": " to the earth. And then he yielded him unto Sir Tristram. Then come thy way, said Sir Tristram, and bring the child to the lady again. So he took his horse meekly and rode with Sir Tristram; and then by the way Sir Tristram asked him his name. Then he said, My name is Breuse Saunce "
+        },
+        {
+          "section": "book-9-chapter-7",
+          "anchor": "there he rescued this black shield with the white hand",
+          "offset": 613,
+          "sourceSha256": "bd92671bacbb9df7159ef07100de18357d15fedfd422ba937bf1a57871552417",
+          "context": "ram long, and now I thank God I have met with you; and once at Camelot I met with Sir Tristram, and there he rescued this black shield with the white hand holding a naked sword that Sir Breuse Saunce Pité had taken from me. Now, fair damosel, said Sir Launcelot, who told you my name? Sir, said she, ther"
+        }
+      ],
+      "finding": "The earlier Breuse rescue concerns a child; the later messenger recalls Tristram rescuing her black shield at Camelot.",
+      "treatment": "Preserve both source accounts without replacing the child with a shield or inventing an unrecorded second rescue. Keep their object histories separate pending final source review.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "darras-five-sons-return-and-deaths",
+      "kind": "chronology-conflict",
+      "references": [
+        {
+          "section": "book-9-chapter-33",
+          "anchor": "they came home all five well beaten",
+          "offset": 3319,
+          "sourceSha256": "34a83d018c9bea556dda7980974347947b04f1ec9c542bca7a0ecd2b0784852c",
+          "context": "ournament, for whom he prayed God heartily for their coming home. And so, as the French book saith, they came home all five well beaten. And when Sir Tristram departed into the forest Sir Launcelot held alway the stoure like hard, as a man araged that took no heed to himself, and wit "
+        },
+        {
+          "section": "book-9-chapter-36",
+          "anchor": "three of his sons were slain at that tournament",
+          "offset": 2588,
+          "sourceSha256": "8c177a418db29caea118b7c20d8396e9a202c3fefef89d90df87bf67497f11be",
+          "context": "istram. So when Sir Tristram was come to his lodging there came a damosel that told Sir Darras that three of his sons were slain at that tournament, and two grievously wounded that they were never like to help themself. And all this was done by a noble knight that bare the black shield, and that "
+        }
+      ],
+      "finding": "All five sons are first said to return home beaten; later news says three were slain at the tournament and two gravely wounded.",
+      "treatment": "Retain the first return and later death report in their source order. Do not invent an intervening deathbed sequence, erase the earlier return, or treat the later report as knowledge available before it arrives.",
+      "stateAudit": "OPEN"
+    },
+    {
+      "id": "launcelot-black-shield-explanation",
+      "kind": "knowledge-conflict",
+      "references": [
+        {
+          "section": "book-9-chapter-33",
+          "anchor": "The knight with the black shield, make thee ready to joust with me",
+          "offset": 256,
+          "sourceSha256": "34a83d018c9bea556dda7980974347947b04f1ec9c542bca7a0ecd2b0784852c",
+          "context": "d it. And then he gat a great spear in his hand and came towards the cry. Then Sir Launcelot cried: The knight with the black shield, make thee ready to joust with me. When Sir Tristram heard him say so he gat his spear in his hand, and either abashed down their heads, and came together as thunder; and Sir Tristram"
+        },
+        {
+          "section": "book-9-chapter-34",
+          "anchor": "that I hurt him was for I saw not his shield",
+          "offset": 2641,
+          "sourceSha256": "d96b93816e45a3cf9420b0279fede4fa3c4fee6e5303242a7019cb812498c5b4",
+          "context": "nds that ever my father left me I would not have hurt Sir Tristram an I had known him at that time; that I hurt him was for I saw not his shield. For an I had seen his black shield, I would not have meddled with him for many causes; for late he did as much for me as ever did knight, and that i"
+        }
+      ],
+      "finding": "Launcelot’s narrated challenge explicitly names the black shield, yet his later explanation says he wounded Tristram because he did not see the shield.",
+      "treatment": "Preserve the challenge and the later first-person explanation as distinct source claims. Do not rewrite the challenge or invent a different shield to reconcile the discrepancy.",
+      "stateAudit": "OPEN"
+    }
+  ]
+}

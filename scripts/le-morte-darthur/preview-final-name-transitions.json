@@ -1,0 +1,64 @@
+{
+  "fixtureSha256": "00ecc075b5b8b74338417551442c79c0f4b93312c04265f115019c960e7b5c38",
+  "mapLayers": [],
+  "gateways": [],
+  "itemArt": [],
+  "portraits": [],
+  "libraryDownload": {
+    "url": "http://localhost:4219/library/le-morte-darthur.pwk",
+    "coverURL": "http://localhost:4219/library/le-morte-darthur/art/generated/cover.webp",
+    "status": 200
+  },
+  "nameTransitions": [
+    {
+      "identity": "gareth",
+      "eventId": "morte-book-1-chapter-19-source-2",
+      "name": "Gareth"
+    },
+    {
+      "identity": "gareth",
+      "eventId": "morte-book-7-chapter-1-source-2",
+      "name": "The young petitioner"
+    },
+    {
+      "identity": "gareth",
+      "eventId": "morte-book-7-chapter-1-source-5",
+      "name": "Beaumains"
+    },
+    {
+      "identity": "gareth",
+      "eventId": "morte-book-7-chapter-5-source-2",
+      "name": "Gareth"
+    },
+    {
+      "identity": "la-cote-male-taile",
+      "eventId": "morte-book-7-chapter-27-source",
+      "name": "La Cote Male Taile"
+    },
+    {
+      "identity": "la-cote-male-taile",
+      "eventId": "morte-book-9-chapter-1-source",
+      "name": "Breunor le Noire"
+    },
+    {
+      "identity": "la-cote-male-taile",
+      "eventId": "morte-book-9-chapter-1-source-8",
+      "name": "La Cote Male Taile"
+    },
+    {
+      "identity": "evelake",
+      "eventId": "morte-book-14-chapter-3-source-4",
+      "name": "The wounded king at the monastery"
+    },
+    {
+      "identity": "evelake",
+      "eventId": "morte-book-14-chapter-3-source-6",
+      "name": "Evelake"
+    },
+    {
+      "identity": "evelake",
+      "eventId": "morte-book-17-chapter-18-source",
+      "name": "Mordrains"
+    }
+  ]
+}

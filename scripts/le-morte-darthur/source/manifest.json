@@ -1,0 +1,62 @@
+{
+  "edition": "Everyman’s Library 45–46, first published 1906",
+  "acquiredOn": "2026-11-03",
+  "userAgent": "KathalaReadingEdition/1.0 (https://github.com/SirFoxworthTheThird/Kathala-Library)",
+  "note": "Rendered Wikisource reprint witnesses and independent scan OCR retained for comparison. Archive records are labelled 1906; actual scanned colophons are 1935 and 1934. See SOURCE_DECISIONS.md.",
+  "files": [
+    {
+      "file": "volume-1-render.json.gz",
+      "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&contentmodel=wikitext&text=%3Cpages+index%3D%22Le+Morte+d%27Arthur+-+Volume+1.djvu%22+from%3D%229%22+to%3D%22431%22+%2F%3E&prop=text%7Climitreportdata",
+      "bytes": 1295232,
+      "sha256": "e64764c214228cf82b02b96207f5e6a6f84f926fddff3b7e5f3216b4c1e74ba8"
+    },
+    {
+      "file": "ia-volume-1-metadata.json.gz",
+      "url": "https://archive.org/metadata/lemortedarthur01malo",
+      "bytes": 87052,
+      "sha256": "01646cf035c22784e534369961962b8a80554ca16d3230096f0a42e801ad3b3c"
+    },
+    {
+      "file": "ia-volume-1-ocr.txt.gz",
+      "url": "https://archive.org/download/lemortedarthur01malo/lemortedarthur01malo_djvu.txt",
+      "bytes": 1216408,
+      "sha256": "1e7ff6681c42644b5bb54e2e21d1b775c1ebe47c90dde164badc1434323c5ced"
+    },
+    {
+      "file": "volume-2-render.json.gz",
+      "url": "https://en.wikisource.org/w/api.php?action=parse&format=json&contentmodel=wikitext&text=%3Cpages+index%3D%22Le+Morte+d%27Arthur+-+Volume+2.djvu%22+from%3D%225%22+to%3D%22415%22+%2F%3E&prop=text%7Climitreportdata",
+      "bytes": 1264040,
+      "sha256": "fcdfd37eb4bc9ea9697c55c0e23ddd358db9e32ac530f9e9a0c6ee7c6f2b030a"
+    },
+    {
+      "file": "ia-volume-2-metadata.json.gz",
+      "url": "https://archive.org/metadata/lemortedarthur02malo",
+      "bytes": 84658,
+      "sha256": "3d38fb89ecbc83151beee02e06f2bcb6326a7200c7bc1923e0f18a0dae3c8933"
+    },
+    {
+      "file": "ia-volume-2-ocr.txt.gz",
+      "url": "https://archive.org/download/lemortedarthur02malo/lemortedarthur02malo_djvu.txt",
+      "bytes": 1183621,
+      "sha256": "6042a6d9cd3ea0f56fb36511170fd73957f54f61647317d0fba367f10e54ea85"
+    },
+    {
+      "file": "wikisource-edition.html.gz",
+      "url": "https://en.wikisource.org/wiki/Le_Morte_d'Arthur",
+      "bytes": 68721,
+      "sha256": "7a9a77f277e465b576398239228d779267de2c8af7c8385fe3db9cd85a278562"
+    },
+    {
+      "file": "wikisource-volume-1.html.gz",
+      "url": "https://en.wikisource.org/wiki/Le_Morte_d'Arthur/Volume_1",
+      "bytes": 201827,
+      "sha256": "395da97a6520e95ebeb5052fcd5cd7cde05fbc5c60f3b15467ab175be787c3a1"
+    },
+    {
+      "file": "wikisource-volume-2.html.gz",
+      "url": "https://en.wikisource.org/wiki/Le_Morte_d'Arthur/Volume_II",
+      "bytes": 65223,
+      "sha256": "4a892360615ac35edfb7d98d3dd678810f11451f869ce68d78ef4c93cc55667b"
+    }
+  ]
+}
