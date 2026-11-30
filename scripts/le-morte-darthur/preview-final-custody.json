@@ -1,0 +1,25 @@
+{
+  "fixtureSha256": "3f138e8ca95f36ded61e5635bc45bebbedf6e3f21f49ad42b2cb8ef5434ab171",
+  "mapLayers": [
+    {
+      "id": "morte-map-final-shore",
+      "eventId": "morte-book-21-chapter-4-source-9"
+    }
+  ],
+  "gateways": [],
+  "itemArt": [],
+  "portraits": [],
+  "excaliburHide": [
+    "morte-book-21-chapter-5-source-3",
+    "morte-book-21-chapter-5-source-4",
+    "morte-book-21-chapter-5-source-7"
+  ],
+  "bargePlacement": {
+    "before": "morte-book-21-chapter-5-source-8",
+    "at": "morte-book-21-chapter-5-source-9"
+  },
+  "urbinoPlacement": {
+    "before": "morte-book-5-chapter-12-source-9",
+    "at": "morte-book-5-chapter-12-source-10"
+  }
+}

@@ -1,3 +1,4 @@
+import { readLibraryWorldSources } from './library-world-sources.mjs'
 import { describe, it, expect } from 'vitest'
 
 /**
@@ -16,15 +17,13 @@ import { describe, it, expect } from 'vitest'
  * grep is trusted for and exactly the kind it gets wrong, so the check belongs
  * in the gate rather than in anyone's memory.
  *
- * Read through `import.meta.glob` rather than `node:fs`, which passes vitest
- * and then fails `tsc -b` for want of node types.
  */
 
 const raw = (pattern: Record<string, unknown>) => pattern as Record<string, string>
 
 /** Everything a reader receives: the worlds themselves and the shelf. */
 const shipped = raw({
-  ...import.meta.glob('../library/*.pwk', { eager: true, query: '?raw', import: 'default' }),
+  ...readLibraryWorldSources(),
   ...import.meta.glob('../library/index.json', { eager: true, query: '?raw', import: 'default' }),
 })
 

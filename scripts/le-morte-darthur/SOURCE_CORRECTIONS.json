@@ -1,0 +1,62 @@
+[
+  {
+    "section": "book-2-chapter-2",
+    "from": "speed right well. he damosel beheld the poor knight",
+    "to": "speed right well. The damosel beheld the poor knight",
+    "reason": "Restore the capital T omitted by the Wikisource transcription. The printed page visibly reads The damosel; this is not a modernization.",
+    "scan": "source/review-scans/volume-1-leaf-78.jpg",
+    "scanSha256": "825882db6230558e1e8c9e7376f493aec0734cfaa288c1cc6c243439b4f765ff",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Le_Morte_d%27Arthur_-_Volume_1.djvu/page78-1280px-Le_Morte_d%27Arthur_-_Volume_1.djvu.jpg",
+    "review": "Original scanned leaf 78 / printed page 48 opened and read on 2026-11-03. Independent scan OCR corroborates the full sentence."
+  },
+  {
+    "section": "book-7-chapter-7",
+    "from": "maugre mine head:heed God would",
+    "to": "maugre mine head: God would",
+    "reason": "Remove the stray heed in the Wikisource transcription. The opened printed page reads mine head: God would with no intervening word; retain the printed colon.",
+    "scan": "source/review-scans/volume-1-leaf-219.jpg",
+    "scanSha256": "b3e30e5ad62350c8a498b219a525cbf0ff65a389df616763928ed9b2d2857fc9",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Le_Morte_d%27Arthur_-_Volume_1.djvu/page219-1280px-Le_Morte_d%27Arthur_-_Volume_1.djvu.jpg",
+    "review": "Original scanned leaf 219 / printed page 189 opened and read on 2026-11-03. Extra transcript word appears in a sic tooltip span. Other sic spans are not generically removed."
+  },
+  {
+    "section": "book-8-chapter-24",
+    "from": "Therefore, said Sir I Tristram, I pray",
+    "to": "Therefore, said Sir Tristram, I pray",
+    "reason": "Remove the extra I between Sir and Tristram in the transcript; the opened printed page has Sir Tristram, I pray. Preserve the I following the comma.",
+    "scan": "source/review-scans/volume-1-leaf-302.jpg",
+    "scanSha256": "d28e5f31437ade714af3341fa5ceb28da0b58eaefa070acb0a2b488432e43580",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Le_Morte_d%27Arthur_-_Volume_1.djvu/page302-1280px-Le_Morte_d%27Arthur_-_Volume_1.djvu.jpg",
+    "review": "Original scanned leaf 302 / printed page 272 opened and read on 2026-11-03."
+  },
+  {
+    "section": "book-10-chapter-53",
+    "from": "ad so the hart passed",
+    "to": "and so the hart passed",
+    "reason": "Restore the missing n in and. Printed page 58 visibly reads and so the hart passed.",
+    "scan": "source/review-scans/volume-2-leaf-62.jpg",
+    "scanSha256": "724e66b3ba568927af57d1d7fbea06e41ebc7f8587b66aa3c6d9ba13de90e65b",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Le_Morte_d%27Arthur_-_Volume_2.djvu/page62-1280px-Le_Morte_d%27Arthur_-_Volume_2.djvu.jpg",
+    "review": "Original scanned leaf 62 / printed page 58 opened and read on 2026-11-03."
+  },
+  {
+    "section": "book-17-chapter-18",
+    "from": "And so thy led him unto a cave.",
+    "to": "And so they led him unto a cave.",
+    "reason": "Restore the missing e in they. Printed page 262 visibly reads And so they led him unto a cave.",
+    "scan": "source/review-scans/volume-2-leaf-266.jpg",
+    "scanSha256": "796063cefcd74ef876fa77216d198f6bff25e19da3e82f67540c683486216f98",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Le_Morte_d%27Arthur_-_Volume_2.djvu/page266-1280px-Le_Morte_d%27Arthur_-_Volume_2.djvu.jpg",
+    "review": "Original scanned leaf 266 / printed page 262 opened and read on 2026-11-03."
+  },
+  {
+    "section": "book-17-chapter-2",
+    "from": "drove them through the sea in a marvellous pace.",
+    "to": "drove them through the sea in a marvellous place.",
+    "reason": "Restore the printed place rather than the transcript pace. Printed page 238 also confirms the unusual fair child and rich wording, which remains unchanged.",
+    "scan": "source/review-scans/volume-2-leaf-242.jpg",
+    "scanSha256": "8f26aa99e544d7ae49d676dfb9bfa068ec196defb779ce4ad34b826c15229f78",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Le_Morte_d%27Arthur_-_Volume_2.djvu/page242-1280px-Le_Morte_d%27Arthur_-_Volume_2.djvu.jpg",
+    "review": "Original scanned leaf 242 / printed page 238 opened and read on 2026-11-03."
+  }
+]

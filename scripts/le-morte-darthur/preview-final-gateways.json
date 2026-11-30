@@ -1,0 +1,313 @@
+{
+  "fixtureSha256": "fb2bdb6a24827981e7fec08d32b9418f9b02a66780203e28c17b7635c0c88285",
+  "mapLayers": [],
+  "gateways": [
+    {
+      "id": "morte-place-kynke-kenadonne-hall-access",
+      "parentId": "morte-map-kynke-kenadonne",
+      "childId": "morte-map-kynke-kenadonne-hall",
+      "eventId": "morte-book-7-chapter-1-source"
+    },
+    {
+      "id": "morte-place-south-marches-castle-interior",
+      "parentId": "morte-map-south-marches-castle",
+      "childId": "morte-map-south-marches-interior",
+      "eventId": "morte-book-4-chapter-24-source-4"
+    },
+    {
+      "id": "morte-place-rowse-castle-hall-access",
+      "parentId": "morte-map-rowse-castle",
+      "childId": "morte-map-rowse-castle-hall",
+      "eventId": "morte-book-7-chapter-31-source-5"
+    },
+    {
+      "id": "morte-place-bors-high-tower-chapel-entry",
+      "parentId": "morte-map-bors-high-tower",
+      "childId": "morte-map-bors-tower-chapel",
+      "eventId": "morte-book-16-chapter-8-source-4"
+    },
+    {
+      "id": "morte-place-anguish-tournament-royal-castle",
+      "parentId": "morte-map-anguish-tournament",
+      "childId": "morte-map-anguish-irish-castle",
+      "eventId": "morte-book-8-chapter-4-source-2"
+    },
+    {
+      "id": "morte-place-book-ten-neighbour-castle-interior-access",
+      "parentId": "morte-map-book-ten-neighbour-castle",
+      "childId": "morte-map-malgrin-castle-interior",
+      "eventId": "morte-book-10-chapter-36-source-15"
+    },
+    {
+      "id": "morte-place-magouns-chapel-access",
+      "parentId": "morte-map-magouns",
+      "childId": "morte-map-magouns-knighting-chapel",
+      "eventId": "morte-book-10-chapter-34-source-5"
+    },
+    {
+      "id": "morte-place-case-castle-lodging-access",
+      "parentId": "morte-map-case-castle",
+      "childId": "morte-map-book-eleven-manor",
+      "eventId": "morte-book-11-chapter-2-source-10"
+    },
+    {
+      "id": "morte-place-book-seventeen-haven-shore",
+      "parentId": "morte-map-book-seventeen-haven",
+      "childId": "morte-map-book-seventeen-barge",
+      "eventId": "morte-book-17-chapter-13-source-3"
+    },
+    {
+      "id": "morte-place-pluere-field-castle",
+      "parentId": "morte-map-pluere-field",
+      "childId": "morte-map-pluere-prison",
+      "eventId": "morte-book-8-chapter-24-source-9"
+    },
+    {
+      "id": "morte-place-book-seventeen-coastal-castle-chapel",
+      "parentId": "morte-map-book-seventeen-coastal-castle",
+      "childId": "morte-map-book-seventeen-chapel",
+      "eventId": "morte-book-17-chapter-10-source-8"
+    },
+    {
+      "id": "morte-place-adtherp-castle-chamber",
+      "parentId": "morte-map-adtherp-castle",
+      "childId": "morte-map-adtherp-castle-chamber",
+      "eventId": "morte-book-8-chapter-30-source-12"
+    },
+    {
+      "id": "morte-place-adtherp-castle-forest-well",
+      "parentId": "morte-map-adtherp-castle",
+      "childId": "morte-map-adtherp-forest-well",
+      "eventId": "morte-book-8-chapter-30-source-8"
+    },
+    {
+      "id": "morte-place-adtherp-castle-wood",
+      "parentId": "morte-map-adtherp-castle",
+      "childId": "morte-map-adtherp-wood",
+      "eventId": "morte-book-9-chapter-17-source-10"
+    },
+    {
+      "id": "morte-place-joyous-isle-castle-crossing",
+      "parentId": "morte-map-joyous-isle",
+      "childId": "morte-map-castle-bliant",
+      "eventId": "morte-book-12-chapter-6-source-5"
+    },
+    {
+      "id": "morte-place-stony-cross-chapel-access",
+      "parentId": "morte-map-stony-cross",
+      "childId": "morte-map-stony-cross-broken-chapel",
+      "eventId": "morte-book-13-chapter-17-source-7"
+    },
+    {
+      "id": "morte-place-marsh-meadow-tower-gate",
+      "parentId": "morte-map-marsh-meadow-tower",
+      "childId": "morte-map-marsh-meadow-tower-room",
+      "eventId": "morte-book-10-chapter-2-source-2"
+    },
+    {
+      "id": "morte-place-brasias-windsor-hermitage",
+      "parentId": "morte-map-brasias-windsor",
+      "childId": "morte-map-brasias-windsor-room",
+      "eventId": "morte-book-18-chapter-22-source-3"
+    },
+    {
+      "id": "morte-place-corbin-tomb-access",
+      "parentId": "morte-map-corbin",
+      "childId": "morte-map-corbin-tomb",
+      "eventId": "morte-book-11-chapter-1-source-8"
+    },
+    {
+      "id": "morte-place-corbin-lodging-access",
+      "parentId": "morte-map-corbin",
+      "childId": "morte-map-corbin-guest-chamber",
+      "eventId": "morte-book-11-chapter-4-source-12"
+    },
+    {
+      "id": "morte-place-corbin-shelter-access",
+      "parentId": "morte-map-corbin",
+      "childId": "morte-map-corbin-shelter",
+      "eventId": "morte-book-12-chapter-3-source-12"
+    },
+    {
+      "id": "morte-place-corbin-garden-access",
+      "parentId": "morte-map-corbin",
+      "childId": "morte-map-corbin-garden",
+      "eventId": "morte-book-12-chapter-4-source-3"
+    },
+    {
+      "id": "morte-place-corbin-garden-tower-access",
+      "parentId": "morte-map-corbin-garden",
+      "childId": "morte-map-corbin-recovery",
+      "eventId": "morte-book-12-chapter-4-source-10",
+      "itinerary": [
+        "morte-map-corbin",
+        "morte-map-corbin-garden",
+        "morte-map-corbin-recovery"
+      ]
+    },
+    {
+      "id": "morte-place-surluse-precinct-grounds",
+      "parentId": "morte-map-surluse-precinct",
+      "childId": "morte-map-surluse",
+      "eventId": "morte-book-10-chapter-40-source-7"
+    },
+    {
+      "id": "morte-place-damas-castle-prison-access",
+      "parentId": "morte-map-damas-castle",
+      "childId": "morte-map-damas-prison",
+      "eventId": "morte-book-4-chapter-6-source-12"
+    },
+    {
+      "id": "morte-place-castle-dangerous-chamber-access",
+      "parentId": "morte-map-castle-dangerous",
+      "childId": "morte-map-castle-dangerous-liones-chamber",
+      "eventId": "morte-book-7-chapter-14-source"
+    },
+    {
+      "id": "morte-place-castle-dangerous-siege-access",
+      "parentId": "morte-map-castle-dangerous",
+      "childId": "morte-map-castle-dangerous-siege",
+      "eventId": "morte-book-7-chapter-14-source-6"
+    },
+    {
+      "id": "morte-place-castle-dangerous-lodgings-access",
+      "parentId": "morte-map-castle-dangerous",
+      "childId": "morte-map-castle-dangerous-tournament-lodgings",
+      "eventId": "morte-book-7-chapter-27-source"
+    },
+    {
+      "id": "morte-place-carlisle-apartments",
+      "parentId": "morte-map-carlisle",
+      "childId": "morte-map-carlisle-chambers",
+      "eventId": "morte-book-20-chapter-3-source"
+    },
+    {
+      "id": "morte-place-carlisle-arthur-chamber-access",
+      "parentId": "morte-map-carlisle",
+      "childId": "morte-map-carlisle-arthur-chamber",
+      "eventId": "morte-book-20-chapter-1-source-2"
+    },
+    {
+      "id": "morte-place-enchanted-hunt-shore-deck",
+      "parentId": "morte-map-enchanted-hunt-shore",
+      "childId": "morte-map-enchanted-ship-interior",
+      "eventId": "morte-book-4-chapter-6-source-9"
+    },
+    {
+      "id": "morte-place-westminster-lists",
+      "parentId": "morte-map-westminster",
+      "childId": "morte-map-westminster-trial-sidelines",
+      "eventId": "morte-book-18-chapter-7-source-8"
+    },
+    {
+      "id": "morte-place-westminster-riverbank",
+      "parentId": "morte-map-westminster",
+      "childId": "morte-map-westminster-black-barge",
+      "eventId": "morte-book-18-chapter-19-source-12"
+    },
+    {
+      "id": "morte-place-westminster-lambeth-crossing",
+      "parentId": "morte-map-westminster",
+      "childId": "morte-map-westminster-lambeth-crossing",
+      "eventId": "morte-book-19-chapter-4-source"
+    },
+    {
+      "id": "morte-place-westminster-river-chamber-access",
+      "parentId": "morte-map-westminster",
+      "childId": "morte-map-westminster-river-chamber",
+      "eventId": "morte-book-18-chapter-20-source-2"
+    },
+    {
+      "id": "morte-place-camelot-peron-access",
+      "parentId": "morte-map-camelot",
+      "childId": "morte-map-camelot-peron",
+      "eventId": "morte-book-10-chapter-5-source"
+    },
+    {
+      "id": "morte-place-camelot-uriens-room-access",
+      "parentId": "morte-map-camelot",
+      "childId": "morte-map-camelot-uriens-chamber",
+      "eventId": "morte-book-4-chapter-6-source-11"
+    },
+    {
+      "id": "morte-place-camelot-uwaine-room-access",
+      "parentId": "morte-map-camelot",
+      "childId": "morte-map-camelot-uwaine-bedchamber",
+      "eventId": "morte-book-4-chapter-13-source-4"
+    },
+    {
+      "id": "morte-place-camelot-adjoining-chambers-access",
+      "parentId": "morte-map-camelot",
+      "childId": "morte-map-camelot-adjoining-chambers",
+      "eventId": "morte-book-11-chapter-7-source-5"
+    },
+    {
+      "id": "morte-place-camelot-queen-room-access",
+      "parentId": "morte-map-camelot",
+      "childId": "morte-map-camelot-guenever-chamber",
+      "eventId": "morte-book-11-chapter-6-source-6"
+    },
+    {
+      "id": "morte-place-camelot-arthur-room-access",
+      "parentId": "morte-map-camelot",
+      "childId": "morte-map-camelot-arthur-chamber",
+      "eventId": "morte-book-13-chapter-8-source-6"
+    },
+    {
+      "id": "morte-place-joyous-gard-meadow-well-access",
+      "parentId": "morte-map-joyous-gard",
+      "childId": "morte-map-joyous-gard-meadow-well",
+      "eventId": "morte-book-10-chapter-88-source-2"
+    },
+    {
+      "id": "morte-place-joyous-gard-chamber-access",
+      "parentId": "morte-map-joyous-gard",
+      "childId": "morte-map-joyous-gard-bedchamber",
+      "eventId": "morte-book-10-chapter-88-source-4"
+    },
+    {
+      "id": "morte-place-tintagil-castle",
+      "parentId": "morte-map-tintagil",
+      "childId": "morte-map-tintagil-chambers",
+      "eventId": "morte-book-8-chapter-8-source-5"
+    },
+    {
+      "id": "morte-place-tintagil-garden-access",
+      "parentId": "morte-map-tintagil",
+      "childId": "morte-map-tintagil-garden",
+      "eventId": "morte-book-9-chapter-19-source-3"
+    },
+    {
+      "id": "morte-place-tintagil-isoud-rooms",
+      "parentId": "morte-map-tintagil",
+      "childId": "morte-map-tintagil-isoud-rooms",
+      "eventId": "morte-book-8-chapter-34-source-7"
+    },
+    {
+      "id": "morte-place-benwick-siege-camp",
+      "parentId": "morte-map-benwick",
+      "childId": "morte-map-benwick-siege-camp",
+      "eventId": "morte-book-20-chapter-19-source-9"
+    },
+    {
+      "id": "morte-place-gore-white-abbey-cave-access",
+      "parentId": "morte-map-gore-white-abbey",
+      "childId": "morte-map-gore-abbey-crypt",
+      "eventId": "morte-book-17-chapter-18-source-7"
+    },
+    {
+      "id": "morte-place-sarras-hermitage-access",
+      "parentId": "morte-map-sarras",
+      "childId": "morte-map-sarras-hermitage",
+      "eventId": "morte-book-17-chapter-23-source-2"
+    },
+    {
+      "id": "morte-place-sarras-prison-access",
+      "parentId": "morte-map-sarras",
+      "childId": "morte-map-sarras-prison",
+      "eventId": "morte-book-17-chapter-22-source"
+    }
+  ],
+  "itemArt": [],
+  "portraits": []
+}

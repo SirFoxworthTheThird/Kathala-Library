@@ -1,0 +1,40 @@
+{
+  "status": "AUTOMATED OMISSION SCREEN; long gaps require source review; not visual proofreading",
+  "method": "Seven-word exact anchors with monotonic order; gaps over 80 words recorded in full. OCR line-end hyphenation joined; case and punctuation ignored.",
+  "volumes": [
+    {
+      "volume": 1,
+      "ocrWords": 193862,
+      "transcriptionWords": 173270,
+      "orderedExactAnchors": 23509,
+      "firstAnchor": [
+        10416,
+        0
+      ],
+      "lastAnchor": [
+        185024,
+        173258
+      ],
+      "transcriptionWordsBeforeFirstAnchor": 0,
+      "transcriptionWordsAfterLastAnchor": 5,
+      "longGaps": []
+    },
+    {
+      "volume": 2,
+      "ocrWords": 187686,
+      "transcriptionWords": 173037,
+      "orderedExactAnchors": 23676,
+      "firstAnchor": [
+        259,
+        1
+      ],
+      "lastAnchor": [
+        174608,
+        173028
+      ],
+      "transcriptionWordsBeforeFirstAnchor": 1,
+      "transcriptionWordsAfterLastAnchor": 2,
+      "longGaps": []
+    }
+  ]
+}

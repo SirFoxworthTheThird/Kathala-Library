@@ -1,3 +1,4 @@
+import { readLibraryWorldSources } from './library-world-sources.mjs'
 import { describe, it, expect } from 'vitest'
 
 /**
@@ -18,14 +19,9 @@ import { describe, it, expect } from 'vitest'
  * bury a writer's own lore the moment they wrote it. So the fix is in the data,
  * and this is the rule that keeps it there.
  *
- * Read through `import.meta.glob` rather than `node:fs`, which passes vitest and
- * then fails `tsc -b` for want of node types. This project has been caught by
- * that twice.
  */
 
-const worldFiles = import.meta.glob('../library/*.pwk', {
-  eager: true, query: '?raw', import: 'default',
-}) as Record<string, string>
+const worldFiles = readLibraryWorldSources()
 
 interface Lore { id: string; title: string; visibleFromEventId: string | null }
 interface Event { id: string; chapterId: string }

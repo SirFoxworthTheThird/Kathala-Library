@@ -1,3 +1,4 @@
+import { readLibraryWorldSources } from './library-world-sources.mjs'
 import { describe, it, expect } from 'vitest'
 
 /**
@@ -17,15 +18,10 @@ import { describe, it, expect } from 'vitest'
  * web rather than in the book"* — true about what the record said, and wrong
  * about the book: the picture was in the folder beside the `.pwk`.
  *
- * Read through `import.meta.glob` rather than `node:fs`, which passes vitest
- * and then fails `tsc -b` for want of node types. This project has been caught
- * by that twice.
  */
 
 /** Every shipped `.pwk`, as text. */
-const worldFiles = import.meta.glob('../library/*.pwk', {
-  eager: true, query: '?raw', import: 'default',
-}) as Record<string, string>
+const worldFiles = readLibraryWorldSources()
 
 /** Every file under `library/`, by URL, so a named path can be checked. */
 const shipped = import.meta.glob('../library/**/*', {

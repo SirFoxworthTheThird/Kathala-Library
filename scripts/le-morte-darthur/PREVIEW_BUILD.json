@@ -1,0 +1,25 @@
+{
+  "scope": "Library package and linked artwork",
+  "reproducible": true,
+  "sha256": "1727eaf4ae01f93956b64bf51fdafe44d5cdcf3a7fb3e6882c073f65c9898199",
+  "bytes": 15404969,
+  "coverSha256": "5db92f7fea68cbd9d9d395c2c8fec8b9992d4d87a6c566bd405ff301e4b0973f",
+  "catalogueReproduced": true,
+  "counts": {
+    "chapters": 507,
+    "events": 5130,
+    "characters": 840,
+    "characterSnapshots": 14175,
+    "mapLayers": 456,
+    "locationMarkers": 1331,
+    "items": 56,
+    "itemSnapshots": 164,
+    "relationships": 183,
+    "knowledgeFacts": 60,
+    "knowledgeReveals": 76,
+    "blobs": 1039,
+    "portraits": 475,
+    "illustratedItems": 56,
+    "illustratedLocations": 51
+  }
+}

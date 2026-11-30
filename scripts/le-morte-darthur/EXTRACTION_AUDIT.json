@@ -1,0 +1,4660 @@
+{
+  "status": "SOURCE EXTRACTION; scan-comparison and narrative scene review are separate gates",
+  "sections": 507,
+  "narrativeChapters": 503,
+  "bookChapterCounts": [
+    27,
+    19,
+    15,
+    28,
+    12,
+    18,
+    35,
+    41,
+    43,
+    88,
+    14,
+    14,
+    20,
+    10,
+    6,
+    17,
+    23,
+    25,
+    13,
+    22,
+    13
+  ],
+  "retainedSha256": "5623444292296d1d54753d83f832a9d9945052f2b1346f8f6b0f407ea5d23a7a",
+  "pages": {
+    "1": [
+      {
+        "index": 9,
+        "printed": "vii",
+        "quality": 4
+      },
+      {
+        "index": 10,
+        "printed": "viii",
+        "quality": 4
+      },
+      {
+        "index": 11,
+        "printed": "ix",
+        "quality": 4
+      },
+      {
+        "index": 12,
+        "printed": "x",
+        "quality": 4
+      },
+      {
+        "index": 13,
+        "printed": "xi",
+        "quality": 4
+      },
+      {
+        "index": 14,
+        "printed": "xii",
+        "quality": 4
+      },
+      {
+        "index": 15,
+        "printed": "xiii",
+        "quality": 4
+      },
+      {
+        "index": 16,
+        "printed": "xiv",
+        "quality": 4
+      },
+      {
+        "index": 17,
+        "printed": "xv",
+        "quality": 4
+      },
+      {
+        "index": 18,
+        "printed": "xvi",
+        "quality": 4
+      },
+      {
+        "index": 19,
+        "printed": "xvii",
+        "quality": 4
+      },
+      {
+        "index": 20,
+        "printed": "xviii",
+        "quality": 4
+      },
+      {
+        "index": 21,
+        "printed": "xix",
+        "quality": 4
+      },
+      {
+        "index": 22,
+        "printed": "xx",
+        "quality": 4
+      },
+      {
+        "index": 23,
+        "printed": "xxi",
+        "quality": 4
+      },
+      {
+        "index": 24,
+        "printed": "xxii",
+        "quality": 4
+      },
+      {
+        "index": 25,
+        "printed": "xxiii",
+        "quality": 4
+      },
+      {
+        "index": 26,
+        "printed": "xxiv",
+        "quality": 4
+      },
+      {
+        "index": 27,
+        "printed": "xxv",
+        "quality": 4
+      },
+      {
+        "index": 28,
+        "printed": "xxvi",
+        "quality": 4
+      },
+      {
+        "index": 29,
+        "printed": "–",
+        "quality": 4
+      },
+      {
+        "index": 31,
+        "printed": "1",
+        "quality": 3
+      },
+      {
+        "index": 32,
+        "printed": "2",
+        "quality": 3
+      },
+      {
+        "index": 33,
+        "printed": "3",
+        "quality": 3
+      },
+      {
+        "index": 34,
+        "printed": "4",
+        "quality": 3
+      },
+      {
+        "index": 35,
+        "printed": "5",
+        "quality": 4
+      },
+      {
+        "index": 36,
+        "printed": "6",
+        "quality": 4
+      },
+      {
+        "index": 37,
+        "printed": "7",
+        "quality": 4
+      },
+      {
+        "index": 38,
+        "printed": "8",
+        "quality": 4
+      },
+      {
+        "index": 39,
+        "printed": "9",
+        "quality": 4
+      },
+      {
+        "index": 40,
+        "printed": "10",
+        "quality": 4
+      },
+      {
+        "index": 41,
+        "printed": "11",
+        "quality": 4
+      },
+      {
+        "index": 42,
+        "printed": "12",
+        "quality": 4
+      },
+      {
+        "index": 43,
+        "printed": "13",
+        "quality": 4
+      },
+      {
+        "index": 44,
+        "printed": "14",
+        "quality": 4
+      },
+      {
+        "index": 45,
+        "printed": "15",
+        "quality": 4
+      },
+      {
+        "index": 46,
+        "printed": "16",
+        "quality": 4
+      },
+      {
+        "index": 47,
+        "printed": "17",
+        "quality": 4
+      },
+      {
+        "index": 48,
+        "printed": "18",
+        "quality": 4
+      },
+      {
+        "index": 49,
+        "printed": "19",
+        "quality": 4
+      },
+      {
+        "index": 50,
+        "printed": "20",
+        "quality": 4
+      },
+      {
+        "index": 51,
+        "printed": "21",
+        "quality": 4
+      },
+      {
+        "index": 52,
+        "printed": "22",
+        "quality": 4
+      },
+      {
+        "index": 53,
+        "printed": "23",
+        "quality": 4
+      },
+      {
+        "index": 54,
+        "printed": "24",
+        "quality": 4
+      },
+      {
+        "index": 55,
+        "printed": "25",
+        "quality": 4
+      },
+      {
+        "index": 56,
+        "printed": "26",
+        "quality": 4
+      },
+      {
+        "index": 57,
+        "printed": "27",
+        "quality": 4
+      },
+      {
+        "index": 58,
+        "printed": "28",
+        "quality": 4
+      },
+      {
+        "index": 59,
+        "printed": "29",
+        "quality": 4
+      },
+      {
+        "index": 60,
+        "printed": "30",
+        "quality": 4
+      },
+      {
+        "index": 61,
+        "printed": "31",
+        "quality": 4
+      },
+      {
+        "index": 62,
+        "printed": "32",
+        "quality": 4
+      },
+      {
+        "index": 63,
+        "printed": "33",
+        "quality": 4
+      },
+      {
+        "index": 64,
+        "printed": "34",
+        "quality": 4
+      },
+      {
+        "index": 65,
+        "printed": "35",
+        "quality": 4
+      },
+      {
+        "index": 66,
+        "printed": "36",
+        "quality": 4
+      },
+      {
+        "index": 67,
+        "printed": "37",
+        "quality": 4
+      },
+      {
+        "index": 68,
+        "printed": "38",
+        "quality": 4
+      },
+      {
+        "index": 69,
+        "printed": "39",
+        "quality": 4
+      },
+      {
+        "index": 70,
+        "printed": "40",
+        "quality": 4
+      },
+      {
+        "index": 71,
+        "printed": "41",
+        "quality": 3
+      },
+      {
+        "index": 72,
+        "printed": "42",
+        "quality": 3
+      },
+      {
+        "index": 73,
+        "printed": "43",
+        "quality": 3
+      },
+      {
+        "index": 74,
+        "printed": "44",
+        "quality": 3
+      },
+      {
+        "index": 75,
+        "printed": "45",
+        "quality": 3
+      },
+      {
+        "index": 76,
+        "printed": "46",
+        "quality": 3
+      },
+      {
+        "index": 77,
+        "printed": "47",
+        "quality": 3
+      },
+      {
+        "index": 78,
+        "printed": "48",
+        "quality": 3
+      },
+      {
+        "index": 79,
+        "printed": "49",
+        "quality": 3
+      },
+      {
+        "index": 80,
+        "printed": "50",
+        "quality": 3
+      },
+      {
+        "index": 81,
+        "printed": "51",
+        "quality": 3
+      },
+      {
+        "index": 82,
+        "printed": "52",
+        "quality": 3
+      },
+      {
+        "index": 83,
+        "printed": "53",
+        "quality": 3
+      },
+      {
+        "index": 84,
+        "printed": "54",
+        "quality": 3
+      },
+      {
+        "index": 85,
+        "printed": "55",
+        "quality": 3
+      },
+      {
+        "index": 86,
+        "printed": "56",
+        "quality": 3
+      },
+      {
+        "index": 87,
+        "printed": "57",
+        "quality": 3
+      },
+      {
+        "index": 88,
+        "printed": "58",
+        "quality": 3
+      },
+      {
+        "index": 89,
+        "printed": "59",
+        "quality": 3
+      },
+      {
+        "index": 90,
+        "printed": "60",
+        "quality": 3
+      },
+      {
+        "index": 91,
+        "printed": "61",
+        "quality": 3
+      },
+      {
+        "index": 92,
+        "printed": "62",
+        "quality": 3
+      },
+      {
+        "index": 93,
+        "printed": "63",
+        "quality": 3
+      },
+      {
+        "index": 94,
+        "printed": "64",
+        "quality": 3
+      },
+      {
+        "index": 95,
+        "printed": "65",
+        "quality": 3
+      },
+      {
+        "index": 96,
+        "printed": "66",
+        "quality": 3
+      },
+      {
+        "index": 97,
+        "printed": "67",
+        "quality": 3
+      },
+      {
+        "index": 98,
+        "printed": "68",
+        "quality": 3
+      },
+      {
+        "index": 99,
+        "printed": "69",
+        "quality": 3
+      },
+      {
+        "index": 100,
+        "printed": "70",
+        "quality": 3
+      },
+      {
+        "index": 101,
+        "printed": "71",
+        "quality": 4
+      },
+      {
+        "index": 102,
+        "printed": "72",
+        "quality": 3
+      },
+      {
+        "index": 103,
+        "printed": "73",
+        "quality": 3
+      },
+      {
+        "index": 104,
+        "printed": "74",
+        "quality": 3
+      },
+      {
+        "index": 105,
+        "printed": "75",
+        "quality": 3
+      },
+      {
+        "index": 106,
+        "printed": "76",
+        "quality": 3
+      },
+      {
+        "index": 107,
+        "printed": "77",
+        "quality": 3
+      },
+      {
+        "index": 108,
+        "printed": "78",
+        "quality": 3
+      },
+      {
+        "index": 109,
+        "printed": "79",
+        "quality": 3
+      },
+      {
+        "index": 110,
+        "printed": "80",
+        "quality": 3
+      },
+      {
+        "index": 111,
+        "printed": "81",
+        "quality": 3
+      },
+      {
+        "index": 112,
+        "printed": "82",
+        "quality": 3
+      },
+      {
+        "index": 113,
+        "printed": "83",
+        "quality": 3
+      },
+      {
+        "index": 114,
+        "printed": "84",
+        "quality": 3
+      },
+      {
+        "index": 115,
+        "printed": "85",
+        "quality": 3
+      },
+      {
+        "index": 116,
+        "printed": "86",
+        "quality": 3
+      },
+      {
+        "index": 117,
+        "printed": "87",
+        "quality": 3
+      },
+      {
+        "index": 118,
+        "printed": "88",
+        "quality": 3
+      },
+      {
+        "index": 119,
+        "printed": "89",
+        "quality": 3
+      },
+      {
+        "index": 120,
+        "printed": "90",
+        "quality": 4
+      },
+      {
+        "index": 121,
+        "printed": "91",
+        "quality": 4
+      },
+      {
+        "index": 122,
+        "printed": "92",
+        "quality": 3
+      },
+      {
+        "index": 123,
+        "printed": "93",
+        "quality": 3
+      },
+      {
+        "index": 124,
+        "printed": "94",
+        "quality": 3
+      },
+      {
+        "index": 125,
+        "printed": "95",
+        "quality": 3
+      },
+      {
+        "index": 126,
+        "printed": "96",
+        "quality": 3
+      },
+      {
+        "index": 127,
+        "printed": "97",
+        "quality": 3
+      },
+      {
+        "index": 128,
+        "printed": "98",
+        "quality": 3
+      },
+      {
+        "index": 129,
+        "printed": "99",
+        "quality": 3
+      },
+      {
+        "index": 130,
+        "printed": "100",
+        "quality": 3
+      },
+      {
+        "index": 131,
+        "printed": "101",
+        "quality": 3
+      },
+      {
+        "index": 132,
+        "printed": "102",
+        "quality": 4
+      },
+      {
+        "index": 133,
+        "printed": "103",
+        "quality": 4
+      },
+      {
+        "index": 134,
+        "printed": "104",
+        "quality": 3
+      },
+      {
+        "index": 135,
+        "printed": "105",
+        "quality": 3
+      },
+      {
+        "index": 136,
+        "printed": "106",
+        "quality": 3
+      },
+      {
+        "index": 137,
+        "printed": "107",
+        "quality": 3
+      },
+      {
+        "index": 138,
+        "printed": "108",
+        "quality": 3
+      },
+      {
+        "index": 139,
+        "printed": "109",
+        "quality": 3
+      },
+      {
+        "index": 140,
+        "printed": "110",
+        "quality": 3
+      },
+      {
+        "index": 141,
+        "printed": "111",
+        "quality": 3
+      },
+      {
+        "index": 142,
+        "printed": "112",
+        "quality": 3
+      },
+      {
+        "index": 143,
+        "printed": "113",
+        "quality": 3
+      },
+      {
+        "index": 144,
+        "printed": "114",
+        "quality": 3
+      },
+      {
+        "index": 145,
+        "printed": "115",
+        "quality": 3
+      },
+      {
+        "index": 146,
+        "printed": "116",
+        "quality": 3
+      },
+      {
+        "index": 147,
+        "printed": "117",
+        "quality": 3
+      },
+      {
+        "index": 148,
+        "printed": "118",
+        "quality": 3
+      },
+      {
+        "index": 149,
+        "printed": "119",
+        "quality": 3
+      },
+      {
+        "index": 150,
+        "printed": "120",
+        "quality": 3
+      },
+      {
+        "index": 151,
+        "printed": "121",
+        "quality": 3
+      },
+      {
+        "index": 152,
+        "printed": "122",
+        "quality": 3
+      },
+      {
+        "index": 153,
+        "printed": "123",
+        "quality": 3
+      },
+      {
+        "index": 154,
+        "printed": "124",
+        "quality": 3
+      },
+      {
+        "index": 155,
+        "printed": "125",
+        "quality": 3
+      },
+      {
+        "index": 156,
+        "printed": "126",
+        "quality": 3
+      },
+      {
+        "index": 157,
+        "printed": "127",
+        "quality": 3
+      },
+      {
+        "index": 158,
+        "printed": "128",
+        "quality": 3
+      },
+      {
+        "index": 159,
+        "printed": "129",
+        "quality": 3
+      },
+      {
+        "index": 160,
+        "printed": "130",
+        "quality": 3
+      },
+      {
+        "index": 161,
+        "printed": "131",
+        "quality": 3
+      },
+      {
+        "index": 162,
+        "printed": "132",
+        "quality": 3
+      },
+      {
+        "index": 163,
+        "printed": "133",
+        "quality": 3
+      },
+      {
+        "index": 164,
+        "printed": "134",
+        "quality": 3
+      },
+      {
+        "index": 165,
+        "printed": "135",
+        "quality": 3
+      },
+      {
+        "index": 166,
+        "printed": "136",
+        "quality": 3
+      },
+      {
+        "index": 167,
+        "printed": "137",
+        "quality": 3
+      },
+      {
+        "index": 168,
+        "printed": "138",
+        "quality": 3
+      },
+      {
+        "index": 169,
+        "printed": "139",
+        "quality": 3
+      },
+      {
+        "index": 170,
+        "printed": "140",
+        "quality": 3
+      },
+      {
+        "index": 171,
+        "printed": "141",
+        "quality": 3
+      },
+      {
+        "index": 172,
+        "printed": "142",
+        "quality": 3
+      },
+      {
+        "index": 173,
+        "printed": "143",
+        "quality": 3
+      },
+      {
+        "index": 174,
+        "printed": "144",
+        "quality": 3
+      },
+      {
+        "index": 175,
+        "printed": "145",
+        "quality": 3
+      },
+      {
+        "index": 176,
+        "printed": "146",
+        "quality": 3
+      },
+      {
+        "index": 177,
+        "printed": "147",
+        "quality": 3
+      },
+      {
+        "index": 178,
+        "printed": "148",
+        "quality": 3
+      },
+      {
+        "index": 179,
+        "printed": "149",
+        "quality": 3
+      },
+      {
+        "index": 180,
+        "printed": "150",
+        "quality": 3
+      },
+      {
+        "index": 181,
+        "printed": "151",
+        "quality": 3
+      },
+      {
+        "index": 182,
+        "printed": "152",
+        "quality": 3
+      },
+      {
+        "index": 183,
+        "printed": "153",
+        "quality": 3
+      },
+      {
+        "index": 184,
+        "printed": "154",
+        "quality": 3
+      },
+      {
+        "index": 185,
+        "printed": "155",
+        "quality": 3
+      },
+      {
+        "index": 186,
+        "printed": "156",
+        "quality": 3
+      },
+      {
+        "index": 187,
+        "printed": "157",
+        "quality": 3
+      },
+      {
+        "index": 188,
+        "printed": "158",
+        "quality": 3
+      },
+      {
+        "index": 189,
+        "printed": "159",
+        "quality": 3
+      },
+      {
+        "index": 190,
+        "printed": "160",
+        "quality": 3
+      },
+      {
+        "index": 191,
+        "printed": "161",
+        "quality": 3
+      },
+      {
+        "index": 192,
+        "printed": "162",
+        "quality": 3
+      },
+      {
+        "index": 193,
+        "printed": "163",
+        "quality": 3
+      },
+      {
+        "index": 194,
+        "printed": "164",
+        "quality": 4
+      },
+      {
+        "index": 195,
+        "printed": "165",
+        "quality": 3
+      },
+      {
+        "index": 196,
+        "printed": "166",
+        "quality": 3
+      },
+      {
+        "index": 197,
+        "printed": "167",
+        "quality": 3
+      },
+      {
+        "index": 198,
+        "printed": "168",
+        "quality": 3
+      },
+      {
+        "index": 199,
+        "printed": "169",
+        "quality": 3
+      },
+      {
+        "index": 200,
+        "printed": "170",
+        "quality": 3
+      },
+      {
+        "index": 201,
+        "printed": "171",
+        "quality": 3
+      },
+      {
+        "index": 202,
+        "printed": "172",
+        "quality": 3
+      },
+      {
+        "index": 203,
+        "printed": "173",
+        "quality": 3
+      },
+      {
+        "index": 204,
+        "printed": "174",
+        "quality": 3
+      },
+      {
+        "index": 205,
+        "printed": "175",
+        "quality": 3
+      },
+      {
+        "index": 206,
+        "printed": "176",
+        "quality": 3
+      },
+      {
+        "index": 207,
+        "printed": "177",
+        "quality": 3
+      },
+      {
+        "index": 208,
+        "printed": "178",
+        "quality": 3
+      },
+      {
+        "index": 209,
+        "printed": "179",
+        "quality": 3
+      },
+      {
+        "index": 210,
+        "printed": "180",
+        "quality": 3
+      },
+      {
+        "index": 211,
+        "printed": "181",
+        "quality": 3
+      },
+      {
+        "index": 212,
+        "printed": "182",
+        "quality": 3
+      },
+      {
+        "index": 213,
+        "printed": "183",
+        "quality": 3
+      },
+      {
+        "index": 214,
+        "printed": "184",
+        "quality": 3
+      },
+      {
+        "index": 215,
+        "printed": "185",
+        "quality": 3
+      },
+      {
+        "index": 216,
+        "printed": "186",
+        "quality": 3
+      },
+      {
+        "index": 217,
+        "printed": "187",
+        "quality": 3
+      },
+      {
+        "index": 218,
+        "printed": "188",
+        "quality": 3
+      },
+      {
+        "index": 219,
+        "printed": "189",
+        "quality": 3
+      },
+      {
+        "index": 220,
+        "printed": "190",
+        "quality": 3
+      },
+      {
+        "index": 221,
+        "printed": "191",
+        "quality": 3
+      },
+      {
+        "index": 222,
+        "printed": "192",
+        "quality": 3
+      },
+      {
+        "index": 223,
+        "printed": "193",
+        "quality": 3
+      },
+      {
+        "index": 224,
+        "printed": "194",
+        "quality": 3
+      },
+      {
+        "index": 225,
+        "printed": "195",
+        "quality": 3
+      },
+      {
+        "index": 226,
+        "printed": "196",
+        "quality": 3
+      },
+      {
+        "index": 227,
+        "printed": "197",
+        "quality": 3
+      },
+      {
+        "index": 228,
+        "printed": "198",
+        "quality": 3
+      },
+      {
+        "index": 229,
+        "printed": "199",
+        "quality": 3
+      },
+      {
+        "index": 230,
+        "printed": "200",
+        "quality": 3
+      },
+      {
+        "index": 231,
+        "printed": "201",
+        "quality": 3
+      },
+      {
+        "index": 232,
+        "printed": "202",
+        "quality": 3
+      },
+      {
+        "index": 233,
+        "printed": "203",
+        "quality": 3
+      },
+      {
+        "index": 234,
+        "printed": "204",
+        "quality": 3
+      },
+      {
+        "index": 235,
+        "printed": "205",
+        "quality": 3
+      },
+      {
+        "index": 236,
+        "printed": "206",
+        "quality": 3
+      },
+      {
+        "index": 237,
+        "printed": "207",
+        "quality": 3
+      },
+      {
+        "index": 238,
+        "printed": "208",
+        "quality": 3
+      },
+      {
+        "index": 239,
+        "printed": "209",
+        "quality": 3
+      },
+      {
+        "index": 240,
+        "printed": "210",
+        "quality": 4
+      },
+      {
+        "index": 241,
+        "printed": "211",
+        "quality": 3
+      },
+      {
+        "index": 242,
+        "printed": "212",
+        "quality": 3
+      },
+      {
+        "index": 243,
+        "printed": "213",
+        "quality": 3
+      },
+      {
+        "index": 244,
+        "printed": "214",
+        "quality": 3
+      },
+      {
+        "index": 245,
+        "printed": "215",
+        "quality": 3
+      },
+      {
+        "index": 246,
+        "printed": "216",
+        "quality": 3
+      },
+      {
+        "index": 247,
+        "printed": "217",
+        "quality": 3
+      },
+      {
+        "index": 248,
+        "printed": "218",
+        "quality": 3
+      },
+      {
+        "index": 249,
+        "printed": "219",
+        "quality": 3
+      },
+      {
+        "index": 250,
+        "printed": "220",
+        "quality": 3
+      },
+      {
+        "index": 251,
+        "printed": "221",
+        "quality": 3
+      },
+      {
+        "index": 252,
+        "printed": "222",
+        "quality": 3
+      },
+      {
+        "index": 253,
+        "printed": "223",
+        "quality": 3
+      },
+      {
+        "index": 254,
+        "printed": "224",
+        "quality": 3
+      },
+      {
+        "index": 255,
+        "printed": "225",
+        "quality": 3
+      },
+      {
+        "index": 256,
+        "printed": "226",
+        "quality": 3
+      },
+      {
+        "index": 257,
+        "printed": "227",
+        "quality": 3
+      },
+      {
+        "index": 258,
+        "printed": "228",
+        "quality": 3
+      },
+      {
+        "index": 259,
+        "printed": "229",
+        "quality": 3
+      },
+      {
+        "index": 260,
+        "printed": "230",
+        "quality": 3
+      },
+      {
+        "index": 261,
+        "printed": "231",
+        "quality": 3
+      },
+      {
+        "index": 262,
+        "printed": "232",
+        "quality": 3
+      },
+      {
+        "index": 263,
+        "printed": "233",
+        "quality": 3
+      },
+      {
+        "index": 264,
+        "printed": "234",
+        "quality": 3
+      },
+      {
+        "index": 265,
+        "printed": "235",
+        "quality": 3
+      },
+      {
+        "index": 266,
+        "printed": "236",
+        "quality": 3
+      },
+      {
+        "index": 267,
+        "printed": "237",
+        "quality": 3
+      },
+      {
+        "index": 268,
+        "printed": "238",
+        "quality": 4
+      },
+      {
+        "index": 269,
+        "printed": "239",
+        "quality": 3
+      },
+      {
+        "index": 270,
+        "printed": "240",
+        "quality": 3
+      },
+      {
+        "index": 271,
+        "printed": "241",
+        "quality": 3
+      },
+      {
+        "index": 272,
+        "printed": "242",
+        "quality": 3
+      },
+      {
+        "index": 273,
+        "printed": "243",
+        "quality": 3
+      },
+      {
+        "index": 274,
+        "printed": "244",
+        "quality": 3
+      },
+      {
+        "index": 275,
+        "printed": "245",
+        "quality": 3
+      },
+      {
+        "index": 276,
+        "printed": "246",
+        "quality": 3
+      },
+      {
+        "index": 277,
+        "printed": "247",
+        "quality": 3
+      },
+      {
+        "index": 278,
+        "printed": "248",
+        "quality": 3
+      },
+      {
+        "index": 279,
+        "printed": "249",
+        "quality": 3
+      },
+      {
+        "index": 280,
+        "printed": "250",
+        "quality": 3
+      },
+      {
+        "index": 281,
+        "printed": "251",
+        "quality": 3
+      },
+      {
+        "index": 282,
+        "printed": "252",
+        "quality": 3
+      },
+      {
+        "index": 283,
+        "printed": "253",
+        "quality": 3
+      },
+      {
+        "index": 284,
+        "printed": "254",
+        "quality": 3
+      },
+      {
+        "index": 285,
+        "printed": "255",
+        "quality": 3
+      },
+      {
+        "index": 286,
+        "printed": "256",
+        "quality": 3
+      },
+      {
+        "index": 287,
+        "printed": "257",
+        "quality": 3
+      },
+      {
+        "index": 288,
+        "printed": "258",
+        "quality": 3
+      },
+      {
+        "index": 289,
+        "printed": "259",
+        "quality": 3
+      },
+      {
+        "index": 290,
+        "printed": "260",
+        "quality": 3
+      },
+      {
+        "index": 291,
+        "printed": "261",
+        "quality": 3
+      },
+      {
+        "index": 292,
+        "printed": "262",
+        "quality": 3
+      },
+      {
+        "index": 293,
+        "printed": "263",
+        "quality": 3
+      },
+      {
+        "index": 294,
+        "printed": "264",
+        "quality": 3
+      },
+      {
+        "index": 295,
+        "printed": "265",
+        "quality": 3
+      },
+      {
+        "index": 296,
+        "printed": "266",
+        "quality": 3
+      },
+      {
+        "index": 297,
+        "printed": "267",
+        "quality": 3
+      },
+      {
+        "index": 298,
+        "printed": "268",
+        "quality": 3
+      },
+      {
+        "index": 299,
+        "printed": "269",
+        "quality": 3
+      },
+      {
+        "index": 300,
+        "printed": "270",
+        "quality": 3
+      },
+      {
+        "index": 301,
+        "printed": "271",
+        "quality": 3
+      },
+      {
+        "index": 302,
+        "printed": "272",
+        "quality": 3
+      },
+      {
+        "index": 303,
+        "printed": "273",
+        "quality": 3
+      },
+      {
+        "index": 304,
+        "printed": "274",
+        "quality": 3
+      },
+      {
+        "index": 305,
+        "printed": "275",
+        "quality": 3
+      },
+      {
+        "index": 306,
+        "printed": "276",
+        "quality": 3
+      },
+      {
+        "index": 307,
+        "printed": "277",
+        "quality": 3
+      },
+      {
+        "index": 308,
+        "printed": "278",
+        "quality": 3
+      },
+      {
+        "index": 309,
+        "printed": "279",
+        "quality": 3
+      },
+      {
+        "index": 310,
+        "printed": "280",
+        "quality": 3
+      },
+      {
+        "index": 311,
+        "printed": "281",
+        "quality": 3
+      },
+      {
+        "index": 312,
+        "printed": "282",
+        "quality": 3
+      },
+      {
+        "index": 313,
+        "printed": "283",
+        "quality": 3
+      },
+      {
+        "index": 314,
+        "printed": "284",
+        "quality": 3
+      },
+      {
+        "index": 315,
+        "printed": "285",
+        "quality": 3
+      },
+      {
+        "index": 316,
+        "printed": "286",
+        "quality": 3
+      },
+      {
+        "index": 317,
+        "printed": "287",
+        "quality": 3
+      },
+      {
+        "index": 318,
+        "printed": "288",
+        "quality": 3
+      },
+      {
+        "index": 319,
+        "printed": "289",
+        "quality": 3
+      },
+      {
+        "index": 320,
+        "printed": "290",
+        "quality": 3
+      },
+      {
+        "index": 321,
+        "printed": "291",
+        "quality": 3
+      },
+      {
+        "index": 322,
+        "printed": "292",
+        "quality": 3
+      },
+      {
+        "index": 323,
+        "printed": "293",
+        "quality": 3
+      },
+      {
+        "index": 324,
+        "printed": "294",
+        "quality": 3
+      },
+      {
+        "index": 325,
+        "printed": "295",
+        "quality": 3
+      },
+      {
+        "index": 326,
+        "printed": "296",
+        "quality": 3
+      },
+      {
+        "index": 327,
+        "printed": "297",
+        "quality": 3
+      },
+      {
+        "index": 328,
+        "printed": "298",
+        "quality": 3
+      },
+      {
+        "index": 329,
+        "printed": "299",
+        "quality": 3
+      },
+      {
+        "index": 330,
+        "printed": "300",
+        "quality": 3
+      },
+      {
+        "index": 331,
+        "printed": "301",
+        "quality": 3
+      },
+      {
+        "index": 332,
+        "printed": "302",
+        "quality": 3
+      },
+      {
+        "index": 333,
+        "printed": "303",
+        "quality": 3
+      },
+      {
+        "index": 334,
+        "printed": "304",
+        "quality": 3
+      },
+      {
+        "index": 335,
+        "printed": "305",
+        "quality": 3
+      },
+      {
+        "index": 336,
+        "printed": "306",
+        "quality": 3
+      },
+      {
+        "index": 337,
+        "printed": "307",
+        "quality": 3
+      },
+      {
+        "index": 338,
+        "printed": "308",
+        "quality": 3
+      },
+      {
+        "index": 339,
+        "printed": "309",
+        "quality": 3
+      },
+      {
+        "index": 340,
+        "printed": "310",
+        "quality": 3
+      },
+      {
+        "index": 341,
+        "printed": "311",
+        "quality": 3
+      },
+      {
+        "index": 342,
+        "printed": "312",
+        "quality": 3
+      },
+      {
+        "index": 343,
+        "printed": "313",
+        "quality": 3
+      },
+      {
+        "index": 344,
+        "printed": "314",
+        "quality": 3
+      },
+      {
+        "index": 345,
+        "printed": "315",
+        "quality": 3
+      },
+      {
+        "index": 346,
+        "printed": "316",
+        "quality": 3
+      },
+      {
+        "index": 347,
+        "printed": "317",
+        "quality": 3
+      },
+      {
+        "index": 348,
+        "printed": "318",
+        "quality": 3
+      },
+      {
+        "index": 349,
+        "printed": "319",
+        "quality": 3
+      },
+      {
+        "index": 350,
+        "printed": "320",
+        "quality": 3
+      },
+      {
+        "index": 351,
+        "printed": "321",
+        "quality": 3
+      },
+      {
+        "index": 352,
+        "printed": "322",
+        "quality": 3
+      },
+      {
+        "index": 353,
+        "printed": "323",
+        "quality": 3
+      },
+      {
+        "index": 354,
+        "printed": "324",
+        "quality": 3
+      },
+      {
+        "index": 355,
+        "printed": "325",
+        "quality": 3
+      },
+      {
+        "index": 356,
+        "printed": "326",
+        "quality": 3
+      },
+      {
+        "index": 357,
+        "printed": "327",
+        "quality": 3
+      },
+      {
+        "index": 358,
+        "printed": "328",
+        "quality": 3
+      },
+      {
+        "index": 359,
+        "printed": "329",
+        "quality": 3
+      },
+      {
+        "index": 360,
+        "printed": "330",
+        "quality": 3
+      },
+      {
+        "index": 361,
+        "printed": "331",
+        "quality": 3
+      },
+      {
+        "index": 362,
+        "printed": "332",
+        "quality": 3
+      },
+      {
+        "index": 363,
+        "printed": "333",
+        "quality": 3
+      },
+      {
+        "index": 364,
+        "printed": "334",
+        "quality": 3
+      },
+      {
+        "index": 365,
+        "printed": "335",
+        "quality": 3
+      },
+      {
+        "index": 366,
+        "printed": "336",
+        "quality": 3
+      },
+      {
+        "index": 367,
+        "printed": "337",
+        "quality": 3
+      },
+      {
+        "index": 368,
+        "printed": "338",
+        "quality": 3
+      },
+      {
+        "index": 369,
+        "printed": "339",
+        "quality": 3
+      },
+      {
+        "index": 370,
+        "printed": "340",
+        "quality": 3
+      },
+      {
+        "index": 371,
+        "printed": "341",
+        "quality": 3
+      },
+      {
+        "index": 372,
+        "printed": "342",
+        "quality": 3
+      },
+      {
+        "index": 373,
+        "printed": "343",
+        "quality": 3
+      },
+      {
+        "index": 374,
+        "printed": "344",
+        "quality": 3
+      },
+      {
+        "index": 375,
+        "printed": "345",
+        "quality": 3
+      },
+      {
+        "index": 376,
+        "printed": "346",
+        "quality": 3
+      },
+      {
+        "index": 377,
+        "printed": "347",
+        "quality": 3
+      },
+      {
+        "index": 378,
+        "printed": "348",
+        "quality": 3
+      },
+      {
+        "index": 379,
+        "printed": "349",
+        "quality": 3
+      },
+      {
+        "index": 380,
+        "printed": "350",
+        "quality": 3
+      },
+      {
+        "index": 381,
+        "printed": "351",
+        "quality": 3
+      },
+      {
+        "index": 382,
+        "printed": "352",
+        "quality": 3
+      },
+      {
+        "index": 383,
+        "printed": "353",
+        "quality": 3
+      },
+      {
+        "index": 384,
+        "printed": "354",
+        "quality": 3
+      },
+      {
+        "index": 385,
+        "printed": "355",
+        "quality": 3
+      },
+      {
+        "index": 386,
+        "printed": "356",
+        "quality": 3
+      },
+      {
+        "index": 387,
+        "printed": "357",
+        "quality": 3
+      },
+      {
+        "index": 388,
+        "printed": "358",
+        "quality": 3
+      },
+      {
+        "index": 389,
+        "printed": "359",
+        "quality": 3
+      },
+      {
+        "index": 390,
+        "printed": "360",
+        "quality": 3
+      },
+      {
+        "index": 391,
+        "printed": "361",
+        "quality": 3
+      },
+      {
+        "index": 392,
+        "printed": "362",
+        "quality": 3
+      },
+      {
+        "index": 393,
+        "printed": "363",
+        "quality": 3
+      },
+      {
+        "index": 394,
+        "printed": "364",
+        "quality": 3
+      },
+      {
+        "index": 395,
+        "printed": "365",
+        "quality": 3
+      },
+      {
+        "index": 396,
+        "printed": "366",
+        "quality": 3
+      },
+      {
+        "index": 397,
+        "printed": "367",
+        "quality": 3
+      },
+      {
+        "index": 398,
+        "printed": "368",
+        "quality": 3
+      },
+      {
+        "index": 399,
+        "printed": "369",
+        "quality": 3
+      },
+      {
+        "index": 400,
+        "printed": "370",
+        "quality": 3
+      },
+      {
+        "index": 401,
+        "printed": "371",
+        "quality": 3
+      },
+      {
+        "index": 402,
+        "printed": "372",
+        "quality": 3
+      },
+      {
+        "index": 403,
+        "printed": "373",
+        "quality": 3
+      },
+      {
+        "index": 404,
+        "printed": "374",
+        "quality": 3
+      },
+      {
+        "index": 405,
+        "printed": "375",
+        "quality": 3
+      },
+      {
+        "index": 406,
+        "printed": "376",
+        "quality": 3
+      },
+      {
+        "index": 407,
+        "printed": "377",
+        "quality": 3
+      },
+      {
+        "index": 408,
+        "printed": "378",
+        "quality": 3
+      },
+      {
+        "index": 409,
+        "printed": "379",
+        "quality": 3
+      },
+      {
+        "index": 410,
+        "printed": "380",
+        "quality": 3
+      },
+      {
+        "index": 411,
+        "printed": "381",
+        "quality": 3
+      },
+      {
+        "index": 412,
+        "printed": "382",
+        "quality": 3
+      },
+      {
+        "index": 413,
+        "printed": "383",
+        "quality": 3
+      },
+      {
+        "index": 414,
+        "printed": "384",
+        "quality": 3
+      },
+      {
+        "index": 415,
+        "printed": "385",
+        "quality": 3
+      },
+      {
+        "index": 416,
+        "printed": "386",
+        "quality": 3
+      },
+      {
+        "index": 417,
+        "printed": "387",
+        "quality": 3
+      },
+      {
+        "index": 418,
+        "printed": "388",
+        "quality": 3
+      },
+      {
+        "index": 419,
+        "printed": "389",
+        "quality": 3
+      },
+      {
+        "index": 420,
+        "printed": "390",
+        "quality": 3
+      },
+      {
+        "index": 421,
+        "printed": "391",
+        "quality": 3
+      },
+      {
+        "index": 422,
+        "printed": "392",
+        "quality": 4
+      },
+      {
+        "index": 423,
+        "printed": "393",
+        "quality": 3
+      },
+      {
+        "index": 424,
+        "printed": "394",
+        "quality": 3
+      },
+      {
+        "index": 425,
+        "printed": "395",
+        "quality": 3
+      },
+      {
+        "index": 426,
+        "printed": "396",
+        "quality": 3
+      },
+      {
+        "index": 427,
+        "printed": "397",
+        "quality": 3
+      },
+      {
+        "index": 428,
+        "printed": "398",
+        "quality": 3
+      },
+      {
+        "index": 429,
+        "printed": "399",
+        "quality": 3
+      },
+      {
+        "index": 430,
+        "printed": "400",
+        "quality": 3
+      },
+      {
+        "index": 431,
+        "printed": "401",
+        "quality": 3
+      }
+    ],
+    "2": [
+      {
+        "index": 5,
+        "printed": "1",
+        "quality": 3
+      },
+      {
+        "index": 6,
+        "printed": "2",
+        "quality": 4
+      },
+      {
+        "index": 7,
+        "printed": "3",
+        "quality": 4
+      },
+      {
+        "index": 8,
+        "printed": "4",
+        "quality": 4
+      },
+      {
+        "index": 9,
+        "printed": "5",
+        "quality": 4
+      },
+      {
+        "index": 10,
+        "printed": "6",
+        "quality": 3
+      },
+      {
+        "index": 11,
+        "printed": "7",
+        "quality": 4
+      },
+      {
+        "index": 12,
+        "printed": "8",
+        "quality": 4
+      },
+      {
+        "index": 13,
+        "printed": "9",
+        "quality": 3
+      },
+      {
+        "index": 14,
+        "printed": "10",
+        "quality": 3
+      },
+      {
+        "index": 15,
+        "printed": "11",
+        "quality": 3
+      },
+      {
+        "index": 16,
+        "printed": "12",
+        "quality": 3
+      },
+      {
+        "index": 17,
+        "printed": "13",
+        "quality": 3
+      },
+      {
+        "index": 18,
+        "printed": "14",
+        "quality": 3
+      },
+      {
+        "index": 19,
+        "printed": "15",
+        "quality": 3
+      },
+      {
+        "index": 20,
+        "printed": "16",
+        "quality": 3
+      },
+      {
+        "index": 21,
+        "printed": "17",
+        "quality": 3
+      },
+      {
+        "index": 22,
+        "printed": "18",
+        "quality": 3
+      },
+      {
+        "index": 23,
+        "printed": "19",
+        "quality": 3
+      },
+      {
+        "index": 24,
+        "printed": "20",
+        "quality": 3
+      },
+      {
+        "index": 25,
+        "printed": "21",
+        "quality": 3
+      },
+      {
+        "index": 26,
+        "printed": "22",
+        "quality": 3
+      },
+      {
+        "index": 27,
+        "printed": "23",
+        "quality": 3
+      },
+      {
+        "index": 28,
+        "printed": "24",
+        "quality": 3
+      },
+      {
+        "index": 29,
+        "printed": "25",
+        "quality": 3
+      },
+      {
+        "index": 30,
+        "printed": "26",
+        "quality": 3
+      },
+      {
+        "index": 31,
+        "printed": "27",
+        "quality": 3
+      },
+      {
+        "index": 32,
+        "printed": "28",
+        "quality": 3
+      },
+      {
+        "index": 33,
+        "printed": "29",
+        "quality": 3
+      },
+      {
+        "index": 34,
+        "printed": "30",
+        "quality": 3
+      },
+      {
+        "index": 35,
+        "printed": "31",
+        "quality": 3
+      },
+      {
+        "index": 36,
+        "printed": "32",
+        "quality": 3
+      },
+      {
+        "index": 37,
+        "printed": "33",
+        "quality": 3
+      },
+      {
+        "index": 38,
+        "printed": "34",
+        "quality": 3
+      },
+      {
+        "index": 39,
+        "printed": "35",
+        "quality": 3
+      },
+      {
+        "index": 40,
+        "printed": "36",
+        "quality": 3
+      },
+      {
+        "index": 41,
+        "printed": "37",
+        "quality": 3
+      },
+      {
+        "index": 42,
+        "printed": "38",
+        "quality": 3
+      },
+      {
+        "index": 43,
+        "printed": "39",
+        "quality": 3
+      },
+      {
+        "index": 44,
+        "printed": "40",
+        "quality": 3
+      },
+      {
+        "index": 45,
+        "printed": "41",
+        "quality": 3
+      },
+      {
+        "index": 46,
+        "printed": "42",
+        "quality": 3
+      },
+      {
+        "index": 47,
+        "printed": "43",
+        "quality": 3
+      },
+      {
+        "index": 48,
+        "printed": "44",
+        "quality": 3
+      },
+      {
+        "index": 49,
+        "printed": "45",
+        "quality": 3
+      },
+      {
+        "index": 50,
+        "printed": "46",
+        "quality": 3
+      },
+      {
+        "index": 51,
+        "printed": "47",
+        "quality": 3
+      },
+      {
+        "index": 52,
+        "printed": "48",
+        "quality": 3
+      },
+      {
+        "index": 53,
+        "printed": "49",
+        "quality": 3
+      },
+      {
+        "index": 54,
+        "printed": "50",
+        "quality": 3
+      },
+      {
+        "index": 55,
+        "printed": "51",
+        "quality": 3
+      },
+      {
+        "index": 56,
+        "printed": "52",
+        "quality": 3
+      },
+      {
+        "index": 57,
+        "printed": "53",
+        "quality": 3
+      },
+      {
+        "index": 58,
+        "printed": "54",
+        "quality": 3
+      },
+      {
+        "index": 59,
+        "printed": "55",
+        "quality": 3
+      },
+      {
+        "index": 60,
+        "printed": "56",
+        "quality": 3
+      },
+      {
+        "index": 61,
+        "printed": "57",
+        "quality": 3
+      },
+      {
+        "index": 62,
+        "printed": "58",
+        "quality": 3
+      },
+      {
+        "index": 63,
+        "printed": "59",
+        "quality": 3
+      },
+      {
+        "index": 64,
+        "printed": "60",
+        "quality": 3
+      },
+      {
+        "index": 65,
+        "printed": "61",
+        "quality": 3
+      },
+      {
+        "index": 66,
+        "printed": "62",
+        "quality": 3
+      },
+      {
+        "index": 67,
+        "printed": "63",
+        "quality": 3
+      },
+      {
+        "index": 68,
+        "printed": "64",
+        "quality": 3
+      },
+      {
+        "index": 69,
+        "printed": "65",
+        "quality": 3
+      },
+      {
+        "index": 70,
+        "printed": "66",
+        "quality": 3
+      },
+      {
+        "index": 71,
+        "printed": "67",
+        "quality": 3
+      },
+      {
+        "index": 72,
+        "printed": "68",
+        "quality": 3
+      },
+      {
+        "index": 73,
+        "printed": "69",
+        "quality": 3
+      },
+      {
+        "index": 74,
+        "printed": "70",
+        "quality": 3
+      },
+      {
+        "index": 75,
+        "printed": "71",
+        "quality": 3
+      },
+      {
+        "index": 76,
+        "printed": "72",
+        "quality": 3
+      },
+      {
+        "index": 77,
+        "printed": "73",
+        "quality": 3
+      },
+      {
+        "index": 78,
+        "printed": "74",
+        "quality": 3
+      },
+      {
+        "index": 79,
+        "printed": "75",
+        "quality": 3
+      },
+      {
+        "index": 80,
+        "printed": "76",
+        "quality": 3
+      },
+      {
+        "index": 81,
+        "printed": "77",
+        "quality": 3
+      },
+      {
+        "index": 82,
+        "printed": "78",
+        "quality": 3
+      },
+      {
+        "index": 83,
+        "printed": "79",
+        "quality": 3
+      },
+      {
+        "index": 84,
+        "printed": "80",
+        "quality": 3
+      },
+      {
+        "index": 85,
+        "printed": "81",
+        "quality": 3
+      },
+      {
+        "index": 86,
+        "printed": "82",
+        "quality": 3
+      },
+      {
+        "index": 87,
+        "printed": "83",
+        "quality": 3
+      },
+      {
+        "index": 88,
+        "printed": "84",
+        "quality": 3
+      },
+      {
+        "index": 89,
+        "printed": "85",
+        "quality": 3
+      },
+      {
+        "index": 90,
+        "printed": "86",
+        "quality": 3
+      },
+      {
+        "index": 91,
+        "printed": "87",
+        "quality": 3
+      },
+      {
+        "index": 92,
+        "printed": "88",
+        "quality": 3
+      },
+      {
+        "index": 93,
+        "printed": "89",
+        "quality": 3
+      },
+      {
+        "index": 94,
+        "printed": "90",
+        "quality": 3
+      },
+      {
+        "index": 95,
+        "printed": "91",
+        "quality": 3
+      },
+      {
+        "index": 96,
+        "printed": "92",
+        "quality": 3
+      },
+      {
+        "index": 97,
+        "printed": "93",
+        "quality": 3
+      },
+      {
+        "index": 98,
+        "printed": "94",
+        "quality": 3
+      },
+      {
+        "index": 99,
+        "printed": "95",
+        "quality": 3
+      },
+      {
+        "index": 100,
+        "printed": "96",
+        "quality": 3
+      },
+      {
+        "index": 101,
+        "printed": "97",
+        "quality": 3
+      },
+      {
+        "index": 102,
+        "printed": "98",
+        "quality": 3
+      },
+      {
+        "index": 103,
+        "printed": "99",
+        "quality": 3
+      },
+      {
+        "index": 104,
+        "printed": "100",
+        "quality": 3
+      },
+      {
+        "index": 105,
+        "printed": "101",
+        "quality": 3
+      },
+      {
+        "index": 106,
+        "printed": "102",
+        "quality": 3
+      },
+      {
+        "index": 107,
+        "printed": "103",
+        "quality": 3
+      },
+      {
+        "index": 108,
+        "printed": "104",
+        "quality": 3
+      },
+      {
+        "index": 109,
+        "printed": "105",
+        "quality": 3
+      },
+      {
+        "index": 110,
+        "printed": "106",
+        "quality": 3
+      },
+      {
+        "index": 111,
+        "printed": "107",
+        "quality": 3
+      },
+      {
+        "index": 112,
+        "printed": "108",
+        "quality": 3
+      },
+      {
+        "index": 113,
+        "printed": "109",
+        "quality": 3
+      },
+      {
+        "index": 114,
+        "printed": "110",
+        "quality": 3
+      },
+      {
+        "index": 115,
+        "printed": "111",
+        "quality": 3
+      },
+      {
+        "index": 116,
+        "printed": "112",
+        "quality": 3
+      },
+      {
+        "index": 117,
+        "printed": "113",
+        "quality": 3
+      },
+      {
+        "index": 118,
+        "printed": "114",
+        "quality": 3
+      },
+      {
+        "index": 119,
+        "printed": "115",
+        "quality": 3
+      },
+      {
+        "index": 120,
+        "printed": "116",
+        "quality": 3
+      },
+      {
+        "index": 121,
+        "printed": "117",
+        "quality": 3
+      },
+      {
+        "index": 122,
+        "printed": "118",
+        "quality": 3
+      },
+      {
+        "index": 123,
+        "printed": "119",
+        "quality": 3
+      },
+      {
+        "index": 124,
+        "printed": "120",
+        "quality": 3
+      },
+      {
+        "index": 125,
+        "printed": "121",
+        "quality": 3
+      },
+      {
+        "index": 126,
+        "printed": "122",
+        "quality": 3
+      },
+      {
+        "index": 127,
+        "printed": "123",
+        "quality": 3
+      },
+      {
+        "index": 128,
+        "printed": "124",
+        "quality": 3
+      },
+      {
+        "index": 129,
+        "printed": "125",
+        "quality": 3
+      },
+      {
+        "index": 130,
+        "printed": "126",
+        "quality": 3
+      },
+      {
+        "index": 131,
+        "printed": "127",
+        "quality": 3
+      },
+      {
+        "index": 132,
+        "printed": "128",
+        "quality": 3
+      },
+      {
+        "index": 133,
+        "printed": "129",
+        "quality": 3
+      },
+      {
+        "index": 134,
+        "printed": "130",
+        "quality": 3
+      },
+      {
+        "index": 135,
+        "printed": "131",
+        "quality": 3
+      },
+      {
+        "index": 136,
+        "printed": "132",
+        "quality": 3
+      },
+      {
+        "index": 137,
+        "printed": "133",
+        "quality": 3
+      },
+      {
+        "index": 138,
+        "printed": "134",
+        "quality": 3
+      },
+      {
+        "index": 139,
+        "printed": "135",
+        "quality": 3
+      },
+      {
+        "index": 140,
+        "printed": "136",
+        "quality": 3
+      },
+      {
+        "index": 141,
+        "printed": "137",
+        "quality": 3
+      },
+      {
+        "index": 142,
+        "printed": "138",
+        "quality": 3
+      },
+      {
+        "index": 143,
+        "printed": "139",
+        "quality": 3
+      },
+      {
+        "index": 144,
+        "printed": "140",
+        "quality": 3
+      },
+      {
+        "index": 145,
+        "printed": "141",
+        "quality": 3
+      },
+      {
+        "index": 146,
+        "printed": "142",
+        "quality": 3
+      },
+      {
+        "index": 147,
+        "printed": "143",
+        "quality": 3
+      },
+      {
+        "index": 148,
+        "printed": "144",
+        "quality": 3
+      },
+      {
+        "index": 149,
+        "printed": "145",
+        "quality": 3
+      },
+      {
+        "index": 150,
+        "printed": "146",
+        "quality": 3
+      },
+      {
+        "index": 151,
+        "printed": "147",
+        "quality": 3
+      },
+      {
+        "index": 152,
+        "printed": "148",
+        "quality": 3
+      },
+      {
+        "index": 153,
+        "printed": "149",
+        "quality": 3
+      },
+      {
+        "index": 154,
+        "printed": "150",
+        "quality": 3
+      },
+      {
+        "index": 155,
+        "printed": "151",
+        "quality": 3
+      },
+      {
+        "index": 156,
+        "printed": "152",
+        "quality": 3
+      },
+      {
+        "index": 157,
+        "printed": "153",
+        "quality": 3
+      },
+      {
+        "index": 158,
+        "printed": "154",
+        "quality": 3
+      },
+      {
+        "index": 159,
+        "printed": "155",
+        "quality": 3
+      },
+      {
+        "index": 160,
+        "printed": "156",
+        "quality": 3
+      },
+      {
+        "index": 161,
+        "printed": "157",
+        "quality": 3
+      },
+      {
+        "index": 162,
+        "printed": "158",
+        "quality": 3
+      },
+      {
+        "index": 163,
+        "printed": "159",
+        "quality": 3
+      },
+      {
+        "index": 164,
+        "printed": "160",
+        "quality": 3
+      },
+      {
+        "index": 165,
+        "printed": "161",
+        "quality": 3
+      },
+      {
+        "index": 166,
+        "printed": "162",
+        "quality": 3
+      },
+      {
+        "index": 167,
+        "printed": "163",
+        "quality": 3
+      },
+      {
+        "index": 168,
+        "printed": "164",
+        "quality": 3
+      },
+      {
+        "index": 169,
+        "printed": "165",
+        "quality": 3
+      },
+      {
+        "index": 170,
+        "printed": "166",
+        "quality": 3
+      },
+      {
+        "index": 171,
+        "printed": "167",
+        "quality": 3
+      },
+      {
+        "index": 172,
+        "printed": "168",
+        "quality": 3
+      },
+      {
+        "index": 173,
+        "printed": "169",
+        "quality": 3
+      },
+      {
+        "index": 174,
+        "printed": "170",
+        "quality": 3
+      },
+      {
+        "index": 175,
+        "printed": "171",
+        "quality": 3
+      },
+      {
+        "index": 176,
+        "printed": "172",
+        "quality": 3
+      },
+      {
+        "index": 177,
+        "printed": "173",
+        "quality": 3
+      },
+      {
+        "index": 178,
+        "printed": "174",
+        "quality": 3
+      },
+      {
+        "index": 179,
+        "printed": "175",
+        "quality": 3
+      },
+      {
+        "index": 180,
+        "printed": "176",
+        "quality": 3
+      },
+      {
+        "index": 181,
+        "printed": "177",
+        "quality": 3
+      },
+      {
+        "index": 182,
+        "printed": "178",
+        "quality": 3
+      },
+      {
+        "index": 183,
+        "printed": "179",
+        "quality": 3
+      },
+      {
+        "index": 184,
+        "printed": "180",
+        "quality": 3
+      },
+      {
+        "index": 185,
+        "printed": "181",
+        "quality": 3
+      },
+      {
+        "index": 186,
+        "printed": "182",
+        "quality": 3
+      },
+      {
+        "index": 187,
+        "printed": "183",
+        "quality": 3
+      },
+      {
+        "index": 188,
+        "printed": "184",
+        "quality": 3
+      },
+      {
+        "index": 189,
+        "printed": "185",
+        "quality": 3
+      },
+      {
+        "index": 190,
+        "printed": "186",
+        "quality": 3
+      },
+      {
+        "index": 191,
+        "printed": "187",
+        "quality": 3
+      },
+      {
+        "index": 192,
+        "printed": "188",
+        "quality": 3
+      },
+      {
+        "index": 193,
+        "printed": "189",
+        "quality": 3
+      },
+      {
+        "index": 194,
+        "printed": "190",
+        "quality": 3
+      },
+      {
+        "index": 195,
+        "printed": "191",
+        "quality": 3
+      },
+      {
+        "index": 196,
+        "printed": "192",
+        "quality": 3
+      },
+      {
+        "index": 197,
+        "printed": "193",
+        "quality": 3
+      },
+      {
+        "index": 198,
+        "printed": "194",
+        "quality": 3
+      },
+      {
+        "index": 199,
+        "printed": "195",
+        "quality": 3
+      },
+      {
+        "index": 200,
+        "printed": "196",
+        "quality": 3
+      },
+      {
+        "index": 201,
+        "printed": "197",
+        "quality": 3
+      },
+      {
+        "index": 202,
+        "printed": "198",
+        "quality": 3
+      },
+      {
+        "index": 203,
+        "printed": "199",
+        "quality": 4
+      },
+      {
+        "index": 204,
+        "printed": "200",
+        "quality": 3
+      },
+      {
+        "index": 205,
+        "printed": "201",
+        "quality": 3
+      },
+      {
+        "index": 206,
+        "printed": "202",
+        "quality": 3
+      },
+      {
+        "index": 207,
+        "printed": "203",
+        "quality": 3
+      },
+      {
+        "index": 208,
+        "printed": "204",
+        "quality": 3
+      },
+      {
+        "index": 209,
+        "printed": "205",
+        "quality": 3
+      },
+      {
+        "index": 210,
+        "printed": "206",
+        "quality": 3
+      },
+      {
+        "index": 211,
+        "printed": "207",
+        "quality": 3
+      },
+      {
+        "index": 212,
+        "printed": "208",
+        "quality": 3
+      },
+      {
+        "index": 213,
+        "printed": "209",
+        "quality": 3
+      },
+      {
+        "index": 214,
+        "printed": "210",
+        "quality": 3
+      },
+      {
+        "index": 215,
+        "printed": "211",
+        "quality": 3
+      },
+      {
+        "index": 216,
+        "printed": "212",
+        "quality": 3
+      },
+      {
+        "index": 217,
+        "printed": "213",
+        "quality": 3
+      },
+      {
+        "index": 218,
+        "printed": "214",
+        "quality": 3
+      },
+      {
+        "index": 219,
+        "printed": "215",
+        "quality": 3
+      },
+      {
+        "index": 220,
+        "printed": "216",
+        "quality": 3
+      },
+      {
+        "index": 221,
+        "printed": "217",
+        "quality": 3
+      },
+      {
+        "index": 222,
+        "printed": "218",
+        "quality": 3
+      },
+      {
+        "index": 223,
+        "printed": "219",
+        "quality": 3
+      },
+      {
+        "index": 224,
+        "printed": "220",
+        "quality": 3
+      },
+      {
+        "index": 225,
+        "printed": "221",
+        "quality": 3
+      },
+      {
+        "index": 226,
+        "printed": "222",
+        "quality": 3
+      },
+      {
+        "index": 227,
+        "printed": "223",
+        "quality": 3
+      },
+      {
+        "index": 228,
+        "printed": "224",
+        "quality": 3
+      },
+      {
+        "index": 229,
+        "printed": "225",
+        "quality": 3
+      },
+      {
+        "index": 230,
+        "printed": "226",
+        "quality": 3
+      },
+      {
+        "index": 231,
+        "printed": "227",
+        "quality": 3
+      },
+      {
+        "index": 232,
+        "printed": "228",
+        "quality": 3
+      },
+      {
+        "index": 233,
+        "printed": "229",
+        "quality": 3
+      },
+      {
+        "index": 234,
+        "printed": "230",
+        "quality": 3
+      },
+      {
+        "index": 235,
+        "printed": "231",
+        "quality": 3
+      },
+      {
+        "index": 236,
+        "printed": "232",
+        "quality": 3
+      },
+      {
+        "index": 237,
+        "printed": "233",
+        "quality": 3
+      },
+      {
+        "index": 238,
+        "printed": "234",
+        "quality": 3
+      },
+      {
+        "index": 239,
+        "printed": "235",
+        "quality": 3
+      },
+      {
+        "index": 240,
+        "printed": "236",
+        "quality": 3
+      },
+      {
+        "index": 241,
+        "printed": "237",
+        "quality": 3
+      },
+      {
+        "index": 242,
+        "printed": "238",
+        "quality": 3
+      },
+      {
+        "index": 243,
+        "printed": "239",
+        "quality": 3
+      },
+      {
+        "index": 244,
+        "printed": "240",
+        "quality": 3
+      },
+      {
+        "index": 245,
+        "printed": "241",
+        "quality": 3
+      },
+      {
+        "index": 246,
+        "printed": "242",
+        "quality": 3
+      },
+      {
+        "index": 247,
+        "printed": "243",
+        "quality": 3
+      },
+      {
+        "index": 248,
+        "printed": "244",
+        "quality": 3
+      },
+      {
+        "index": 249,
+        "printed": "245",
+        "quality": 3
+      },
+      {
+        "index": 250,
+        "printed": "246",
+        "quality": 3
+      },
+      {
+        "index": 251,
+        "printed": "247",
+        "quality": 3
+      },
+      {
+        "index": 252,
+        "printed": "248",
+        "quality": 3
+      },
+      {
+        "index": 253,
+        "printed": "249",
+        "quality": 3
+      },
+      {
+        "index": 254,
+        "printed": "250",
+        "quality": 3
+      },
+      {
+        "index": 255,
+        "printed": "251",
+        "quality": 3
+      },
+      {
+        "index": 256,
+        "printed": "252",
+        "quality": 3
+      },
+      {
+        "index": 257,
+        "printed": "253",
+        "quality": 3
+      },
+      {
+        "index": 258,
+        "printed": "254",
+        "quality": 3
+      },
+      {
+        "index": 259,
+        "printed": "255",
+        "quality": 3
+      },
+      {
+        "index": 260,
+        "printed": "256",
+        "quality": 3
+      },
+      {
+        "index": 261,
+        "printed": "257",
+        "quality": 3
+      },
+      {
+        "index": 262,
+        "printed": "258",
+        "quality": 3
+      },
+      {
+        "index": 263,
+        "printed": "259",
+        "quality": 3
+      },
+      {
+        "index": 264,
+        "printed": "260",
+        "quality": 3
+      },
+      {
+        "index": 265,
+        "printed": "261",
+        "quality": 3
+      },
+      {
+        "index": 266,
+        "printed": "262",
+        "quality": 3
+      },
+      {
+        "index": 267,
+        "printed": "263",
+        "quality": 3
+      },
+      {
+        "index": 268,
+        "printed": "264",
+        "quality": 3
+      },
+      {
+        "index": 269,
+        "printed": "265",
+        "quality": 3
+      },
+      {
+        "index": 270,
+        "printed": "266",
+        "quality": 3
+      },
+      {
+        "index": 271,
+        "printed": "267",
+        "quality": 3
+      },
+      {
+        "index": 272,
+        "printed": "268",
+        "quality": 3
+      },
+      {
+        "index": 273,
+        "printed": "269",
+        "quality": 3
+      },
+      {
+        "index": 274,
+        "printed": "270",
+        "quality": 3
+      },
+      {
+        "index": 275,
+        "printed": "271",
+        "quality": 3
+      },
+      {
+        "index": 276,
+        "printed": "272",
+        "quality": 3
+      },
+      {
+        "index": 277,
+        "printed": "273",
+        "quality": 3
+      },
+      {
+        "index": 278,
+        "printed": "274",
+        "quality": 3
+      },
+      {
+        "index": 279,
+        "printed": "275",
+        "quality": 3
+      },
+      {
+        "index": 280,
+        "printed": "276",
+        "quality": 3
+      },
+      {
+        "index": 281,
+        "printed": "277",
+        "quality": 3
+      },
+      {
+        "index": 282,
+        "printed": "278",
+        "quality": 3
+      },
+      {
+        "index": 283,
+        "printed": "279",
+        "quality": 3
+      },
+      {
+        "index": 284,
+        "printed": "280",
+        "quality": 3
+      },
+      {
+        "index": 285,
+        "printed": "281",
+        "quality": 3
+      },
+      {
+        "index": 286,
+        "printed": "282",
+        "quality": 3
+      },
+      {
+        "index": 287,
+        "printed": "283",
+        "quality": 3
+      },
+      {
+        "index": 288,
+        "printed": "284",
+        "quality": 3
+      },
+      {
+        "index": 289,
+        "printed": "285",
+        "quality": 3
+      },
+      {
+        "index": 290,
+        "printed": "286",
+        "quality": 3
+      },
+      {
+        "index": 291,
+        "printed": "287",
+        "quality": 3
+      },
+      {
+        "index": 292,
+        "printed": "288",
+        "quality": 3
+      },
+      {
+        "index": 293,
+        "printed": "289",
+        "quality": 3
+      },
+      {
+        "index": 294,
+        "printed": "290",
+        "quality": 3
+      },
+      {
+        "index": 295,
+        "printed": "291",
+        "quality": 3
+      },
+      {
+        "index": 296,
+        "printed": "292",
+        "quality": 3
+      },
+      {
+        "index": 297,
+        "printed": "293",
+        "quality": 3
+      },
+      {
+        "index": 298,
+        "printed": "294",
+        "quality": 3
+      },
+      {
+        "index": 299,
+        "printed": "295",
+        "quality": 3
+      },
+      {
+        "index": 300,
+        "printed": "296",
+        "quality": 3
+      },
+      {
+        "index": 301,
+        "printed": "297",
+        "quality": 3
+      },
+      {
+        "index": 302,
+        "printed": "298",
+        "quality": 3
+      },
+      {
+        "index": 303,
+        "printed": "299",
+        "quality": 3
+      },
+      {
+        "index": 304,
+        "printed": "300",
+        "quality": 3
+      },
+      {
+        "index": 305,
+        "printed": "301",
+        "quality": 3
+      },
+      {
+        "index": 306,
+        "printed": "302",
+        "quality": 3
+      },
+      {
+        "index": 307,
+        "printed": "303",
+        "quality": 3
+      },
+      {
+        "index": 308,
+        "printed": "304",
+        "quality": 3
+      },
+      {
+        "index": 309,
+        "printed": "305",
+        "quality": 3
+      },
+      {
+        "index": 310,
+        "printed": "306",
+        "quality": 3
+      },
+      {
+        "index": 311,
+        "printed": "307",
+        "quality": 3
+      },
+      {
+        "index": 312,
+        "printed": "308",
+        "quality": 3
+      },
+      {
+        "index": 313,
+        "printed": "309",
+        "quality": 3
+      },
+      {
+        "index": 314,
+        "printed": "310",
+        "quality": 3
+      },
+      {
+        "index": 315,
+        "printed": "311",
+        "quality": 3
+      },
+      {
+        "index": 316,
+        "printed": "312",
+        "quality": 3
+      },
+      {
+        "index": 317,
+        "printed": "313",
+        "quality": 3
+      },
+      {
+        "index": 318,
+        "printed": "314",
+        "quality": 3
+      },
+      {
+        "index": 319,
+        "printed": "315",
+        "quality": 3
+      },
+      {
+        "index": 320,
+        "printed": "316",
+        "quality": 3
+      },
+      {
+        "index": 321,
+        "printed": "317",
+        "quality": 3
+      },
+      {
+        "index": 322,
+        "printed": "318",
+        "quality": 3
+      },
+      {
+        "index": 323,
+        "printed": "319",
+        "quality": 3
+      },
+      {
+        "index": 324,
+        "printed": "320",
+        "quality": 3
+      },
+      {
+        "index": 325,
+        "printed": "321",
+        "quality": 3
+      },
+      {
+        "index": 326,
+        "printed": "322",
+        "quality": 3
+      },
+      {
+        "index": 327,
+        "printed": "323",
+        "quality": 3
+      },
+      {
+        "index": 328,
+        "printed": "324",
+        "quality": 3
+      },
+      {
+        "index": 329,
+        "printed": "325",
+        "quality": 3
+      },
+      {
+        "index": 330,
+        "printed": "326",
+        "quality": 3
+      },
+      {
+        "index": 331,
+        "printed": "327",
+        "quality": 3
+      },
+      {
+        "index": 332,
+        "printed": "328",
+        "quality": 3
+      },
+      {
+        "index": 333,
+        "printed": "329",
+        "quality": 3
+      },
+      {
+        "index": 334,
+        "printed": "330",
+        "quality": 3
+      },
+      {
+        "index": 335,
+        "printed": "331",
+        "quality": 3
+      },
+      {
+        "index": 336,
+        "printed": "332",
+        "quality": 3
+      },
+      {
+        "index": 337,
+        "printed": "333",
+        "quality": 3
+      },
+      {
+        "index": 338,
+        "printed": "334",
+        "quality": 3
+      },
+      {
+        "index": 339,
+        "printed": "335",
+        "quality": 3
+      },
+      {
+        "index": 340,
+        "printed": "336",
+        "quality": 3
+      },
+      {
+        "index": 341,
+        "printed": "337",
+        "quality": 3
+      },
+      {
+        "index": 342,
+        "printed": "338",
+        "quality": 3
+      },
+      {
+        "index": 343,
+        "printed": "339",
+        "quality": 3
+      },
+      {
+        "index": 344,
+        "printed": "340",
+        "quality": 3
+      },
+      {
+        "index": 345,
+        "printed": "341",
+        "quality": 3
+      },
+      {
+        "index": 346,
+        "printed": "342",
+        "quality": 3
+      },
+      {
+        "index": 347,
+        "printed": "343",
+        "quality": 3
+      },
+      {
+        "index": 348,
+        "printed": "344",
+        "quality": 3
+      },
+      {
+        "index": 349,
+        "printed": "345",
+        "quality": 3
+      },
+      {
+        "index": 350,
+        "printed": "346",
+        "quality": 3
+      },
+      {
+        "index": 351,
+        "printed": "347",
+        "quality": 3
+      },
+      {
+        "index": 352,
+        "printed": "348",
+        "quality": 3
+      },
+      {
+        "index": 353,
+        "printed": "349",
+        "quality": 3
+      },
+      {
+        "index": 354,
+        "printed": "350",
+        "quality": 3
+      },
+      {
+        "index": 355,
+        "printed": "351",
+        "quality": 3
+      },
+      {
+        "index": 356,
+        "printed": "352",
+        "quality": 3
+      },
+      {
+        "index": 357,
+        "printed": "353",
+        "quality": 3
+      },
+      {
+        "index": 358,
+        "printed": "354",
+        "quality": 3
+      },
+      {
+        "index": 359,
+        "printed": "355",
+        "quality": 3
+      },
+      {
+        "index": 360,
+        "printed": "356",
+        "quality": 3
+      },
+      {
+        "index": 361,
+        "printed": "357",
+        "quality": 3
+      },
+      {
+        "index": 362,
+        "printed": "358",
+        "quality": 3
+      },
+      {
+        "index": 363,
+        "printed": "359",
+        "quality": 3
+      },
+      {
+        "index": 364,
+        "printed": "360",
+        "quality": 3
+      },
+      {
+        "index": 365,
+        "printed": "361",
+        "quality": 3
+      },
+      {
+        "index": 366,
+        "printed": "362",
+        "quality": 3
+      },
+      {
+        "index": 367,
+        "printed": "363",
+        "quality": 3
+      },
+      {
+        "index": 368,
+        "printed": "364",
+        "quality": 3
+      },
+      {
+        "index": 369,
+        "printed": "365",
+        "quality": 3
+      },
+      {
+        "index": 370,
+        "printed": "366",
+        "quality": 3
+      },
+      {
+        "index": 371,
+        "printed": "367",
+        "quality": 3
+      },
+      {
+        "index": 372,
+        "printed": "368",
+        "quality": 3
+      },
+      {
+        "index": 373,
+        "printed": "369",
+        "quality": 3
+      },
+      {
+        "index": 374,
+        "printed": "370",
+        "quality": 3
+      },
+      {
+        "index": 375,
+        "printed": "371",
+        "quality": 3
+      },
+      {
+        "index": 376,
+        "printed": "372",
+        "quality": 3
+      },
+      {
+        "index": 377,
+        "printed": "373",
+        "quality": 3
+      },
+      {
+        "index": 378,
+        "printed": "374",
+        "quality": 3
+      },
+      {
+        "index": 379,
+        "printed": "375",
+        "quality": 3
+      },
+      {
+        "index": 380,
+        "printed": "376",
+        "quality": 3
+      },
+      {
+        "index": 381,
+        "printed": "377",
+        "quality": 3
+      },
+      {
+        "index": 382,
+        "printed": "378",
+        "quality": 3
+      },
+      {
+        "index": 383,
+        "printed": "379",
+        "quality": 3
+      },
+      {
+        "index": 384,
+        "printed": "380",
+        "quality": 3
+      },
+      {
+        "index": 385,
+        "printed": "381",
+        "quality": 3
+      },
+      {
+        "index": 386,
+        "printed": "382",
+        "quality": 3
+      },
+      {
+        "index": 387,
+        "printed": "383",
+        "quality": 3
+      },
+      {
+        "index": 388,
+        "printed": "384",
+        "quality": 3
+      },
+      {
+        "index": 389,
+        "printed": "385",
+        "quality": 3
+      },
+      {
+        "index": 390,
+        "printed": "386",
+        "quality": 3
+      },
+      {
+        "index": 391,
+        "printed": "387",
+        "quality": 3
+      },
+      {
+        "index": 392,
+        "printed": "388",
+        "quality": 3
+      },
+      {
+        "index": 393,
+        "printed": "389",
+        "quality": 3
+      },
+      {
+        "index": 394,
+        "printed": "390",
+        "quality": 3
+      },
+      {
+        "index": 395,
+        "printed": "391",
+        "quality": 3
+      },
+      {
+        "index": 396,
+        "printed": "392",
+        "quality": 3
+      },
+      {
+        "index": 397,
+        "printed": "393",
+        "quality": 3
+      },
+      {
+        "index": 398,
+        "printed": "394",
+        "quality": 3
+      },
+      {
+        "index": 399,
+        "printed": "395",
+        "quality": 3
+      },
+      {
+        "index": 400,
+        "printed": "396",
+        "quality": 3
+      },
+      {
+        "index": 401,
+        "printed": "397",
+        "quality": 3
+      },
+      {
+        "index": 402,
+        "printed": "398",
+        "quality": 3
+      },
+      {
+        "index": 403,
+        "printed": "399",
+        "quality": 3
+      },
+      {
+        "index": 404,
+        "printed": "400",
+        "quality": 3
+      },
+      {
+        "index": 405,
+        "printed": "401",
+        "quality": 3
+      },
+      {
+        "index": 406,
+        "printed": "402",
+        "quality": 3
+      },
+      {
+        "index": 407,
+        "printed": "403",
+        "quality": 3
+      },
+      {
+        "index": 408,
+        "printed": "404",
+        "quality": 3
+      },
+      {
+        "index": 409,
+        "printed": "405",
+        "quality": 3
+      },
+      {
+        "index": 410,
+        "printed": "406",
+        "quality": 3
+      },
+      {
+        "index": 411,
+        "printed": "407",
+        "quality": 3
+      },
+      {
+        "index": 412,
+        "printed": "408",
+        "quality": 3
+      },
+      {
+        "index": 413,
+        "printed": "409",
+        "quality": 3
+      },
+      {
+        "index": 414,
+        "printed": "410",
+        "quality": 3
+      },
+      {
+        "index": 415,
+        "printed": "411",
+        "quality": 3
+      }
+    ]
+  },
+  "qualityCounts": {
+    "4": 73,
+    "3": 760
+  },
+  "exclusionsAndRelocations": [
+    {
+      "volume": 1,
+      "kind": "relocated-note-continuation",
+      "target": "cite_note-p23-4-35",
+      "text": "Stephens’ Gododin, pp. 352–3; but I am convinced that the meaning of the words still remains to be discovered."
+    },
+    {
+      "volume": 1,
+      "kind": "later-contributor-note",
+      "target": "cite_note-42",
+      "text": "ms.: “[…knyght] why [hast…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 1,
+      "kind": "later-contributor-note",
+      "target": "cite_note-43",
+      "text": "ms.: “[…them] with hys one foote standynge [uppon…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 1,
+      "kind": "repeated-narrative-title",
+      "block": {
+        "kind": "text",
+        "text": "KING ARTHUR",
+        "volume": 1,
+        "pages": [
+          35
+        ]
+      }
+    },
+    {
+      "volume": 1,
+      "kind": "volume-title-or-colophon",
+      "block": {
+        "kind": "caption",
+        "text": "END OF VOL. I.",
+        "volume": 1,
+        "pages": [
+          431
+        ]
+      }
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-1",
+      "text": "ms.: “I wys […]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-2",
+      "text": "ms.: “Than the quene seyde I woll take wͭ me suche knyghtꝭ as lykyth me beste” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-3",
+      "text": "ms.: “[…to] hir [or…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-4",
+      "text": "MS.: “I wysse [seyde…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-5",
+      "text": "ms.: “[…and] knew [them…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-6",
+      "text": "ms.: “[…com] of that we were [in…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-7",
+      "text": "ms.: “[…brothir] whyche [a bydyth…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-8",
+      "text": "ms.: “[…wyst well] he [myght…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-9",
+      "text": "La Queste del Saint Graal: Certes, fet Galaad, se je compaignie vousisse avoir, je ne te refusasse mie. [Certainly, said Galahad, if company I would have, I would not refuse you.] (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-10",
+      "text": "ms.: “[…] maydyns that ys a cursed castell and all they […]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-11",
+      "text": "ms.: “[…dedis] that [he…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-12",
+      "text": "La Queste del Saint Graal: ces troi choses vos faillent [these three things are failing you] (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-13",
+      "text": "ms.: “[…] of herte suffird all […]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-14",
+      "text": "ms.: “[…fayre] shylde [and ryche…]”; La Queste del Saint Graal: un escrin trop bel et trop riche (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-15",
+      "text": "ms.: “[…and] hem all of [the…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-16",
+      "text": "ms.: “[…] fought on the […]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-17",
+      "text": "ms.: “[…where] ar [all thys…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-18",
+      "text": "ms.: plausibly “[…se [the]] Escurys [of…]”; see Field, P. J. C., and Gillian Rogers. “Malory’s trapdoor and the name Estorause.” Notes and Queries 40.1 (1993): 23–26. (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-19",
+      "text": "ms.: “[…Trystm̃] for he [slewe…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-20",
+      "text": "ms.: “[…all] the [good…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-21",
+      "text": "ms.: “[…othir þͤ] menoͣ oþͬ [þͤ takynge…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-22",
+      "text": "ms.: “[…Is] nat [this…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-23",
+      "text": "ms.: “[…Bors] he [crowned hym…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-24",
+      "text": "ms.: “[…they] that [loved…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "later-contributor-note",
+      "target": "cite_note-25",
+      "text": "ms.: “[…offte tymys] hove [hym…]” (Wikisource contributor note)"
+    },
+    {
+      "volume": 2,
+      "kind": "duplicate-volume-preliminaries",
+      "blocks": [
+        {
+          "kind": "text",
+          "text": "Everyman, I will go with thee, and be thy guide, In thy most need to go by thy side. This is No. 46 of Everyman’s Library. A list of authors and their works in this series will be found at the end of this volume. The publishers will be pleased to send freely to all applicants a separate, annotated list of the Library.",
+          "volume": 2,
+          "pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "J.M. Dent & Sons Limited",
+          "volume": 2,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "10-13 BEDFORD STREET LONDON W.C.2",
+          "volume": 2,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "E.P. DUTTON & CO. INC.",
+          "volume": 2,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "286-302 FOURTH AVENUE New York",
+          "volume": 2,
+          "pages": [
+            6
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "EVERYMAN’S LIBRARY",
+          "volume": 2,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "EDITED BY ERNEST RHYS",
+          "volume": 2,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "ROMANCE",
+          "volume": 2,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "LE MORTE D’ARTHUR",
+          "volume": 2,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "BY SIR THOMAS MALORY · INTRODUCTION BY PROFESSOR RHYS",
+          "volume": 2,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "IN 2 VOLS.",
+          "volume": 2,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "VOL. 2",
+          "volume": 2,
+          "pages": [
+            7
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "SIR THOMAS MALORY, fl. 1470. Very",
+          "volume": 2,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "little is known of him. Some identify him with a Sir Thomas Malory of Warwickshire who fought successively on both sides in the",
+          "volume": 2,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Wars of the Roses, sat in Parliament, 1444-5, and died in 1471.",
+          "volume": 2,
+          "pages": [
+            8
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "LE MORTE D' ARTHUR",
+          "volume": 2,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "VOLUME TWO",
+          "volume": 2,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "SIR THOMAS MALORY",
+          "volume": 2,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "LONDON: J. M. DENT & SONS LTD. NEW YORK: E. P. DUTTON & CO. INC.",
+          "volume": 2,
+          "pages": [
+            9
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "All rights reserved",
+          "volume": 2,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Made in Great Britain at The Temple Tress Letchworth and decorated by Eric Ravilious",
+          "volume": 2,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "for J. M. Dent &L Sons Ltd.",
+          "volume": 2,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "Aldine House Bedford St. London First Published in this Edition 1906 Reprinted 1906, 1908, 1910, 1912, 1915 1917, 1923, 1926 1928, 1930, 1934",
+          "volume": 2,
+          "pages": [
+            10
+          ]
+        },
+        {
+          "kind": "text",
+          "text": "KING ARTHUR",
+          "volume": 2,
+          "pages": [
+            11
+          ]
+        }
+      ]
+    }
+  ],
+  "scanVerifiedCorrections": [
+    {
+      "section": "book-2-chapter-2",
+      "from": "speed right well. he damosel beheld the poor knight",
+      "to": "speed right well. The damosel beheld the poor knight",
+      "reason": "Restore the capital T omitted by the Wikisource transcription. The printed page visibly reads The damosel; this is not a modernization.",
+      "scan": "source/review-scans/volume-1-leaf-78.jpg",
+      "scanSha256": "825882db6230558e1e8c9e7376f493aec0734cfaa288c1cc6c243439b4f765ff",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Le_Morte_d%27Arthur_-_Volume_1.djvu/page78-1280px-Le_Morte_d%27Arthur_-_Volume_1.djvu.jpg",
+      "review": "Original scanned leaf 78 / printed page 48 opened and read on 2026-11-03. Independent scan OCR corroborates the full sentence."
+    },
+    {
+      "section": "book-7-chapter-7",
+      "from": "maugre mine head:heed God would",
+      "to": "maugre mine head: God would",
+      "reason": "Remove the stray heed in the Wikisource transcription. The opened printed page reads mine head: God would with no intervening word; retain the printed colon.",
+      "scan": "source/review-scans/volume-1-leaf-219.jpg",
+      "scanSha256": "b3e30e5ad62350c8a498b219a525cbf0ff65a389df616763928ed9b2d2857fc9",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Le_Morte_d%27Arthur_-_Volume_1.djvu/page219-1280px-Le_Morte_d%27Arthur_-_Volume_1.djvu.jpg",
+      "review": "Original scanned leaf 219 / printed page 189 opened and read on 2026-11-03. Extra transcript word appears in a sic tooltip span. Other sic spans are not generically removed."
+    },
+    {
+      "section": "book-8-chapter-24",
+      "from": "Therefore, said Sir I Tristram, I pray",
+      "to": "Therefore, said Sir Tristram, I pray",
+      "reason": "Remove the extra I between Sir and Tristram in the transcript; the opened printed page has Sir Tristram, I pray. Preserve the I following the comma.",
+      "scan": "source/review-scans/volume-1-leaf-302.jpg",
+      "scanSha256": "d28e5f31437ade714af3341fa5ceb28da0b58eaefa070acb0a2b488432e43580",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Le_Morte_d%27Arthur_-_Volume_1.djvu/page302-1280px-Le_Morte_d%27Arthur_-_Volume_1.djvu.jpg",
+      "review": "Original scanned leaf 302 / printed page 272 opened and read on 2026-11-03."
+    },
+    {
+      "section": "book-10-chapter-53",
+      "from": "ad so the hart passed",
+      "to": "and so the hart passed",
+      "reason": "Restore the missing n in and. Printed page 58 visibly reads and so the hart passed.",
+      "scan": "source/review-scans/volume-2-leaf-62.jpg",
+      "scanSha256": "724e66b3ba568927af57d1d7fbea06e41ebc7f8587b66aa3c6d9ba13de90e65b",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Le_Morte_d%27Arthur_-_Volume_2.djvu/page62-1280px-Le_Morte_d%27Arthur_-_Volume_2.djvu.jpg",
+      "review": "Original scanned leaf 62 / printed page 58 opened and read on 2026-11-03."
+    },
+    {
+      "section": "book-17-chapter-18",
+      "from": "And so thy led him unto a cave.",
+      "to": "And so they led him unto a cave.",
+      "reason": "Restore the missing e in they. Printed page 262 visibly reads And so they led him unto a cave.",
+      "scan": "source/review-scans/volume-2-leaf-266.jpg",
+      "scanSha256": "796063cefcd74ef876fa77216d198f6bff25e19da3e82f67540c683486216f98",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Le_Morte_d%27Arthur_-_Volume_2.djvu/page266-1280px-Le_Morte_d%27Arthur_-_Volume_2.djvu.jpg",
+      "review": "Original scanned leaf 266 / printed page 262 opened and read on 2026-11-03."
+    },
+    {
+      "section": "book-17-chapter-2",
+      "from": "drove them through the sea in a marvellous pace.",
+      "to": "drove them through the sea in a marvellous place.",
+      "reason": "Restore the printed place rather than the transcript pace. Printed page 238 also confirms the unusual fair child and rich wording, which remains unchanged.",
+      "scan": "source/review-scans/volume-2-leaf-242.jpg",
+      "scanSha256": "8f26aa99e544d7ae49d676dfb9bfa068ec196defb779ce4ad34b826c15229f78",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Le_Morte_d%27Arthur_-_Volume_2.djvu/page242-1280px-Le_Morte_d%27Arthur_-_Volume_2.djvu.jpg",
+      "review": "Original scanned leaf 242 / printed page 238 opened and read on 2026-11-03."
+    }
+  ],
+  "normalization": "Decode HTML entities; collapse layout whitespace in prose; preserve explicit verse/glossary br as LF; remove page numbers, styles, backlinks and later contributor-note markers; retain printed notes with resolved labels. Join the documented orphan continuation. Headings remain source words; book/chapter numbers also carried as metadata."
+}

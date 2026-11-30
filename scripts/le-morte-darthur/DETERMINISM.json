@@ -1,0 +1,45 @@
+{
+  "status": "BYTE-STABLE OFFLINE REGENERATION PASSED",
+  "files": {
+    "source-sections.json": {
+      "bytes": 4167372,
+      "sha256": "bfc67b75e7fd751c165890a9af73b395c2fca3267e578c457964390541fe1a9e"
+    },
+    "retained-source.txt": {
+      "bytes": 1863945,
+      "sha256": "5623444292296d1d54753d83f832a9d9945052f2b1346f8f6b0f407ea5d23a7a"
+    },
+    "EXTRACTION_AUDIT.json": {
+      "bytes": 87527,
+      "sha256": "1c2fa06ea2979daad3f99ee24caca9fe91f264f10132db99bd6ad40941778033"
+    },
+    "SCAN_COMPARISON.json": {
+      "bytes": 1009,
+      "sha256": "6ba640c0f660169c4d648f1c84fe62da96e0eef60e8b32bf475f8794e6e02e3a"
+    },
+    "manuscript-draft.pwk": {
+      "bytes": 7305438,
+      "sha256": "15a5760a3a39a13a0fb52023bd40dd7170859f51c519a6a4bd8d2f82e009c32e"
+    },
+    "SOURCE_AUDIT.json": {
+      "bytes": 138959,
+      "sha256": "cae44aa74417368afe852a9fce9a72a6f11c5148d1b23d54e9275507f9e7c0df"
+    },
+    "SCENE_REVIEW_AUDIT.json": {
+      "bytes": 5251441,
+      "sha256": "dcb87f3e59b7eb00a20e0f0661ff80572019cc0cabc60bb246b9019618c2b318"
+    },
+    "CONTINUITY_FINDINGS.json": {
+      "bytes": 27222,
+      "sha256": "8b1e6dcdfe091f821c63be9e654d56ce3b1f0dd711584f44cadfb9d1fe06c24e"
+    },
+    "PRESENCE_AUDIT.json": {
+      "bytes": 5162466,
+      "sha256": "f69891dd5efca11afbc2a5b9e0de2c707cc3d596bc352059f212d3cf310d34f7"
+    },
+    "FINAL_CAST_AUDIT.json": {
+      "bytes": 7776875,
+      "sha256": "d9797bc133e2d2cf023c14bdc3c4f67e6a68a1bf2eef25f6880dcce759d73a37"
+    }
+  }
+}

@@ -1,12 +1,9 @@
+import { readLibraryWorldSources } from './library-world-sources.mjs'
 import { describe, expect, it } from 'vitest'
 import { parseLibraryIndex } from '../contract/app'
 import rawIndex from '../library/index.json'
 
-const worldFiles = import.meta.glob('../library/*.pwk', {
-  eager: true,
-  query: '?raw',
-  import: 'default',
-}) as Record<string, string>
+const worldFiles = readLibraryWorldSources()
 
 type Ref = { id: string }
 type Timeline = Ref
