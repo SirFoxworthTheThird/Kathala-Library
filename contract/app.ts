@@ -39,9 +39,19 @@ export const KNOWN_THEME_CLASSES: ReadonlySet<string> = new Set(
   APP_THEME_IDS.map(themeClass).filter((c): c is string => !!c),
 )
 
+export interface LibrarySeriesBook {
+  worldId: string
+  title: string
+  cover?: string
+  counts?: { characters?: number; chapters?: number; events?: number; locations?: number }
+  hasProse?: boolean
+}
+
 export interface LibraryEntry {
   id: string
   worldId: string
+  kind?: 'series'
+  books?: LibrarySeriesBook[]
   title: string
   author: string
   blurb: string
@@ -129,6 +139,31 @@ export function parseLibraryIndex(raw: unknown): LibraryIndex {
     }
     if (e.cover !== undefined && !(typeof e.cover === 'string' && isAllowedCover(e.cover))) {
       throw new Error(`Library entry ${i} has a cover that is neither an absolute http(s) URL nor a path under library/`)
+    }
+    if (e.kind === 'series') {
+      if (!Array.isArray(e.books) || e.books.length === 0) {
+        throw new Error(`Library series entry ${i} is missing books`)
+      }
+      for (const [bIdx, rawBook] of e.books.entries()) {
+        if (typeof rawBook !== 'object' || rawBook === null) {
+          throw new Error(`Library series entry ${i} book ${bIdx} is invalid`)
+        }
+        const b = rawBook as Record<string, unknown>
+        if (typeof b.worldId !== 'string' || !b.worldId) {
+          throw new Error(`Library series entry ${i} book ${bIdx} is missing worldId`)
+        }
+        if (typeof b.title !== 'string' || !b.title) {
+          throw new Error(`Library series entry ${i} book ${bIdx} is missing title`)
+        }
+        if (b.cover !== undefined && !(typeof b.cover === 'string' && isAllowedCover(b.cover))) {
+          throw new Error(`Library series entry ${i} book ${bIdx} has an invalid cover`)
+        }
+        if (b.hasProse !== undefined && typeof b.hasProse !== 'boolean') {
+          throw new Error(`Library series entry ${i} book ${bIdx} has a hasProse that is not a boolean`)
+        }
+      }
+    } else if (e.kind !== undefined) {
+      throw new Error(`Library entry ${i} has unknown kind: ${JSON.stringify(e.kind)}`)
     }
     return e as unknown as LibraryEntry
   })
