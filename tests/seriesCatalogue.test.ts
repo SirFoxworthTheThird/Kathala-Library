@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { parseLibraryIndex } from '../contract/app'
+import { inspectCatalogueFile, parseLibraryIndex } from '../contract/app'
 // @ts-expect-error ESM script without declaration file
 import { deriveEntryFields } from '../scripts/build-index.mjs'
 
@@ -126,5 +126,65 @@ describe('series catalogue contract and index derivation', () => {
         ],
       }),
     ).toThrow(/invalid cover/)
+  })
+
+  it('inspectCatalogueFile validates a type: series export across worldId, readingMode, cover, counts, prose, and themes', () => {
+    const fixture = {
+      type: 'series',
+      series: {
+        world: {
+          id: 'salt-series',
+          name: 'The Salt Chronicles',
+          kind: 'series',
+          readingMode: true,
+          theme: 'theme-historical',
+          coverImageId: 'series-cover',
+        },
+        characters: [{ id: 'c1' }, { id: 'c2' }],
+        locationMarkers: [{ id: 'l1' }],
+        blobs: [],
+      },
+      books: [
+        {
+          world: { id: 'b2', name: 'Salt Two', seriesId: 'salt-series', seriesIndex: 2, theme: 'theme-gothic' },
+          chapters: [{ id: 'ch2' }],
+          events: [{ id: 'e2' }],
+          sceneTexts: [{ id: 'st2', eventId: 'e2' }],
+          sceneRevisions: [],
+          blobs: [],
+        },
+        {
+          world: { id: 'b1', name: 'Salt One', seriesId: 'salt-series', seriesIndex: 1, readingMode: true, coverImageId: 'b1-cover' },
+          chapters: [{ id: 'ch1' }],
+          events: [{ id: 'e1' }],
+          sceneTexts: [{ id: 'st1', eventId: 'e1' }],
+          sceneRevisions: [],
+          blobs: [],
+        },
+      ],
+      blobs: [
+        { id: 'series-cover', worldId: 'salt-series', url: 'library/salt/cover.webp' },
+        { id: 'b1-cover', worldId: 'b1', url: 'library/salt/b1.webp' },
+      ],
+    }
+
+    const derived = deriveEntryFields(fixture)
+    const inspected = inspectCatalogueFile(fixture)
+
+    expect(inspected.kind).toBe('series')
+    expect(inspected.worldId).toBe(derived.worldId)
+    expect(inspected.readingMode).toBe(true)
+    expect(inspected.books.every((b) => b.readingMode)).toBe(true)
+    expect(inspected.coverUrl).toBe('library/salt/cover.webp')
+    expect(inspected.counts).toEqual(derived.counts)
+    expect(inspected.hasProse).toBe(derived.hasProse)
+    expect(inspected.sceneTexts).toHaveLength(inspected.events.length)
+    expect(new Set(inspected.sceneTexts.map((s) => s.eventId)).size).toBe(inspected.events.length)
+    expect(inspected.sceneRevisions).toEqual([])
+    expect(inspected.books.map((b) => ({ worldId: b.worldId, coverUrl: b.coverUrl }))).toEqual([
+      { worldId: 'b1', coverUrl: 'library/salt/b1.webp' },
+      { worldId: 'b2', coverUrl: undefined },
+    ])
+    expect(inspected.themes.map((t) => t.theme)).toEqual(['theme-historical', null, 'theme-gothic'])
   })
 })

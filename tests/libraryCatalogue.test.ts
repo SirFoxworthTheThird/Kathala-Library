@@ -1,10 +1,13 @@
-import { readLibraryWorldSources } from './library-world-sources.mjs'
 import { describe, it, expect } from 'vitest'
-import { parseLibraryIndex } from '../contract/app'
+import { inspectCatalogueFile, parseLibraryIndex } from '../contract/app'
 import rawIndex from '../library/index.json'
 
-/** Every shipped `.pwk`, read from the exact file served by the catalogue. */
-const worldFiles = readLibraryWorldSources()
+/** Every shipped `.pwk`, read through Vite so this stays browser-typed. */
+const worldFiles = import.meta.glob('../library/*.pwk', {
+  eager: true,
+  query: '?raw',
+  import: 'default',
+}) as Record<string, string>
 
 const bundledImages = import.meta.glob('../library/**/*.{jpg,jpeg,png,webp}', {
   eager: true,
@@ -47,7 +50,7 @@ const index = parseLibraryIndex(rawIndex)
  * came from is a decision to make in the open, not a pattern to widen quietly.
  */
 const PUBLIC_DOMAIN_BASIS = /public[- ]domain|domínio público/i
-const SOURCE_EDITION = /Project Gutenberg\b[^;]{0,60}?\d{1,6}|Internet Archive scans?\s+[a-z0-9_-]+/i
+const SOURCE_EDITION = /Project Gutenberg\b[^;]{0,60}?\d{1,6}/i
 const AUTHORIZED_COPYRIGHT = /authorized|author['’]s permission|creator['’]s permission/i
 const CREATOR_SOURCE = /creator-supplied (?:English )?manuscript|original (?:English )?manuscript/i
 
@@ -71,7 +74,10 @@ describe('the published library catalogue', () => {
     // Two entries sharing a world id would silently overwrite each other on
     // download, since import reuses the id in the file.
     const ids = index.entries.map((e) => e.id)
-    const worldIds = index.entries.map((e) => e.worldId)
+    const worldIds = index.entries.flatMap((e) => [
+      e.worldId,
+      ...(e.books ?? []).map((b) => b.worldId),
+    ])
     expect(new Set(ids).size).toBe(ids.length)
     expect(new Set(worldIds).size).toBe(worldIds.length)
   })
@@ -81,9 +87,7 @@ describe('the published library catalogue', () => {
     // prose, and neither question is asked of the other kind. If the catalogue
     // ever held only one kind, half the rule would go untested while still
     // reporting green.
-    const withProse = index.entries.filter(
-      (e) => ((worldFor(e.data).sceneTexts as unknown[] | undefined) ?? []).length > 0,
-    )
+    const withProse = index.entries.filter((e) => inspectCatalogueFile(worldFor(e.data)).hasProse)
     expect(withProse.length, 'books carrying prose').toBeGreaterThan(0)
     expect(index.entries.length - withProse.length, 'books carrying none').toBeGreaterThan(0)
   })
@@ -110,31 +114,27 @@ describe('the published library catalogue', () => {
         // prose when the notice declares that basis and names the edition it
         // was built from. A book still in copyright stays a structural
         // reference, and says so.
-        const world = worldFor(entry.data)
-        const sceneTexts = (world.sceneTexts ?? []) as Array<{ eventId: string }>
-        const events = world.events as Array<{ id: string }>
-        if (sceneTexts.length > 0) {
+        const inspected = inspectCatalogueFile(worldFor(entry.data))
+        if (inspected.hasProse) {
           const publicDomain = PUBLIC_DOMAIN_BASIS.test(entry.notice) && SOURCE_EDITION.test(entry.notice)
           const authorizedOriginal = AUTHORIZED_COPYRIGHT.test(entry.notice) && CREATOR_SOURCE.test(entry.notice)
           expect(publicDomain || authorizedOriginal, 'declares either a public-domain edition or an authorized creator-supplied original').toBe(true)
           // Every draft resolves uniquely to a modeled event, so no passage is
           // orphaned and none is shown twice.
-          expect(sceneTexts).toHaveLength(events.length)
-          expect(new Set(sceneTexts.map((scene) => scene.eventId)).size).toBe(events.length)
+          expect(inspected.sceneTexts).toHaveLength(inspected.events.length)
+          expect(new Set(inspected.sceneTexts.map((scene) => scene.eventId)).size).toBe(inspected.events.length)
         } else {
           expect(entry.notice, 'says it carries no prose').toMatch(DECLARES_NO_PROSE)
         }
-        expect(world.sceneRevisions ?? [], 'sceneRevisions').toEqual([])
+        expect(inspected.sceneRevisions, 'sceneRevisions').toEqual([])
       })
 
       it('advertises a cover only where the world really links one', () => {
         // The manifest is hand-maintained, so a cover could drift from the
         // world it claims to belong to, or outlive one that was swapped for an
         // uploaded image. Both would put the wrong book on the card.
-        const world = worldFor(entry.data) as Record<string, unknown>
-        const coverId = (world.world as Record<string, unknown> | undefined)?.coverImageId
-        const blobs = (world.blobs ?? []) as Array<Record<string, unknown>>
-        const linked = coverId ? blobs.find((b) => b.id === coverId)?.url : undefined
+        const inspected = inspectCatalogueFile(worldFor(entry.data))
+        const linked = inspected.coverUrl
 
         if (entry.cover === undefined) {
           // No claim made. Fine — but not because the world had one to give
@@ -154,19 +154,31 @@ describe('the published library catalogue', () => {
       })
 
       it('declares counts that match what is in the file', () => {
-        if (!entry.counts) return
-        const world = worldFor(entry.data) as Record<string, unknown[]>
-        if (entry.counts.characters !== undefined) {
-          expect(world.characters.length).toBe(entry.counts.characters)
+        const inspected = inspectCatalogueFile(worldFor(entry.data))
+        if (entry.counts) {
+          if (entry.counts.characters !== undefined) {
+            expect(inspected.counts.characters).toBe(entry.counts.characters)
+          }
+          if (entry.counts.chapters !== undefined) {
+            expect(inspected.counts.chapters).toBe(entry.counts.chapters)
+          }
+          if (entry.counts.events !== undefined) {
+            expect(inspected.counts.events).toBe(entry.counts.events)
+          }
+          if (entry.counts.locations !== undefined) {
+            expect(inspected.counts.locations).toBe(entry.counts.locations)
+          }
         }
-        if (entry.counts.chapters !== undefined) {
-          expect(world.chapters.length).toBe(entry.counts.chapters)
-        }
-        if (entry.counts.events !== undefined) {
-          expect(world.events.length).toBe(entry.counts.events)
-        }
-        if (entry.counts.locations !== undefined) {
-          expect(world.locationMarkers.length).toBe(entry.counts.locations)
+        if (entry.kind === 'series') {
+          expect(inspected.kind).toBe('series')
+          expect(entry.books?.map((b) => b.worldId)).toEqual(inspected.books.map((b) => b.worldId))
+          for (const [idx, book] of (entry.books ?? []).entries()) {
+            const actual = inspected.books[idx]
+            expect(book.title).toBe(actual.title)
+            if (book.counts?.chapters !== undefined) expect(actual.counts.chapters).toBe(book.counts.chapters)
+            if (book.counts?.events !== undefined) expect(actual.counts.events).toBe(book.counts.events)
+            if (book.hasProse !== undefined) expect(actual.hasProse).toBe(book.hasProse)
+          }
         }
       })
 
@@ -174,13 +186,16 @@ describe('the published library catalogue', () => {
         // A library world is a reference to someone else's book. It should be
         // spoiler-gated the moment it lands, not after the reader finds a
         // setting they had no reason to look for.
-        const world = worldFor(entry.data) as { world: { readingMode?: boolean } }
-        expect(world.world.readingMode).toBe(true)
+        const inspected = inspectCatalogueFile(worldFor(entry.data))
+        expect(inspected.readingMode).toBe(true)
+        if (inspected.kind === 'series') {
+          expect(inspected.books.every((b) => b.readingMode)).toBe(true)
+        }
       })
 
       it('states the world id the file actually carries', () => {
-        const world = worldFor(entry.data) as { world: { id: string } }
-        expect(world.world.id).toBe(entry.worldId)
+        const inspected = inspectCatalogueFile(worldFor(entry.data))
+        expect(inspected.worldId).toBe(entry.worldId)
       })
     })
   }
@@ -202,10 +217,9 @@ describe('which books carry the text', () => {
   it('says so for every entry, and agrees with the world file', () => {
     expect(index.entries.length).toBeGreaterThan(40)
     for (const entry of index.entries) {
-      const world = worldFor(entry.data)
-      const scenes = (world.sceneTexts ?? []) as unknown[]
+      const inspected = inspectCatalogueFile(worldFor(entry.data))
       expect(entry.hasProse, `${entry.id} does not say whether it carries prose`)
-        .toBe(scenes.length > 0)
+        .toBe(inspected.hasProse)
     }
   })
 
