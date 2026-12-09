@@ -1,13 +1,10 @@
+import { readLibraryWorldSources } from './library-world-sources.mjs'
 import { describe, it, expect } from 'vitest'
 import { inspectCatalogueFile, parseLibraryIndex } from '../contract/app'
 import rawIndex from '../library/index.json'
 
-/** Every shipped `.pwk`, read through Vite so this stays browser-typed. */
-const worldFiles = import.meta.glob('../library/*.pwk', {
-  eager: true,
-  query: '?raw',
-  import: 'default',
-}) as Record<string, string>
+/** Every shipped `.pwk`, read from the exact file served by the catalogue. */
+const worldFiles = readLibraryWorldSources()
 
 const bundledImages = import.meta.glob('../library/**/*.{jpg,jpeg,png,webp}', {
   eager: true,
@@ -50,7 +47,7 @@ const index = parseLibraryIndex(rawIndex)
  * came from is a decision to make in the open, not a pattern to widen quietly.
  */
 const PUBLIC_DOMAIN_BASIS = /public[- ]domain|domínio público/i
-const SOURCE_EDITION = /Project Gutenberg\b[^;]{0,60}?\d{1,6}/i
+const SOURCE_EDITION = /Project Gutenberg\b[^;]{0,60}?\d{1,6}|Internet Archive scans?\s+[a-z0-9_-]+/i
 const AUTHORIZED_COPYRIGHT = /authorized|author['’]s permission|creator['’]s permission/i
 const CREATOR_SOURCE = /creator-supplied (?:English )?manuscript|original (?:English )?manuscript/i
 

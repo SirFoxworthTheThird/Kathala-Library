@@ -1,3 +1,4 @@
+import { readLibraryWorldSources } from './library-world-sources.mjs'
 import { describe, it, expect } from 'vitest'
 import { inspectCatalogueFile, KNOWN_THEME_CLASSES } from '../contract/app'
 
@@ -6,9 +7,7 @@ import { inspectCatalogueFile, KNOWN_THEME_CLASSES } from '../contract/app'
   node types, so a `node:fs` import runs happily under vitest and then fails
   `tsc -b` at build time — which is exactly how this file failed the first time.
 */
-const FILES = import.meta.glob('../library/*.pwk', {
-  query: '?raw', import: 'default', eager: true,
-}) as Record<string, string>
+const FILES = readLibraryWorldSources()
 
 /**
  * Every theme a shipped book asks for must exist.
