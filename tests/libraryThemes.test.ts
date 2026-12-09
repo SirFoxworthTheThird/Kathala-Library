@@ -1,6 +1,6 @@
 import { readLibraryWorldSources } from './library-world-sources.mjs'
 import { describe, it, expect } from 'vitest'
-import { KNOWN_THEME_CLASSES } from '../contract/app'
+import { inspectCatalogueFile, KNOWN_THEME_CLASSES } from '../contract/app'
 
 /*
   Read through Vite rather than `node:fs`: this project's tsconfig carries no
@@ -25,9 +25,13 @@ const FILES = readLibraryWorldSources()
 const KNOWN = KNOWN_THEME_CLASSES
 
 function libraryThemes(): { book: string; theme: string | null }[] {
-  return Object.entries(FILES).map(([path, text]) => {
-    const world = (JSON.parse(text) as { world?: { theme?: string | null } }).world ?? {}
-    return { book: path.split('/').pop()!.replace(/\.pwk$/, ''), theme: world.theme ?? null }
+  return Object.entries(FILES).flatMap(([path, text]) => {
+    const slug = path.split('/').pop()!.replace(/\.pwk$/, '')
+    const inspected = inspectCatalogueFile(JSON.parse(text) as Record<string, unknown>)
+    if (inspected.kind === 'series') {
+      return inspected.themes.map((t) => ({ book: `${slug}/${t.label}`, theme: t.theme }))
+    }
+    return [{ book: slug, theme: inspected.themes[0]?.theme ?? null }]
   })
 }
 
