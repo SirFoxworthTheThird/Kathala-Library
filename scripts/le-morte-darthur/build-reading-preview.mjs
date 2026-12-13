@@ -13,6 +13,23 @@ const read = name => new URL(name, import.meta.url)
 const world = JSON.parse(fs.readFileSync(read('./manuscript-draft.pwk')))
 const {id: worldId, createdAt, updatedAt} = world.world
 const stamp = {worldId, createdAt, updatedAt}
+const readingVolumes = [
+  ['The Rise of Arthur', 'Books I–V', 1, 5],
+  ['The Knights of the Round Table', 'Books VI–XII', 6, 12],
+  ['The Quest of the Holy Grail', 'Books XIII–XVII', 13, 17],
+  ['The Fall of Arthur', 'Books XVIII–XXI', 18, 21],
+]
+world.world.readingVolumes = readingVolumes.map(([title, sourceRange, firstBook, lastBook]) => {
+  const first = world.chapters.find(chapter => chapter.id === `morte-book-${firstBook}-chapter-1`)
+  const last = world.chapters.findLast(chapter => chapter.id.startsWith(`morte-book-${lastBook}-chapter-`))
+  assert.ok(first && last, `Missing source chapters for ${title}`)
+  return {title, sourceRange, firstChapter: first.number, lastChapter: last.number}
+})
+for (const [index, volume] of world.world.readingVolumes.entries()) {
+  const previous = world.world.readingVolumes[index - 1]
+  assert.ok(volume.firstChapter <= volume.lastChapter)
+  if (previous) assert.equal(previous.lastChapter + 1, volume.firstChapter)
+}
 world.world.coverImageId = 'morte-image-cover'
 world.blobs.push({
   ...stamp, id: world.world.coverImageId, mimeType: 'image/webp',
