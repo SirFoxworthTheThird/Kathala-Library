@@ -7,7 +7,7 @@ import { inspectCatalogueFile, KNOWN_THEME_CLASSES } from '../contract/app'
   node types, so a `node:fs` import runs happily under vitest and then fails
   `tsc -b` at build time — which is exactly how this file failed the first time.
 */
-const FILES = readLibraryWorldSources()
+const FILES = readLibraryWorldSources({rawSeries: true})
 
 /**
  * Every theme a shipped book asks for must exist.

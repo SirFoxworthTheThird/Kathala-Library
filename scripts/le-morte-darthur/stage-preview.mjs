@@ -3,6 +3,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import {execFileSync} from 'node:child_process'
 import {fileURLToPath} from 'node:url'
+import {deriveEntryFields} from '../build-index.mjs'
+import {readingSeries} from './reading-series.mjs'
 
 const destination = process.argv[2]
 assert.ok(destination, 'Pass a staging directory')
@@ -33,18 +35,17 @@ for (const blob of world.blobs) {
   }
   delete blob.dataBase64
 }
-const bytes = Buffer.from(JSON.stringify(world) + '\n')
+// The authoring and review scripts can still request the original one-world fixture.
+const edition = process.argv.includes('--standalone-fixture') ? world : readingSeries(world)
+const bytes = Buffer.from(JSON.stringify(edition) + '\n')
 fs.writeFileSync(dataPath, bytes)
 const entry = {
   id, title: 'Le Morte d’Arthur', author: 'Thomas Malory',
   blurb: 'Arthur gathers the knights of the Round Table. Their quests, loyalties, and rivalries carry the fellowship from its founding to its last days.',
   data, dataBytes: bytes.length,
-  counts: {
-    characters: world.characters.length, chapters: world.chapters.length,
-    events: world.events.length, locations: world.locationMarkers.length,
-  },
   notice: 'Unofficial reading edition of the public-domain text of Everyman’s Library nos. 45 and 46, first published in 1906. The modernized spelling follows the 1935 and 1934 reprints (Internet Archive scans lemortedarthur01malo and lemortedarthur02malo). Four editorial reading volumes group Caxton’s 21 books. Editorial scene divisions, illustrated maps, and artwork provenance are documented in Lore.',
-  worldId: world.world.id, cover: `library/${coverRelative}`, hasProse: true,
+  cover: `library/${coverRelative}`,
+  ...deriveEntryFields(edition),
 }
 const indexPath = path.join(directory, 'index.json')
 const catalogue = fs.existsSync(indexPath)

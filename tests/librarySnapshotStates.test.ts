@@ -10,7 +10,10 @@ type World = { events?: Event[]; characterSnapshots?: Snapshot[] }
 
 const library = path.resolve(__dirname, '..', 'library')
 const files = fs.readdirSync(library).filter(name => name.endsWith('.pwk')).sort()
-const authoredFiles = files.filter(filename => authoredStates.has(JSON.parse(fs.readFileSync(path.join(library, filename), 'utf8')).world.name))
+const authoredFiles = files.filter(filename => {
+  const world = JSON.parse(fs.readFileSync(path.join(library, filename), 'utf8'))
+  return world.type !== 'series' && authoredStates.has(world.world.name)
+})
 const escapeRegExp = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 
 function directlyInterpolatesSceneTitle(note: string, title: string): boolean {
