@@ -43,7 +43,7 @@ const entry = {
     characters: world.characters.length, chapters: world.chapters.length,
     events: world.events.length, locations: world.locationMarkers.length,
   },
-  notice: 'Unofficial reading edition of the public-domain text of Everyman’s Library nos. 45 and 46, first published in 1906. The modernized spelling follows the 1935 and 1934 reprints (Internet Archive scans lemortedarthur01malo and lemortedarthur02malo). Editorial scene divisions, illustrated maps, and artwork provenance are documented in Lore.',
+  notice: 'Unofficial reading edition of the public-domain text of Everyman’s Library nos. 45 and 46, first published in 1906. The modernized spelling follows the 1935 and 1934 reprints (Internet Archive scans lemortedarthur01malo and lemortedarthur02malo). Four editorial reading volumes group Caxton’s 21 books. Editorial scene divisions, illustrated maps, and artwork provenance are documented in Lore.',
   worldId: world.world.id, cover: `library/${coverRelative}`, hasProse: true,
 }
 const indexPath = path.join(directory, 'index.json')

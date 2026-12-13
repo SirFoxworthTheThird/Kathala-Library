@@ -7,6 +7,11 @@ Branch: `feature/le-morte-darthur-reading-edition`.
 Base: refreshed `origin/main` at `3bf5e91c63fdbf8bd871055c0206b00ae6725a22`.
 Remote: `SirFoxworthTheThird/Kathala-Library`.
 
+The Library package now includes four editorial reading volumes covering
+Caxton’s Books I–V, VI–XII, XIII–XVII and XVIII–XXI. Kathala opens each volume
+from the world dashboard and links across the three boundaries from the chapter
+view. The front matter and glossary retain their existing Timeline entries.
+
 The current staged Library preview rebuilds byte for byte, including its
 catalogue entry and cover. `PREVIEW_BUILD.json` records the verified fixture
 `00ecc075b5b8` with 5,130 scenes, 456 relief maps, 1,331 markers, 475 portraits,
