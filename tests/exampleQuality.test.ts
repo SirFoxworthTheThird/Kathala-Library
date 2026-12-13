@@ -1,4 +1,5 @@
 import { readLibraryWorldSources } from './library-world-sources.mjs'
+import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { parseLibraryIndex } from '../contract/app'
 import rawIndex from '../library/index.json'
@@ -121,7 +122,10 @@ describe('published examples meet the authoring quality rules', () => {
         expect(world.world.id).toBe(entry.worldId)
         // Git and the production host serve LF line endings even when a
         // Windows checkout uses CRLF in its working tree.
-        const shippedBytes = new TextEncoder().encode(source.replace(/\r\n/g, '\n')).byteLength
+        const shippedSource = entry.kind === 'series'
+          ? readFileSync(new URL(`../library/${entry.data}`, import.meta.url), 'utf8')
+          : source
+        const shippedBytes = new TextEncoder().encode(shippedSource.replace(/\r\n/g, '\n')).byteLength
         expect(shippedBytes).toBe(entry.dataBytes)
         expect(world.characters).toHaveLength(entry.counts?.characters ?? world.characters.length)
         expect(world.chapters).toHaveLength(entry.counts?.chapters ?? world.chapters.length)
