@@ -4,7 +4,7 @@ import { inspectCatalogueFile, parseLibraryIndex } from '../contract/app'
 import rawIndex from '../library/index.json'
 
 /** Every shipped `.pwk`, read from the exact file served by the catalogue. */
-const worldFiles = readLibraryWorldSources()
+const worldFiles = readLibraryWorldSources({rawSeries: true})
 
 const bundledImages = import.meta.glob('../library/**/*.{jpg,jpeg,png,webp}', {
   eager: true,
