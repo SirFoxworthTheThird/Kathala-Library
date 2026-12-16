@@ -703,6 +703,141 @@
       ],
       "isAlive": true,
       "birthDate": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-character-kidnapper",
+      "name": "Buck’s kidnapper",
+      "aliases": [],
+      "description": "The stranger who buys Buck from Manuel and takes him north by train.",
+      "color": "#806b58",
+      "tags": [
+        "person"
+      ],
+      "isAlive": true,
+      "birthDate": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-character-saloon-keeper",
+      "name": "San Francisco saloon-keeper",
+      "aliases": [],
+      "description": "The waterfront proprietor who helps arrange Buck’s shipment.",
+      "color": "#806b58",
+      "tags": [
+        "person"
+      ],
+      "isAlive": true,
+      "birthDate": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-character-driver",
+      "name": "Delivery driver",
+      "aliases": [],
+      "description": "The driver who brings Buck’s crate to the yard in Seattle.",
+      "color": "#806b58",
+      "tags": [
+        "person"
+      ],
+      "isAlive": true,
+      "birthDate": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-character-spectator",
+      "name": "Spectator on the wall",
+      "aliases": [],
+      "description": "A man who watches the proceedings from the wall of the Seattle yard.",
+      "color": "#806b58",
+      "tags": [
+        "person"
+      ],
+      "isAlive": true,
+      "birthDate": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-character-cook",
+      "name": "Mail-train cook",
+      "aliases": [],
+      "description": "The cook beside the fire in the mail team’s camp.",
+      "color": "#806b58",
+      "tags": [
+        "person"
+      ],
+      "isAlive": true,
+      "birthDate": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-character-onlookers",
+      "name": "Skaguay onlookers",
+      "aliases": [],
+      "description": "The men who offer advice as the newcomers attempt to start their overloaded sled.",
+      "color": "#806b58",
+      "tags": [
+        "person"
+      ],
+      "isAlive": true,
+      "birthDate": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-character-matthewson",
+      "name": "Matthewson",
+      "aliases": [],
+      "description": "A Bonanza miner who wagers against Thornton in Dawson.",
+      "color": "#806b58",
+      "tags": [
+        "person"
+      ],
+      "isAlive": true,
+      "birthDate": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-character-obrien",
+      "name": "O’Brien",
+      "aliases": [],
+      "description": "An old acquaintance of Thornton’s who lends him money at the Eldorado.",
+      "color": "#806b58",
+      "tags": [
+        "person"
+      ],
+      "isAlive": true,
+      "birthDate": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-character-bench-king",
+      "name": "Skookum Bench king",
+      "aliases": [],
+      "description": "A wealthy admirer of Buck who offers to buy him from Thornton.",
+      "color": "#806b58",
+      "tags": [
+        "person"
+      ],
+      "isAlive": true,
+      "birthDate": null
     }
   ],
   "items": [
@@ -3094,6 +3229,294 @@
       "inventoryNotes": "",
       "statusNotes": "Returns alone to the abandoned pool, remembers Thornton, and then rejoins the pack’s hunt.",
       "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-stolen-kidnapper",
+      "characterId": "call-wild-character-kidnapper",
+      "eventId": "call-wild-event-stolen",
+      "sortKey": 202,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-santa",
+      "currentMapLayerId": "call-wild-map-pacific",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Pays Manuel and tries to explain the struggle in the baggage car.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-crate-kidnapper",
+      "characterId": "call-wild-character-kidnapper",
+      "eventId": "call-wild-event-crate",
+      "sortKey": 301,
+      "isAlive": true,
+      "currentLocationMarkerId": null,
+      "currentMapLayerId": null,
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Complains about his injured hand and his share of the payment.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-crate-saloon-keeper",
+      "characterId": "call-wild-character-saloon-keeper",
+      "eventId": "call-wild-event-crate",
+      "sortKey": 302,
+      "isAlive": true,
+      "currentLocationMarkerId": null,
+      "currentMapLayerId": null,
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Adds up the price of the deal and helps put Buck in a crate.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-club-driver",
+      "characterId": "call-wild-character-driver",
+      "eventId": "call-wild-event-club",
+      "sortKey": 402,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-seattle",
+      "currentMapLayerId": "call-wild-map-pacific",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Questions whether it is safe to open the crate.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-club-spectator",
+      "characterId": "call-wild-character-spectator",
+      "eventId": "call-wild-event-club",
+      "sortKey": 403,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-seattle",
+      "currentMapLayerId": "call-wild-map-pacific",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Praises the man in the red sweater from his perch.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-bought-red-sweater",
+      "characterId": "call-wild-character-red-sweater",
+      "eventId": "call-wild-event-bought",
+      "sortKey": 504,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-seattle",
+      "currentMapLayerId": "call-wild-map-pacific",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Quotes a price to Perrault for Buck.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-burrow-francois",
+      "characterId": "call-wild-character-francois",
+      "eventId": "call-wild-event-burrow",
+      "sortKey": 904,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-dog-line",
+      "currentMapLayerId": "call-wild-map-camp",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Points out to Perrault how quickly Buck has learned to sleep under snow.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-mail-cook",
+      "characterId": "call-wild-character-cook",
+      "eventId": "call-wild-event-mail",
+      "sortKey": 1804,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-dawson",
+      "currentMapLayerId": "call-wild-map-northland",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Calls Buck awake when he whimpers in his sleep.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-sold-scotch-halfbreed",
+      "characterId": "call-wild-character-scotch-halfbreed",
+      "eventId": "call-wild-event-sold",
+      "sortKey": 2105,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-skaguay",
+      "currentMapLayerId": "call-wild-map-northland",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Encourages the weary dogs on the last stretch through Skaguay.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-overload-onlookers",
+      "characterId": "call-wild-character-onlookers",
+      "eventId": "call-wild-event-overload",
+      "sortKey": 2205,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-skaguay",
+      "currentMapLayerId": "call-wild-map-northland",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Question the load and suggest freeing the runners from the ice.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-recovery-pete",
+      "characterId": "call-wild-character-pete",
+      "eventId": "call-wild-event-recovery",
+      "sortKey": 2704,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-fire",
+      "currentMapLayerId": "call-wild-map-camp",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Helps pull Buck and Thornton to safety and comments on Buck’s devotion.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-recovery-hans",
+      "characterId": "call-wild-character-hans",
+      "eventId": "call-wild-event-recovery",
+      "sortKey": 2705,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-fire",
+      "currentMapLayerId": "call-wild-map-camp",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Agrees with Pete after the incident at the cliff.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-wager-matthewson",
+      "characterId": "call-wild-character-matthewson",
+      "eventId": "call-wild-event-wager",
+      "sortKey": 3004,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-dawson",
+      "currentMapLayerId": "call-wild-map-northland",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Challenges Thornton to prove Buck can pull a thousand pounds.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-wager-obrien",
+      "characterId": "call-wild-character-obrien",
+      "eventId": "call-wild-event-wager",
+      "sortKey": 3005,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-dawson",
+      "currentMapLayerId": "call-wild-map-northland",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Puts up the money Thornton needs to cover the wager.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-wager-bench-king",
+      "characterId": "call-wild-character-bench-king",
+      "eventId": "call-wild-event-wager",
+      "sortKey": 3006,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-dawson",
+      "currentMapLayerId": "call-wild-map-northland",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Offers eight hundred dollars for Buck before the trial.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-pull-bench-king",
+      "characterId": "call-wild-character-bench-king",
+      "eventId": "call-wild-event-pull",
+      "sortKey": 3104,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-dawson",
+      "currentMapLayerId": "call-wild-map-northland",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Raises his offer after watching Buck pull the sled.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-return-pete",
+      "characterId": "call-wild-character-pete",
+      "eventId": "call-wild-event-return",
+      "sortKey": 3404,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-fire",
+      "currentMapLayerId": "call-wild-map-camp",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Says that the mould was broken when Buck was made.",
+      "travelModeId": null
+    },
+    {
+      "worldId": "call-wild-world",
+      "createdAt": 1788393600000,
+      "updatedAt": 1788393600000,
+      "id": "call-wild-snapshot-return-hans",
+      "characterId": "call-wild-character-hans",
+      "eventId": "call-wild-event-return",
+      "sortKey": 3405,
+      "isAlive": true,
+      "currentLocationMarkerId": "call-wild-location-fire",
+      "currentMapLayerId": "call-wild-map-camp",
+      "inventoryItemIds": [],
+      "inventoryNotes": "",
+      "statusNotes": "Agrees with Pete as they watch Buck leave camp.",
+      "travelModeId": null
     }
   ],
   "characterMovements": [
@@ -5234,7 +5657,16 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-eeed8570583ce5a14ea4",
+          "quote": "“Old longings nomadic leap, Chafing at custom’s chain; Again from its brumal sleep Wakens the ferine strain.”",
+          "prefix": "",
+          "suffix": "\n\nBuck did not read the newspape",
+          "speakerId": null
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -5248,7 +5680,8 @@
       "locationMarkerId": "call-wild-location-santa",
       "involvedCharacterIds": [
         "call-wild-character-buck",
-        "call-wild-character-manuel"
+        "call-wild-character-manuel",
+        "call-wild-character-kidnapper"
       ],
       "mentionedCharacterIds": [],
       "involvedItemIds": [],
@@ -5267,7 +5700,30 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-053b0e3a588c842c75c8",
+          "quote": "“You might wrap up the goods before you deliver ’m,”",
+          "prefix": "nd money chinked between them.\n\n",
+          "suffix": " the stranger said gruffly, and ",
+          "speakerId": "call-wild-character-kidnapper"
+        },
+        {
+          "id": "wild-speech-6ac864e38ddd264dd5ea",
+          "quote": "“Twist it, an’ you’ll choke ’m plentee,”",
+          "prefix": " Buck’s neck under the collar.\n\n",
+          "suffix": " said Manuel, and the stranger g",
+          "speakerId": "call-wild-character-manuel"
+        },
+        {
+          "id": "wild-speech-a59692cf6cc98d7e88c2",
+          "quote": "“Yep, has fits,” the man said, hiding his mangled hand from the baggageman, who had been attracted by the sounds of struggle. “I’m takin’ ’m up for the boss to ’Frisco. A crack dog-doctor there thinks that he can cure ’m.”",
+          "prefix": "e choked out of him once more.\n\n",
+          "suffix": "",
+          "speakerId": "call-wild-character-kidnapper"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -5280,7 +5736,9 @@
       "description": "Handlers move Buck by rail and ship without food or water, turning resistance into exhausted watchfulness.",
       "locationMarkerId": "call-wild-location-seattle",
       "involvedCharacterIds": [
-        "call-wild-character-buck"
+        "call-wild-character-buck",
+        "call-wild-character-kidnapper",
+        "call-wild-character-saloon-keeper"
       ],
       "mentionedCharacterIds": [],
       "involvedItemIds": [],
@@ -5299,7 +5757,51 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-cf5746f0855b4056d415",
+          "quote": "“All I get is fifty for it,” he grumbled; “an’ I wouldn’t do it over for a thousand, cold cash.”",
+          "prefix": "the San Francisco water front.\n\n",
+          "suffix": "\n\nHis hand was wrapped in a bloo",
+          "speakerId": "call-wild-character-kidnapper"
+        },
+        {
+          "id": "wild-speech-b14d752fcecfc2578d2a",
+          "quote": "“How much did the other mug get?”",
+          "prefix": "was ripped from knee to ankle.\n\n",
+          "suffix": " the saloon-keeper demanded.\n\n“A",
+          "speakerId": "call-wild-character-saloon-keeper"
+        },
+        {
+          "id": "wild-speech-02e42d58f67e19a2cdef",
+          "quote": "“A hundred,” was the reply. “Wouldn’t take a sou less, so help me.”",
+          "prefix": "?” the saloon-keeper demanded.\n\n",
+          "suffix": "\n\n“That makes a hundred and fift",
+          "speakerId": "call-wild-character-kidnapper"
+        },
+        {
+          "id": "wild-speech-61cbc77712224bf4e905",
+          "quote": "“That makes a hundred and fifty,” the saloon-keeper calculated; “and he’s worth it, or I’m a squarehead.”",
+          "prefix": " take a sou less, so help me.”\n\n",
+          "suffix": "\n\nThe kidnapper undid the bloody",
+          "speakerId": "call-wild-character-saloon-keeper"
+        },
+        {
+          "id": "wild-speech-79670b5e4932185a5bdd",
+          "quote": "“If I don’t get the hydrophoby—”",
+          "prefix": "d looked at his lacerated hand. ",
+          "suffix": "\n\n“It’ll be because you was born",
+          "speakerId": "call-wild-character-kidnapper"
+        },
+        {
+          "id": "wild-speech-dd3b85a45563b9f028a7",
+          "quote": "“It’ll be because you was born to hang,” laughed the saloon-keeper. “Here, lend me a hand before you pull your freight,”",
+          "prefix": "f I don’t get the hydrophoby—”\n\n",
+          "suffix": " he added.\n\nDazed, suffering int",
+          "speakerId": "call-wild-character-saloon-keeper"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -5313,7 +5815,9 @@
       "locationMarkerId": "call-wild-location-seattle",
       "involvedCharacterIds": [
         "call-wild-character-buck",
-        "call-wild-character-red-sweater"
+        "call-wild-character-red-sweater",
+        "call-wild-character-driver",
+        "call-wild-character-spectator"
       ],
       "mentionedCharacterIds": [],
       "involvedItemIds": [
@@ -5334,7 +5838,51 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-acdb8fc8d72f9d49fef2",
+          "quote": "“You ain’t going to take him out now?”",
+          "prefix": " brought a hatchet and a club.\n\n",
+          "suffix": " the driver asked.\n\n“Sure,” the ",
+          "speakerId": "call-wild-character-driver"
+        },
+        {
+          "id": "wild-speech-f0c08c90a06dd91825ab",
+          "quote": "“Sure,”",
+          "prefix": "im out now?” the driver asked.\n\n",
+          "suffix": " the man replied, driving the ha",
+          "speakerId": "call-wild-character-red-sweater"
+        },
+        {
+          "id": "wild-speech-1af046a2f480466fe13a",
+          "quote": "“Now, you red-eyed devil,”",
+          "prefix": "mly intent on getting him out.\n\n",
+          "suffix": " he said, when he had made an op",
+          "speakerId": "call-wild-character-red-sweater"
+        },
+        {
+          "id": "wild-speech-efe6e8b44bfce6728090",
+          "quote": "“He’s no slouch at dog-breakin’, that’s wot I say,”",
+          "prefix": "wn, knocked utterly senseless.\n\n",
+          "suffix": " one of the men on the wall crie",
+          "speakerId": "call-wild-character-spectator"
+        },
+        {
+          "id": "wild-speech-57f6b300d99888086d6c",
+          "quote": "“Druther break cayuses any day, and twice on Sundays,”",
+          "prefix": "e wall cried enthusiastically.\n\n",
+          "suffix": " was the reply of the driver, as",
+          "speakerId": "call-wild-character-driver"
+        },
+        {
+          "id": "wild-speech-109c6511731cde130217",
+          "quote": "“‘Answers to the name of Buck,’” the man soliloquized, quoting from the saloon-keeper’s letter which had announced the consignment of the crate and contents. “Well, Buck, my boy,” he went on in a genial voice, “we’ve had our little ruction, and the best thing we can do is to let it go at that. You’ve learned your place, and I know mine. Be a good dog and all ’ll go well and the goose hang high. Be a bad dog, and I’ll whale the stuffin’ outa you. Understand?”",
+          "prefix": "ed the man in the red sweater.\n\n",
+          "suffix": "\n\nAs he spoke he fearlessly patt",
+          "speakerId": "call-wild-character-red-sweater"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -5350,7 +5898,8 @@
         "call-wild-character-buck",
         "call-wild-character-perrault",
         "call-wild-character-francois",
-        "call-wild-character-curly"
+        "call-wild-character-curly",
+        "call-wild-character-red-sweater"
       ],
       "mentionedCharacterIds": [],
       "involvedItemIds": [],
@@ -5369,7 +5918,30 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-44c7ec0e62f8603f3319",
+          "quote": "“Sacredam!” he cried, when his eyes lit upon Buck. “Dat one dam bully dog! Eh? How moch?”",
+          "prefix": "ich Buck could not understand.\n\n",
+          "suffix": "\n\n“Three hundred, and a present ",
+          "speakerId": "call-wild-character-perrault"
+        },
+        {
+          "id": "wild-speech-52fa85f45845a350917d",
+          "quote": "“Three hundred, and a present at that,” was the prompt reply of the man in the red sweater. “And seem’ it’s government money, you ain’t got no kick coming, eh, Perrault?”",
+          "prefix": " dam bully dog! Eh? How moch?”\n\n",
+          "suffix": "\n\nPerrault grinned. Considering ",
+          "speakerId": "call-wild-character-red-sweater"
+        },
+        {
+          "id": "wild-speech-232d1706001171ebd80a",
+          "quote": "“One in ten t’ousand,”",
+          "prefix": "w that he was one in a thousand—",
+          "suffix": " he commented mentally.\n\nBuck sa",
+          "speakerId": null
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -5478,7 +6050,23 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-4a1128e060db1de51c8a",
+          "quote": "“ho,” to go ahead at “mush,”",
+          "prefix": " camp he knew enough to stop at ",
+          "suffix": " to swing wide on the bends, and",
+          "speakerId": "call-wild-character-francois"
+        },
+        {
+          "id": "wild-speech-adf34242acccbbcd5e9f",
+          "quote": "“T’ree vair’ good dogs,” François told Perrault. “Dat Buck, heem pool lak hell. I tich heem queek as anyt’ing.”",
+          "prefix": " shot downhill at their heels.\n\n",
+          "suffix": "\n\nBy afternoon, Perrault, who wa",
+          "speakerId": "call-wild-character-francois"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -5494,7 +6082,8 @@
         "call-wild-character-buck",
         "call-wild-character-spitz",
         "call-wild-character-dave",
-        "call-wild-character-sol-leks"
+        "call-wild-character-sol-leks",
+        "call-wild-character-francois"
       ],
       "mentionedCharacterIds": [],
       "involvedItemIds": [],
@@ -5513,7 +6102,16 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-22ab437c99327feea5fc",
+          "quote": "“Wot I say?” the dog-driver cried to Perrault. “Dat Buck for sure learn queek as anyt’ing.”",
+          "prefix": "François hailed his appearance. ",
+          "suffix": "\n\nPerrault nodded gravely. As co",
+          "speakerId": "call-wild-character-francois"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -5585,7 +6183,37 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-983327d41b56abed60e2",
+          "quote": "“A-a-ah!” he cried to Buck. “Gif it to heem, by Gar! Gif it to heem, the dirty t’eef!”",
+          "prefix": "vined the cause of the trouble. ",
+          "suffix": "\n\nSpitz was equally willing. He ",
+          "speakerId": "call-wild-character-francois"
+        },
+        {
+          "id": "wild-speech-bb5221b80fb45d6c0d7d",
+          "quote": "“Ah, my frien’s,” he said softly, “mebbe it mek you mad dog, dose many bites. Mebbe all mad dog, sacredam! Wot you t’ink, eh, Perrault?”",
+          "prefix": "to look over his wounded dogs.\n\n",
+          "suffix": "\n\nThe courier shook his head dub",
+          "speakerId": "call-wild-character-francois"
+        },
+        {
+          "id": "wild-speech-f5d1a233751baa3fa8ab",
+          "quote": "“One devil, dat Spitz,” remarked Perrault. “Some dam day heem keel dat Buck.”",
+          "prefix": "inistered to any of the teams.\n\n",
+          "suffix": "\n\n“Dat Buck two devils,” was Fra",
+          "speakerId": "call-wild-character-perrault"
+        },
+        {
+          "id": "wild-speech-8ad077f7ba4a94d61469",
+          "quote": "“Dat Buck two devils,” was François’s rejoinder. “All de tam I watch dat Buck I know for sure. Lissen: some dam fine day heem get mad lak hell an’ den heem chew dat Spitz all up an’ spit heem out on de snow. Sure. I know.”",
+          "prefix": "e dam day heem keel dat Buck.”\n\n",
+          "suffix": "",
+          "speakerId": "call-wild-character-francois"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -5727,7 +6355,58 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-43c671a7dd6faf29e21d",
+          "quote": "“Eh? Wot I say? I spik true w’en I say dat Buck two devils.”",
+          "prefix": "",
+          "suffix": " This was François’s speech next",
+          "speakerId": "call-wild-character-francois"
+        },
+        {
+          "id": "wild-speech-e284b973d69eb2ee2309",
+          "quote": "“Dat Spitz fight lak hell,”",
+          "prefix": "by its light pointed them out.\n\n",
+          "suffix": " said Perrault, as he surveyed t",
+          "speakerId": "call-wild-character-perrault"
+        },
+        {
+          "id": "wild-speech-8a93ceaac46641de6994",
+          "quote": "“An’ dat Buck fight lak two hells,” was François’s answer. “An’ now we make good time. No more Spitz, no more trouble, sure.”",
+          "prefix": "eyed the gaping rips and cuts.\n\n",
+          "suffix": "\n\nWhile Perrault packed the camp",
+          "speakerId": "call-wild-character-francois"
+        },
+        {
+          "id": "wild-speech-6e690444e9d56b86d40b",
+          "quote": "“Eh? eh?” François cried, slapping his thighs gleefully. “Look at dat Buck. Heem keel dat Spitz, heem t’ink to take de job.”",
+          "prefix": "ack and standing in his place.\n\n",
+          "suffix": "\n\n“Go ’way, Chook!” he cried, bu",
+          "speakerId": "call-wild-character-francois"
+        },
+        {
+          "id": "wild-speech-32349e1afdb9361b4dbe",
+          "quote": "“Go ’way, Chook!”",
+          "prefix": "z, heem t’ink to take de job.”\n\n",
+          "suffix": " he cried, but Buck refused to b",
+          "speakerId": "call-wild-character-francois"
+        },
+        {
+          "id": "wild-speech-d5d7ca72974fc68ca750",
+          "quote": "“Now, by Gar, I feex you!”",
+          "prefix": "ing to go.\n\nFrançois was angry. ",
+          "suffix": " he cried, coming back with a he",
+          "speakerId": "call-wild-character-francois"
+        },
+        {
+          "id": "wild-speech-0a8fbed7996d6a64295a",
+          "quote": "“T’row down de club,”",
+          "prefix": "re Buck laughed and kept away.\n\n",
+          "suffix": " Perrault commanded.\n\nFrançois c",
+          "speakerId": "call-wild-character-perrault"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -5765,7 +6444,16 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-13e5e9641e6c20179889",
+          "quote": "“Nevaire such a dog as dat Buck!” he cried. “No, nevaire! Heem worth one t’ousan’ dollair, by Gar! Eh? Wot you say, Perrault?”",
+          "prefix": "n took away François’s breath.\n\n",
+          "suffix": "\n\nAnd Perrault nodded. He was ah",
+          "speakerId": "call-wild-character-francois"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -5815,7 +6503,8 @@
         "call-wild-character-buck",
         "call-wild-character-scotch-halfbreed",
         "call-wild-character-dave",
-        "call-wild-character-sol-leks"
+        "call-wild-character-sol-leks",
+        "call-wild-character-cook"
       ],
       "mentionedCharacterIds": [],
       "involvedItemIds": [
@@ -5836,7 +6525,16 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-6c3d37dd9b2a32ea9234",
+          "quote": "“Hey, you Buck, wake up!”",
+          "prefix": "half-breed cook shouted at him, ",
+          "suffix": " Whereupon the other world would",
+          "speakerId": "call-wild-character-cook"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -5922,7 +6620,8 @@
         "call-wild-character-sol-leks",
         "call-wild-character-hal",
         "call-wild-character-charles",
-        "call-wild-character-mercedes"
+        "call-wild-character-mercedes",
+        "call-wild-character-scotch-halfbreed"
       ],
       "mentionedCharacterIds": [],
       "involvedItemIds": [
@@ -5943,7 +6642,23 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-2dae5dfa61a10bab370d",
+          "quote": "“Mush on, poor sore feets,” the driver encouraged them as they tottered down the main street of Skaguay. “Dis is de las’. Den we get one long res’. Eh? For sure. One bully long res’.”",
+          "prefix": "ep out of the way of the sled.\n\n",
+          "suffix": "\n\nThe drivers confidently expect",
+          "speakerId": "call-wild-character-scotch-halfbreed"
+        },
+        {
+          "id": "wild-speech-9aa0e31eeab3b6f3f4da",
+          "quote": "“Charles.”",
+          "prefix": "dressed each other as “Hal” and ",
+          "suffix": " Charles was a middle-aged, ligh",
+          "speakerId": null
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -5960,7 +6675,8 @@
         "call-wild-character-sol-leks",
         "call-wild-character-hal",
         "call-wild-character-charles",
-        "call-wild-character-mercedes"
+        "call-wild-character-mercedes",
+        "call-wild-character-onlookers"
       ],
       "mentionedCharacterIds": [],
       "involvedItemIds": [
@@ -5982,7 +6698,142 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-d54d9c06148b38ce6fc7",
+          "quote": "“You’ve got a right smart load as it is,” said one of them; “and it’s not me should tell you your business, but I wouldn’t tote that tent along if I was you.”",
+          "prefix": "ng and winking at one another.\n\n",
+          "suffix": "\n\n“Undreamed of!” cried Mercedes",
+          "speakerId": "call-wild-character-onlookers"
+        },
+        {
+          "id": "wild-speech-d4b158b7196a703957c8",
+          "quote": "“Undreamed of!” cried Mercedes, throwing up her hands in dainty dismay. “However in the world could I manage without a tent?”",
+          "prefix": "that tent along if I was you.”\n\n",
+          "suffix": "\n\n“It’s springtime, and you won’",
+          "speakerId": "call-wild-character-mercedes"
+        },
+        {
+          "id": "wild-speech-468285fb9e9d5bb295d2",
+          "quote": "“It’s springtime, and you won’t get any more cold weather,”",
+          "prefix": "ould I manage without a tent?”\n\n",
+          "suffix": " the man replied.\n\nShe shook her",
+          "speakerId": "call-wild-character-onlookers"
+        },
+        {
+          "id": "wild-speech-4cb1d943f09275c29620",
+          "quote": "“Think it’ll ride?”",
+          "prefix": "s on top the mountainous load.\n\n",
+          "suffix": " one of the men asked.\n\n“Why sho",
+          "speakerId": "call-wild-character-onlookers"
+        },
+        {
+          "id": "wild-speech-9de4ea166aff0e01ceed",
+          "quote": "“Why shouldn’t it?”",
+          "prefix": "l ride?” one of the men asked.\n\n",
+          "suffix": " Charles demanded rather shortly",
+          "speakerId": "call-wild-character-charles"
+        },
+        {
+          "id": "wild-speech-8773f07f76dedc7359f7",
+          "quote": "“Oh, that’s all right, that’s all right,” the man hastened meekly to say. “I was just a-wonderin’, that is all. It seemed a mite top-heavy.”",
+          "prefix": "arles demanded rather shortly.\n\n",
+          "suffix": "\n\nCharles turned his back and dr",
+          "speakerId": "call-wild-character-onlookers"
+        },
+        {
+          "id": "wild-speech-c96444020b372908b37f",
+          "quote": "“An’ of course the dogs can hike along all day with that contraption behind them,”",
+          "prefix": "ich was not in the least well.\n\n",
+          "suffix": " affirmed a second of the men.\n\n",
+          "speakerId": "call-wild-character-onlookers"
+        },
+        {
+          "id": "wild-speech-5e487aad97b6735fb648",
+          "quote": "“Certainly,” said Hal, with freezing politeness, taking hold of the gee-pole with one hand and swinging his whip from the other. “Mush!” he shouted. “Mush on there!”",
+          "prefix": " affirmed a second of the men.\n\n",
+          "suffix": "\n\nThe dogs sprang against the br",
+          "speakerId": "call-wild-character-hal"
+        },
+        {
+          "id": "wild-speech-57384d5baa9578715eff",
+          "quote": "“The lazy brutes, I’ll show them,”",
+          "prefix": " were unable to move the sled.\n\n",
+          "suffix": " he cried, preparing to lash out",
+          "speakerId": "call-wild-character-hal"
+        },
+        {
+          "id": "wild-speech-82088af794101aedcd22",
+          "quote": "“Oh, Hal, you mustn’t,” as she caught hold of the whip and wrenched it from him. “The poor dears! Now you must promise you won’t be harsh with them for the rest of the trip, or I won’t go a step.”",
+          "prefix": "ut Mercedes interfered, crying, ",
+          "suffix": "\n\n“Precious lot you know about d",
+          "speakerId": "call-wild-character-mercedes"
+        },
+        {
+          "id": "wild-speech-99156904794e13921c1d",
+          "quote": "“Precious lot you know about dogs,” her brother sneered; “and I wish you’d leave me alone. They’re lazy, I tell you, and you’ve got to whip them to get anything out of them. That’s their way. You ask any one. Ask one of those men.”",
+          "prefix": "e trip, or I won’t go a step.”\n\n",
+          "suffix": "\n\nMercedes looked at them implor",
+          "speakerId": "call-wild-character-hal"
+        },
+        {
+          "id": "wild-speech-09e094fac250ea5418be",
+          "quote": "“They’re weak as water, if you want to know,” came the reply from one of the men. “Plum tuckered out, that’s what’s the matter. They need a rest.”",
+          "prefix": "in written in her pretty face.\n\n",
+          "suffix": "\n\n“Rest be blanked,” said Hal, w",
+          "speakerId": "call-wild-character-onlookers"
+        },
+        {
+          "id": "wild-speech-b5e053a7a36a58d61d24",
+          "quote": "“Rest be blanked,”",
+          "prefix": "the matter. They need a rest.”\n\n",
+          "suffix": " said Hal, with his beardless li",
+          "speakerId": "call-wild-character-hal"
+        },
+        {
+          "id": "wild-speech-519a55cba8bae7039bdd",
+          "quote": "“Oh!”",
+          "prefix": "dless lips; and Mercedes said,\n\n",
+          "suffix": " in pain and sorrow at the oath.",
+          "speakerId": "call-wild-character-mercedes"
+        },
+        {
+          "id": "wild-speech-ef28df6bd07068dcd2d1",
+          "quote": "“Never mind that man,” she said pointedly. “You’re driving our dogs, and you do what you think best with them.”",
+          "prefix": " to the defence of her brother. ",
+          "suffix": "\n\nAgain Hal’s whip fell upon the",
+          "speakerId": "call-wild-character-mercedes"
+        },
+        {
+          "id": "wild-speech-37d9442b536a8677f74b",
+          "quote": "“You poor, poor dears,” she cried sympathetically, “why don’t you pull hard?—then you wouldn’t be whipped.”",
+          "prefix": " put her arms around his neck.\n\n",
+          "suffix": " Buck did not like her, but he w",
+          "speakerId": "call-wild-character-mercedes"
+        },
+        {
+          "id": "wild-speech-b4df688ce3c776cc8d98",
+          "quote": "“It’s not that I care a whoop what becomes of you, but for the dogs’ sakes I just want to tell you, you can help them a mighty lot by breaking out that sled. The runners are froze fast. Throw your weight against the gee-pole, right and left, and break it out.”",
+          "prefix": "ess hot speech, now spoke up:—\n\n",
+          "suffix": "\n\nA third time the attempt was m",
+          "speakerId": "call-wild-character-onlookers"
+        },
+        {
+          "id": "wild-speech-cc27205d11d81c40573d",
+          "quote": "“Whoa! whoa!”",
+          "prefix": "m following his lead. Hal cried ",
+          "suffix": " but they gave no heed. He tripp",
+          "speakerId": "call-wild-character-hal"
+        },
+        {
+          "id": "wild-speech-aea63976fc28b5534429",
+          "quote": "“Blankets for a hotel” quoth one of the men who laughed and helped. “Half as many is too much; get rid of them. Throw away that tent, and all those dishes,—who’s going to wash them, anyway? Good Lord, do you think you’re travelling on a Pullman?”",
+          "prefix": "rail is a thing to dream about. ",
+          "suffix": "\n\nAnd so it went, the inexorable",
+          "speakerId": "call-wild-character-onlookers"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -6059,7 +6910,30 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-8a1e5472d83084920f97",
+          "quote": "“They told us up above that the bottom was dropping out of the trail and that the best thing for us to do was to lay over,” Hal said in response to Thornton’s warning to take no more chances on the rotten ice. “They told us we couldn’t make White River, and here we are.”",
+          "prefix": "that it would not be followed.\n\n",
+          "suffix": " This last with a sneering ring ",
+          "speakerId": "call-wild-character-hal"
+        },
+        {
+          "id": "wild-speech-af6b3a68653f31724af6",
+          "quote": "“And they told you true,” John Thornton answered. “The bottom’s likely to drop out at any moment. Only fools, with the blind luck of fools, could have made it. I tell you straight, I wouldn’t risk my carcass on that ice for all the gold in Alaska.”",
+          "prefix": "neering ring of triumph in it.\n\n",
+          "suffix": "\n\n“That’s because you’re not a f",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-f116c001428f98342b0a",
+          "quote": "“That’s because you’re not a fool, I suppose,” said Hal. “All the same, we’ll go on to Dawson.” He uncoiled his whip. “Get up there, Buck! Hi! Get up there! Mush on!”",
+          "prefix": "e for all the gold in Alaska.”\n\n",
+          "suffix": "\n\nThornton went on whittling. It",
+          "speakerId": "call-wild-character-hal"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -6098,7 +6972,23 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-6f496fbf80c4c4387c2d",
+          "quote": "“If you strike that dog again, I’ll kill you,”",
+          "prefix": " convulsed with rage to speak.\n\n",
+          "suffix": " he at last managed to say in a ",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-c6f8c4e0b942b892e9b2",
+          "quote": "“It’s my dog,” Hal replied, wiping the blood from his mouth as he came back. “Get out of my way, or I’ll fix you. I’m going to Dawson.”",
+          "prefix": "ged to say in a choking voice.\n\n",
+          "suffix": "\n\nThornton stood between him and",
+          "speakerId": "call-wild-character-hal"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -6136,7 +7026,16 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-e646e7393342951bdab2",
+          "quote": "“You poor devil,”",
+          "prefix": "and Buck looked at each other.\n\n",
+          "suffix": " said John Thornton, and Buck li",
+          "speakerId": "call-wild-character-thornton"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -6152,7 +7051,9 @@
         "call-wild-character-buck",
         "call-wild-character-thornton",
         "call-wild-character-skeet",
-        "call-wild-character-nig"
+        "call-wild-character-nig",
+        "call-wild-character-pete",
+        "call-wild-character-hans"
       ],
       "mentionedCharacterIds": [],
       "involvedItemIds": [],
@@ -6171,7 +7072,51 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-fa2e202be6a5bd4c48ac",
+          "quote": "“God! you can all but speak!”",
+          "prefix": "rnton would reverently exclaim, ",
+          "suffix": "\n\nBuck had a trick of love expre",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-2d7d41492bf5e37abff2",
+          "quote": "“Jump, Buck!”",
+          "prefix": " the experiment he had in mind. ",
+          "suffix": " he commanded, sweeping his arm ",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-e5b6b76453c3930acda0",
+          "quote": "“It’s uncanny,”",
+          "prefix": "ragging them back into safety.\n\n",
+          "suffix": " Pete said, after it was over an",
+          "speakerId": "call-wild-character-pete"
+        },
+        {
+          "id": "wild-speech-6d535066bd541226f8bf",
+          "quote": "“No, it is splendid, and it is terrible, too. Do you know, it sometimes makes me afraid.”",
+          "prefix": "eech.\n\nThornton shook his head. ",
+          "suffix": "\n\n“I’m not hankering to be the m",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-9b47cbbff1b88f9ee38d",
+          "quote": "“I’m not hankering to be the man that lays hands on you while he’s around,”",
+          "prefix": "it sometimes makes me afraid.”\n\n",
+          "suffix": " Pete announced conclusively, no",
+          "speakerId": "call-wild-character-pete"
+        },
+        {
+          "id": "wild-speech-20ba7468a400bd5052cf",
+          "quote": "“Py Jingo!” was Hans’s contribution. “Not mineself either.”",
+          "prefix": " nodding his head toward Buck.\n\n",
+          "suffix": "",
+          "speakerId": "call-wild-character-hans"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -6205,7 +7150,16 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-f4b29ce9c4dcfddb6921",
+          "quote": "“miners’ meeting,”",
+          "prefix": "by an array of hostile clubs. A ",
+          "suffix": " called on the spot, decided tha",
+          "speakerId": null
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -6240,7 +7194,23 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-171faf97162332e29605",
+          "quote": "“Go, Buck! Go!”",
+          "prefix": " of the churning water shouted: ",
+          "suffix": "\n\nBuck could not hold his own, a",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-938e2d7c7159340b9c4a",
+          "quote": "“That settles it,” he announced. “We camp right here.”",
+          "prefix": "nd, finding three broken ribs.\n\n",
+          "suffix": " And camp they did, till Buck’s ",
+          "speakerId": "call-wild-character-thornton"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -6256,7 +7226,10 @@
         "call-wild-character-buck",
         "call-wild-character-thornton",
         "call-wild-character-hans",
-        "call-wild-character-pete"
+        "call-wild-character-pete",
+        "call-wild-character-matthewson",
+        "call-wild-character-obrien",
+        "call-wild-character-bench-king"
       ],
       "mentionedCharacterIds": [],
       "involvedItemIds": [
@@ -6278,7 +7251,93 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-80f990793b7358cdc7da",
+          "quote": "“Pooh! pooh!” said John Thornton; “Buck can start a thousand pounds.”",
+          "prefix": "g; and a third, seven hundred.\n\n",
+          "suffix": "\n\n“And break it out? and walk of",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-29e9eae706dc59e2f0e1",
+          "quote": "“And break it out? and walk off with it for a hundred yards?”",
+          "prefix": " can start a thousand pounds.”\n\n",
+          "suffix": " demanded Matthewson, a Bonanza ",
+          "speakerId": "call-wild-character-matthewson"
+        },
+        {
+          "id": "wild-speech-15cda474290dad0ff576",
+          "quote": "“And break it out, and walk off with it for a hundred yards,”",
+          "prefix": "he of the seven hundred vaunt.\n\n",
+          "suffix": " John Thornton said coolly.\n\n“We",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-7266e28c97dbf34d8625",
+          "quote": "“Well,” Matthewson said, slowly and deliberately, so that all could hear, “I’ve got a thousand dollars that says he can’t. And there it is.”",
+          "prefix": "s,” John Thornton said coolly.\n\n",
+          "suffix": " So saying, he slammed a sack of",
+          "speakerId": "call-wild-character-matthewson"
+        },
+        {
+          "id": "wild-speech-bbffaac75da8784f0d39",
+          "quote": "“I’ve got a sled standing outside now, with twenty fiftypound sacks of flour on it,” Matthewson went on with brutal directness; “so don’t let that hinder you.”",
+          "prefix": "dollars; nor had Hans or Pete.\n\n",
+          "suffix": "\n\nThornton did not reply. He did",
+          "speakerId": "call-wild-character-matthewson"
+        },
+        {
+          "id": "wild-speech-436d7446cff0f1e05643",
+          "quote": "“Can you lend me a thousand?”",
+          "prefix": "d never have dreamed of doing.\n\n",
+          "suffix": " he asked, almost in a whisper.\n",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-36c10efe90e24aff649a",
+          "quote": "“Sure,” answered O’Brien, thumping down a plethoric sack by the side of Matthewson’s. “Though it’s little faith I’m having, John, that the beast can do the trick.”",
+          "prefix": "he asked, almost in a whisper.\n\n",
+          "suffix": "\n\nThe Eldorado emptied its occup",
+          "speakerId": "call-wild-character-obrien"
+        },
+        {
+          "id": "wild-speech-3c3bce0cb68cea4e1683",
+          "quote": "“break out.” O’Brien contended it was Thornton’s privilege to knock the runners loose, leaving Buck to “break it out”",
+          "prefix": "ble arose concerning the phrase ",
+          "suffix": " from a dead standstill. Matthew",
+          "speakerId": null
+        },
+        {
+          "id": "wild-speech-0a2a14909bad1ca3251a",
+          "quote": "“Three to one!” he proclaimed. “I’ll lay you another thousand at that figure, Thornton. What d’ye say?”",
+          "prefix": "ed. Matthewson waxed jubilant.\n\n",
+          "suffix": "\n\nThornton’s doubt was strong in",
+          "speakerId": "call-wild-character-matthewson"
+        },
+        {
+          "id": "wild-speech-98cf159d00254c0a3d1f",
+          "quote": "“Gad, sir! Gad, sir!” stuttered a member of the latest dynasty, a king of the Skookum Benches. “I offer you eight hundred for him, sir, before the test, sir; eight hundred just as he stands.”",
+          "prefix": " odds went down to two to one.\n\n",
+          "suffix": "\n\nThornton shook his head and st",
+          "speakerId": "call-wild-character-bench-king"
+        },
+        {
+          "id": "wild-speech-30c18c65118f758061e6",
+          "quote": "“You must stand off from him,” Matthewson protested. “Free play and plenty of room.”",
+          "prefix": "ad and stepped to Buck’s side.\n\n",
+          "suffix": "\n\nThe crowd fell silent; only co",
+          "speakerId": "call-wild-character-matthewson"
+        },
+        {
+          "id": "wild-speech-d9e4abe61813f3f8954c",
+          "quote": "“As you love me, Buck. As you love me,”",
+          "prefix": "s; but he whispered in his ear. ",
+          "suffix": " was what he whispered. Buck whi",
+          "speakerId": "call-wild-character-thornton"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -6294,7 +7353,8 @@
         "call-wild-character-buck",
         "call-wild-character-thornton",
         "call-wild-character-hans",
-        "call-wild-character-pete"
+        "call-wild-character-pete",
+        "call-wild-character-bench-king"
       ],
       "mentionedCharacterIds": [],
       "involvedItemIds": [
@@ -6316,7 +7376,51 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-30a89132215e81de9467",
+          "quote": "“Now, Buck,”",
+          "prefix": "",
+          "suffix": " he said.\n\nBuck tightened the tr",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-1c70ee464934d38845f9",
+          "quote": "“Gee!”",
+          "prefix": "It was the way he had learned.\n\n",
+          "suffix": " Thornton’s voice rang out, shar",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-094334e492483c85ff7f",
+          "quote": "“Haw!”",
+          "prefix": "nners arose a crisp crackling.\n\n",
+          "suffix": " Thornton commanded.\n\nBuck dupli",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-f1d0a7b71474ce05d94a",
+          "quote": "“Now, MUSH!”",
+          "prefix": "nsely unconscious of the fact.\n\n",
+          "suffix": "\n\nThornton’s command cracked out",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-bda018be43def4d02a97",
+          "quote": "“Gad, sir! Gad, sir!” spluttered the Skookum Bench king. “I’ll give you a thousand for him, sir, a thousand, sir—twelve hundred, sir.”",
+          "prefix": "ntly, and softly and lovingly.\n\n",
+          "suffix": "\n\nThornton rose to his feet. His",
+          "speakerId": "call-wild-character-bench-king"
+        },
+        {
+          "id": "wild-speech-4931d8f18b799568f2ca",
+          "quote": "“Sir,” he said to the Skookum Bench king, “no, sir. You can go to hell, sir. It’s the best I can do for you, sir.”",
+          "prefix": "eaming frankly down his cheeks. ",
+          "suffix": "\n\nBuck seized Thornton’s hand in",
+          "speakerId": "call-wild-character-thornton"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -6404,7 +7508,9 @@
         "call-wild-character-buck",
         "call-wild-character-thornton",
         "call-wild-character-skeet",
-        "call-wild-character-nig"
+        "call-wild-character-nig",
+        "call-wild-character-pete",
+        "call-wild-character-hans"
       ],
       "mentionedCharacterIds": [],
       "involvedItemIds": [],
@@ -6423,7 +7529,37 @@
       ],
       "status": "final",
       "povCharacterId": "call-wild-character-buck",
-      "isFlashback": false
+      "isFlashback": false,
+      "speechPins": [
+        {
+          "id": "wild-speech-82ff6beb1f258e3c70a2",
+          "quote": "“playing the general tom-fool,”",
+          "prefix": "cking his face, biting his hand—",
+          "suffix": " as John Thornton characterized ",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-b7afbb85126951d99cb1",
+          "quote": "“Never was there such a dog,”",
+          "prefix": "rth generously over the world.\n\n",
+          "suffix": " said John Thornton one day, as ",
+          "speakerId": "call-wild-character-thornton"
+        },
+        {
+          "id": "wild-speech-ded5db18dead66976eec",
+          "quote": "“When he was made, the mould was broke,”",
+          "prefix": "hed Buck marching out of camp.\n\n",
+          "suffix": " said Pete.\n\n“Py jingo! I t’ink ",
+          "speakerId": "call-wild-character-pete"
+        },
+        {
+          "id": "wild-speech-2e526c2f8ceba4d831fc",
+          "quote": "“Py jingo! I t’ink so mineself,”",
+          "prefix": "e mould was broke,” said Pete.\n\n",
+          "suffix": " Hans affirmed.\n\nThey saw him ma",
+          "speakerId": "call-wild-character-hans"
+        }
+      ]
     },
     {
       "worldId": "call-wild-world",
@@ -7930,7 +9066,7 @@
       "updatedAt": 1788393600000,
       "id": "call-wild-scene-022",
       "eventId": "call-wild-event-overload",
-      "text": "Buck watched them apprehensively as they proceeded to take down the tent and load the sled. There was a great deal of effort about their manner, but no businesslike method. The tent was rolled into an awkward bundle three times as large as it should have been. The tin dishes were packed away unwashed. Mercedes continually fluttered in the way of her men and kept up an unbroken chattering of remonstrance and advice. When they put a clothes-sack on the front of the sled, she suggested it should go on the back; and when they had put it on the back, and covered it over with a couple of other bundles, she discovered overlooked articles which could abide nowhere else but in that very sack, and they unloaded again.\n\nThree men from a neighboring tent came out and looked on, grinning and winking at one another.\n\n“You’ve got a right smart load as it is,” said one of them; “and it’s not me should tell you your business, but I wouldn’t tote that tent along if I was you.”\n\n“Undreamed of!” cried Mercedes, throwing up her hands in dainty dismay. “However in the world could I manage without a tent?”\n\n“It’s springtime, and you won’t get any more cold weather,” the man replied.\n\nShe shook her head decidedly, and Charles and Hal put the last odds and ends on top the mountainous load.\n\n“Think it’ll ride?” one of the men asked.\n\n“Why shouldn’t it?” Charles demanded rather shortly.\n\n“Oh, that’s all right, that’s all right,” the man hastened meekly to say. “I was just a-wonderin’, that is all. It seemed a mite top-heavy.”\n\nCharles turned his back and drew the lashings down as well as he could, which was not in the least well.\n\n“An’ of course the dogs can hike along all day with that contraption behind them,” affirmed a second of the men.\n\n“Certainly,” said Hal, with freezing politeness, taking hold of the gee-pole with one hand and swinging his whip from the other. “Mush!” he shouted. “Mush on there!”\n\nThe dogs sprang against the breast-bands, strained hard for a few moments, then relaxed. They were unable to move the sled.\n\n“The lazy brutes, I’ll show them,” he cried, preparing to lash out at them with the whip.\n\nBut Mercedes interfered, crying, “Oh, Hal, you mustn’t,” as she caught hold of the whip and wrenched it from him. “The poor dears! Now you must promise you won’t be harsh with them for the rest of the trip, or I won’t go a step.”\n\n“Precious lot you know about dogs,” her brother sneered; “and I wish you’d leave me alone. They’re lazy, I tell you, and you’ve got to whip them to get anything out of them. That’s their way. You ask any one. Ask one of those men.”\n\nMercedes looked at them imploringly, untold repugnance at sight of pain written in her pretty face.\n\n“They’re weak as water, if you want to know,” came the reply from one of the men. “Plum tuckered out, that’s what’s the matter. They need a rest.”\n\n“Rest be blanked,” said Hal, with his beardless lips; and Mercedes said, “Oh!” in pain and sorrow at the oath.\n\nBut she was a clannish creature, and rushed at once to the defence of her brother. “Never mind that man,” she said pointedly. “You’re driving our dogs, and you do what you think best with them.”\n\nAgain Hal’s whip fell upon the dogs. They threw themselves against the breast-bands, dug their feet into the packed snow, got down low to it, and put forth all their strength. The sled held as though it were an anchor. After two efforts, they stood still, panting. The whip was whistling savagely, when once more Mercedes interfered. She dropped on her knees before Buck, with tears in her eyes, and put her arms around his neck.\n\n“You poor, poor dears,” she cried sympathetically, “why don’t you pull hard?—then you wouldn’t be whipped.” Buck did not like her, but he was feeling too miserable to resist her, taking it as part of the day’s miserable work.\n\nOne of the onlookers, who had been clenching his teeth to suppress hot speech, now spoke up:—\n\n“It’s not that I care a whoop what becomes of you, but for the dogs’ sakes I just want to tell you, you can help them a mighty lot by breaking out that sled. The runners are froze fast. Throw your weight against the gee-pole, right and left, and break it out.”\n\nA third time the attempt was made, but this time, following the advice, Hal broke out the runners which had been frozen to the snow. The overloaded and unwieldy sled forged ahead, Buck and his mates struggling frantically under the rain of blows. A hundred yards ahead the path turned and sloped steeply into the main street. It would have required an experienced man to keep the top-heavy sled upright, and Hal was not such a man. As they swung on the turn the sled went over, spilling half its load through the loose lashings. The dogs never stopped. The lightened sled bounded on its side behind them. They were angry because of the ill treatment they had received and the unjust load. Buck was raging. He broke into a run, the team following his lead. Hal cried “Whoa! whoa!” but they gave no heed. He tripped and was pulled off his feet. The capsized sled ground over him, and the dogs dashed on up the street, adding to the gayety of Skaguay as they scattered the remainder of the outfit along its chief thoroughfare.\n\nKind-hearted citizens caught the dogs and gathered up the scattered belongings. Also, they gave advice. Half the load and twice the dogs, if they ever expected to reach Dawson, was what was said. Hal and his sister and brother-in-law listened unwillingly, pitched tent, and overhauled the outfit. Canned goods were turned out that made men laugh, for canned goods on the Long Trail is a thing to dream about. “Blankets for a hotel” quoth one of the men who laughed and helped. “Half as many is too much; get rid of them. Throw away that tent, and all those dishes,—who’s going to wash them, anyway? Good Lord, do you think you’re travelling on a Pullman?”\n\nAnd so it went, the inexorable elimination of the superfluous. Mercedes cried when her clothes-bags were dumped on the ground and article after article was thrown out. She cried in general, and she cried in particular over each discarded thing. She clasped hands about knees, rocking back and forth broken-heartedly. She averred she would not go an inch, not for a dozen Charleses. She appealed to everybody and to everything, finally wiping her eyes and proceeding to cast out even articles of apparel that were imperative necessaries. And in her zeal, when she had finished with her own, she attacked the belongings of her men and went through them like a tornado.\n\nThis accomplished, the outfit, though cut in half, was still a formidable bulk. Charles and Hal went out in the evening and bought six Outside dogs. These, added to the six of the original team, and Teek and Koona, the huskies obtained at the Rink Rapids on the record trip, brought the team up to fourteen. But the Outside dogs, though practically broken in since their landing, did not amount to much. Three were short-haired pointers, one was a Newfoundland, and the other two were mongrels of indeterminate breed. They did not seem to know anything, these newcomers. Buck and his comrades looked upon them with disgust, and though he speedily taught them their places and what not to do, he could not teach them what to do. They did not take kindly to trace and trail. With the exception of the two mongrels, they were bewildered and spirit-broken by the strange savage environment in which they found themselves and by the ill treatment they had received. The two mongrels were without spirit at all; bones were the only things breakable about them.\n\nWith the newcomers hopeless and forlorn, and the old team worn out by twenty-five hundred miles of continuous trail, the outlook was anything but bright. The two men, however, were quite cheerful. And they were proud, too. They were doing the thing in style, with fourteen dogs. They had seen other sleds depart over the Pass for Dawson, or come in from Dawson, but never had they seen a sled with so many as fourteen dogs. In the nature of Arctic travel there was a reason why fourteen dogs should not drag one sled, and that was that one sled could not carry the food for fourteen dogs. But Charles and Hal did not know this. They had worked the trip out with a pencil, so much to a dog, so many dogs, so many days, Q.E.D. Mercedes looked over their shoulders and nodded comprehensively, it was all so very simple.",
+      "text": "Buck watched them apprehensively as they proceeded to take down the tent and load the sled. There was a great deal of effort about their manner, but no businesslike method. The tent was rolled into an awkward bundle three times as large as it should have been. The tin dishes were packed away unwashed. Mercedes continually fluttered in the way of her men and kept up an unbroken chattering of remonstrance and advice. When they put a clothes-sack on the front of the sled, she suggested it should go on the back; and when they had put it on the back, and covered it over with a couple of other bundles, she discovered overlooked articles which could abide nowhere else but in that very sack, and they unloaded again.\n\nThree men from a neighboring tent came out and looked on, grinning and winking at one another.\n\n“You’ve got a right smart load as it is,” said one of them; “and it’s not me should tell you your business, but I wouldn’t tote that tent along if I was you.”\n\n“Undreamed of!” cried Mercedes, throwing up her hands in dainty dismay. “However in the world could I manage without a tent?”\n\n“It’s springtime, and you won’t get any more cold weather,” the man replied.\n\nShe shook her head decidedly, and Charles and Hal put the last odds and ends on top the mountainous load.\n\n“Think it’ll ride?” one of the men asked.\n\n“Why shouldn’t it?” Charles demanded rather shortly.\n\n“Oh, that’s all right, that’s all right,” the man hastened meekly to say. “I was just a-wonderin’, that is all. It seemed a mite top-heavy.”\n\nCharles turned his back and drew the lashings down as well as he could, which was not in the least well.\n\n“An’ of course the dogs can hike along all day with that contraption behind them,” affirmed a second of the men.\n\n“Certainly,” said Hal, with freezing politeness, taking hold of the gee-pole with one hand and swinging his whip from the other. “Mush!” he shouted. “Mush on there!”\n\nThe dogs sprang against the breast-bands, strained hard for a few moments, then relaxed. They were unable to move the sled.\n\n“The lazy brutes, I’ll show them,” he cried, preparing to lash out at them with the whip.\n\nBut Mercedes interfered, crying, “Oh, Hal, you mustn’t,” as she caught hold of the whip and wrenched it from him. “The poor dears! Now you must promise you won’t be harsh with them for the rest of the trip, or I won’t go a step.”\n\n“Precious lot you know about dogs,” her brother sneered; “and I wish you’d leave me alone. They’re lazy, I tell you, and you’ve got to whip them to get anything out of them. That’s their way. You ask any one. Ask one of those men.”\n\nMercedes looked at them imploringly, untold repugnance at sight of pain written in her pretty face.\n\n“They’re weak as water, if you want to know,” came the reply from one of the men. “Plum tuckered out, that’s what’s the matter. They need a rest.”\n\n“Rest be blanked,” said Hal, with his beardless lips; and Mercedes said,\n\n“Oh!” in pain and sorrow at the oath.\n\nBut she was a clannish creature, and rushed at once to the defence of her brother. “Never mind that man,” she said pointedly. “You’re driving our dogs, and you do what you think best with them.”\n\nAgain Hal’s whip fell upon the dogs. They threw themselves against the breast-bands, dug their feet into the packed snow, got down low to it, and put forth all their strength. The sled held as though it were an anchor. After two efforts, they stood still, panting. The whip was whistling savagely, when once more Mercedes interfered. She dropped on her knees before Buck, with tears in her eyes, and put her arms around his neck.\n\n“You poor, poor dears,” she cried sympathetically, “why don’t you pull hard?—then you wouldn’t be whipped.” Buck did not like her, but he was feeling too miserable to resist her, taking it as part of the day’s miserable work.\n\nOne of the onlookers, who had been clenching his teeth to suppress hot speech, now spoke up:—\n\n“It’s not that I care a whoop what becomes of you, but for the dogs’ sakes I just want to tell you, you can help them a mighty lot by breaking out that sled. The runners are froze fast. Throw your weight against the gee-pole, right and left, and break it out.”\n\nA third time the attempt was made, but this time, following the advice, Hal broke out the runners which had been frozen to the snow. The overloaded and unwieldy sled forged ahead, Buck and his mates struggling frantically under the rain of blows. A hundred yards ahead the path turned and sloped steeply into the main street. It would have required an experienced man to keep the top-heavy sled upright, and Hal was not such a man. As they swung on the turn the sled went over, spilling half its load through the loose lashings. The dogs never stopped. The lightened sled bounded on its side behind them. They were angry because of the ill treatment they had received and the unjust load. Buck was raging. He broke into a run, the team following his lead. Hal cried “Whoa! whoa!” but they gave no heed. He tripped and was pulled off his feet. The capsized sled ground over him, and the dogs dashed on up the street, adding to the gayety of Skaguay as they scattered the remainder of the outfit along its chief thoroughfare.\n\nKind-hearted citizens caught the dogs and gathered up the scattered belongings. Also, they gave advice. Half the load and twice the dogs, if they ever expected to reach Dawson, was what was said. Hal and his sister and brother-in-law listened unwillingly, pitched tent, and overhauled the outfit. Canned goods were turned out that made men laugh, for canned goods on the Long Trail is a thing to dream about. “Blankets for a hotel” quoth one of the men who laughed and helped. “Half as many is too much; get rid of them. Throw away that tent, and all those dishes,—who’s going to wash them, anyway? Good Lord, do you think you’re travelling on a Pullman?”\n\nAnd so it went, the inexorable elimination of the superfluous. Mercedes cried when her clothes-bags were dumped on the ground and article after article was thrown out. She cried in general, and she cried in particular over each discarded thing. She clasped hands about knees, rocking back and forth broken-heartedly. She averred she would not go an inch, not for a dozen Charleses. She appealed to everybody and to everything, finally wiping her eyes and proceeding to cast out even articles of apparel that were imperative necessaries. And in her zeal, when she had finished with her own, she attacked the belongings of her men and went through them like a tornado.\n\nThis accomplished, the outfit, though cut in half, was still a formidable bulk. Charles and Hal went out in the evening and bought six Outside dogs. These, added to the six of the original team, and Teek and Koona, the huskies obtained at the Rink Rapids on the record trip, brought the team up to fourteen. But the Outside dogs, though practically broken in since their landing, did not amount to much. Three were short-haired pointers, one was a Newfoundland, and the other two were mongrels of indeterminate breed. They did not seem to know anything, these newcomers. Buck and his comrades looked upon them with disgust, and though he speedily taught them their places and what not to do, he could not teach them what to do. They did not take kindly to trace and trail. With the exception of the two mongrels, they were bewildered and spirit-broken by the strange savage environment in which they found themselves and by the ill treatment they had received. The two mongrels were without spirit at all; bones were the only things breakable about them.\n\nWith the newcomers hopeless and forlorn, and the old team worn out by twenty-five hundred miles of continuous trail, the outlook was anything but bright. The two men, however, were quite cheerful. And they were proud, too. They were doing the thing in style, with fourteen dogs. They had seen other sleds depart over the Pass for Dawson, or come in from Dawson, but never had they seen a sled with so many as fourteen dogs. In the nature of Arctic travel there was a reason why fourteen dogs should not drag one sled, and that was that one sled could not carry the food for fourteen dogs. But Charles and Hal did not know this. They had worked the trip out with a pencil, so much to a dog, so many dogs, so many days, Q.E.D. Mercedes looked over their shoulders and nodded comprehensively, it was all so very simple.",
       "wordCount": 1500
     },
     {
