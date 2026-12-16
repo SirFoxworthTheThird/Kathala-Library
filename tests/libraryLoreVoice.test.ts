@@ -75,7 +75,10 @@ const allStrings = parsed.flatMap(([book, world]) => {
     if (!node || typeof node !== 'object') return
     for (const [key, value] of Object.entries(node)) {
       if (typeof value === 'string') {
-        if (!path.startsWith('sceneTexts')) found.push({ where: `${book} ${path}.${key}`, text: value })
+        // Speech anchors copy the novel verbatim, including phrases like “set the example”.
+        const anchorText = /^events\[\d+\]\.speechPins\[\d+\]$/.test(path)
+          && ['quote', 'prefix', 'suffix'].includes(key)
+        if (!path.startsWith('sceneTexts') && !anchorText) found.push({ where: `${book} ${path}.${key}`, text: value })
       } else walk(value, path ? `${path}.${key}` : key)
     }
   }
