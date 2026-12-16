@@ -158,7 +158,12 @@ const routes=[
 ].map(([key,map,name,points])=>({...stamp,id:id('route',key),mapLayerId:id('map',map),name,routeType:map==='reach'?'ship':'foot',waypoints:points.map(([x,y])=>({x,y})),color:'#b18a58',notes:'Interpretive path aligned with the generated navigational plate.'}))
 
 const out={version:18,type:'world',exportedAt:now,world:{...stamp,id:W,name:'The Cold Choir',description:'Across three eras, wardens, archivists and salvagers inherit a generation ship’s sleepers, its unfinished count, and the Key that can reach them.',coverImageId:worldImage.id,theme:'theme-scifi',readingMode:true,continuityStaleThreshold:5,wordTarget:countWords(narrativeText),calendar:{startYear:0,yearSuffix:' AL',months:[{name:'Shipyear',days:365}]}},chapters,events,sceneTexts,timelines,mapLayers,locationMarkers,characters,items,characterSnapshots,itemPlacements,blobs,relationships,relationshipSnapshots:[],plotThreads,motifs,loreCategories,lorePages,knowledgeFacts,knowledgeReveals:[],factions,factionMemberships,characterGoals,mapRoutes:routes,characterMovements:[],continuitySuppressions:[],crossTimelineArtifacts:[],factionRelationships:[],itemSnapshots:[],locationSnapshots:[],mapAnnotations:[],mapRegionSnapshots:[],mapRegions:[],sceneRevisions:[],timelineRelationships:[],travelModes:[],writingLogs:[]}
+// Anchor the reviewed lines only after the scene cast is final.
+const speechPins=JSON.parse(fs.readFileSync(new URL('./speech-pins.json',import.meta.url),'utf8'))
+for(const event of events){
+ if(speechPins[event.id]) event.speechPins=speechPins[event.id]
+}
 const reconstructed=sceneTexts.map(s=>s.text).join('\n\n')
 if(normalize(reconstructed)!==normalize(narrativeText))throw Error('Scene text does not reconstruct retained narrative')
-const dest=new URL('../../library/the-cold-choir.pwk',import.meta.url);fs.writeFileSync(dest,JSON.stringify(out))
+const dest=new URL('../../library/the-cold-choir.pwk',import.meta.url);fs.writeFileSync(dest,JSON.stringify(out)+'\n')
 const bytes=fs.readFileSync(dest);console.log(JSON.stringify({chapters:chapters.length,events:events.length,words:countWords(reconstructed),timelines:timelines.length,characters:characters.length,snapshots:characterSnapshots.length,locations:locationMarkers.length,maps:mapLayers.length,items:items.length,bytes:bytes.length,sha256:crypto.createHash('sha256').update(bytes).digest('hex')},null,2))

@@ -16,11 +16,11 @@ export const splits={
   {end:29,title:"Lund's Arithmetic",loc:'forward-hold',cast:['ilse','kesh','bram','tamsin','hollin','lund'],description:'The ship council confronts Lund’s landfall mass and air budgets, and Ilse rejects any calculation that spends the four thousand sleepers.',tension:4},
   {title:'The Mass Audit',loc:'forward-hold',cast:['ilse','bram','hollin'],description:'After the council disperses, Ilse overhears Hollin ordering Bram to account for everything aft of frame six hundred.',tension:3}],
  10:[
-  {end:19,title:'The Delegation',loc:'warden-residence',cast:['neve','jory','rhee','warden'],description:'Neve records the Union talks as the Warden refuses clean ice and both she and Captain Rhee notice his hand close around the Key.',tension:4},
+  {end:19,title:'The Delegation',loc:'warden-residence',cast:['neve','jory','rhee','warden','delegate'],description:'Neve records the Union talks as the Warden refuses clean ice and both she and Captain Rhee notice his hand close around the Key.',tension:4},
   {title:'Why Give Up Water?',loc:'warden-residence',cast:['neve','jory'],description:'In the corridor after negotiations, Jory asks Neve why the Compact would sacrifice water to preserve a law about ice.',tension:3}],
  13:[
   {end:16,title:'Hollin at the Hatch',loc:'deck-nine',cast:['ilse','hollin'],description:'Hollin admits Ilse to the secured cold rows under guard, revealing that command has taken control of the Deck Nine hatch.',tension:3},
-  {title:'The Clamp Audit',loc:'deck-nine',cast:['ilse','hollin'],description:'Below the cold rows, Ilse finds engineers testing whether the sleeper drum can be cut loose and refuses to surrender the Key.',tension:4}],
+  {title:'The Clamp Audit',loc:'deck-nine',cast:['ilse','hollin','ferro'],description:'Below the cold rows, Ilse finds engineers testing whether the sleeper drum can be cut loose and refuses to surrender the Key.',tension:4}],
  15:[
   {end:13,title:'Investiture',loc:'hall',cast:['neve','warden'],description:'Neve watches the Warden keep the old vigil and recognizes the Key as a working tool marked by earlier hands.',tension:3},
   {end:14,title:'Rhee at the Vigil',loc:'hall',cast:['neve','warden','rhee'],description:'Captain Rhee quietly enters the Hall, studies the Key for a quarter of an hour, and leaves without speaking.',tension:3},
@@ -31,11 +31,11 @@ export const splits={
   {end:20,title:'The Count Becomes Twenty-One',loc:'shaft-twelve',cast:['rhee'],description:'Rhee dismisses her marines and helps the miners carry the dead child back toward Gallows Town.',tension:5},
   {title:'All Necessary Force',loc:'obedient',cast:['rhee'],description:'Alone aboard the Obedient, Rhee writes an exact report and recognizes that the sealed order protected the Interdict at any human cost.',tension:4}],
  29:[
-  {end:9,title:'Gallows Town',loc:'gallows',cast:['osh','kit','saba','corso'],description:'The Pelican lands at abandoned Gallows Town, and Osh gives Kit two hours to visit the place her family left behind.',tension:3},
+  {end:9,title:'Gallows Town',loc:'gallows',cast:['osh','kit','saba','corso','observer'],description:'The Pelican lands at abandoned Gallows Town, and Osh gives Kit two hours to visit the place her family left behind.',tension:3},
   {end:21,title:'The Union Hall',loc:'gallows',cast:['kit','saba'],description:'Kit leads Saba through the dead town to the Union memorial and explains why elapsed centuries cannot end the count.',tension:4},
   {title:'Keep the Count',loc:'gallows',cast:['kit','saba'],description:'On the walk back, Kit translates the repeated Kin inscription that reduces the town’s surviving instruction to four words.',tension:3}],
  35:[
-  {end:14,title:'Thieves',loc:'interdict-field',cast:['osh','kit','saba','corso','fane'],description:'The drill finds a locked hull beneath the ice, and Fane arrives with armed guards and the Key needed to open it.',tension:4},
+  {end:14,title:'Thieves',loc:'interdict-field',cast:['osh','kit','saba','corso','fane','observer'],description:'The drill finds a locked hull beneath the ice, and Fane arrives with armed guards and the Key needed to open it.',tension:4},
   {end:19,title:'The Decision to Steal',loc:'crawler',cast:['osh','kit','saba'],description:'In the dark crawler cab, the crew concludes that Fane means to kill them and agrees to take the Key before dawn.',tension:5},
   {title:'The Key Taken',loc:'interdict-field',cast:['osh','kit','saba','fane'],description:'Kit kills the lights while Osh and Saba steal the Key; rifle fire wounds Saba before the crew reaches the crawler.',tension:5}],
  38:[
@@ -43,7 +43,7 @@ export const splits={
   {end:18,title:'The Fourth Release',loc:'deck-nine',cast:['ilse'],description:'Alone in the Drop Bay, Ilse forces the final release bolt, leaves the Key for whoever comes, and straps into the pilot cell.',tension:5},
   {title:'Ninefold Descent',loc:'cold-cell',cast:['ilse'],description:'Ilse pilots the detached sleeper drum onto Ninefold, hears the compressors survive the impact, and begins her final letter.',tension:5}],
  33:[
-  {end:32,title:'Arrest',loc:'ring-b',cast:['neve','jory','calloway'],description:'In Mother Calloway’s front room, Neve entrusts Jory with the notebook before the Watch enters and takes him under an emergency order.',tension:4},
+  {end:32,title:'Arrest',loc:'ring-b',cast:['neve','jory','calloway','officer'],description:'In Mother Calloway’s front room, Neve entrusts Jory with the notebook before the Watch enters and takes him under an emergency order.',tension:4},
   {title:'After They Take Him',loc:'ring-b',cast:['neve','calloway'],description:'After Jory and the Watch leave, Neve and Mother Calloway sit with the warning that someone close to the archive betrayed the discovery.',tension:4}],
  39:[
   {end:1,title:'The Key Returned',loc:'bridge',cast:['hollin'],description:'At the first watch of Landfall Day, Hollin lays the Key on the captain’s chair and leaves the bridge without speaking.',tension:4},
@@ -56,8 +56,8 @@ export const splits={
  42:[
   {title:"Rhee's Choice",loc:'obedient',cast:['rhee','ansel'],description:'Rhee and Ansel sound the ice, confirm four thousand living sleepers, disobey the destruction order, and file a false firing report.',tension:5}],
  43:[
-  {end:4,title:'Shaft',loc:'shaft',cast:['osh','kit','fane'],description:'At the shaft head and ladder, Osh, Kit, and Fane descend through the buried entrance toward the cold rows.',tension:5},
-  {end:36,title:'Fane in the Cold Rows',loc:'sleeper-hold',cast:['osh','kit','fane'],description:'Inside the sleeper hold, Kit stops Fane from cutting a cold unit; his guard abandons him after his death exposes the true cargo.',tension:5},
+  {end:4,title:'Shaft',loc:'shaft',cast:['osh','kit','fane','observer'],description:'At the shaft head and ladder, Osh, Kit, and Fane descend through the buried entrance toward the cold rows.',tension:5},
+  {end:36,title:'Fane in the Cold Rows',loc:'sleeper-hold',cast:['osh','kit','fane','observer'],description:'Inside the sleeper hold, Kit stops Fane from cutting a cold unit; his guard abandons him after his death exposes the true cargo.',tension:5},
   {end:43,title:'The First Berth',loc:'sleeper-hold',cast:['osh','kit'],description:'Osh confirms Johanna Aalto’s berth survived untouched and Kit asks where the missing pilot cell lies.',tension:4},
   {title:'Toward the Pilot Cell',loc:'sleeper-hold',cast:['osh','kit'],description:'Osh and Kit cross all forty rows and descend the frozen maintenance well toward the pilot’s sealed compartment.',tension:4}],
  44:[
@@ -72,7 +72,7 @@ export const plans=[
  ['mercy','deck-nine',['ilse','tamsin'],'Ilse teaches Tamsin to hear failing machinery among the four thousand cold berths while the ship brakes toward landfall.',2],
  ['mercy','medbay',['ilse','oyelaran','kesh','tamsin'],'The dying captain entrusts Ilse with a warning about ownership, and Kesh inherits a command already constrained by arithmetic.',3],
  ['compact','hall',['neve','hal'],'Neve and Hal open the ancient Muster Roll and find generations of quartermasters checking the sleeping passengers by hand.',2],
- ['compact','spine',['neve','jory'],'A strike fills the station screens while Jory tells Neve the Roll stopped counting too early.',2],
+ ['compact','spine',['neve','jory','watchman'],'A strike fills the station screens while Jory tells Neve the Roll stopped counting too early.',2],
  ['quiet','pelican',['osh','kit'],'Osh and Kit salvage a pressurized wreck and take on a debt that leads back toward the Hulk.',3],
  ['quiet','counting-house',['osh','fane'],'Marrow Fane records Osh’s obligations and offers work whose real price he keeps for later.',3],
  ['mercy','forward-hold',['ilse','kesh','bram','tamsin','hollin'],'The ship council confronts a landfall air budget that cannot wake every sleeper, and Bram refuses the numbers as a moral answer.',4],
@@ -80,25 +80,25 @@ export const plans=[
  ['compact','conservation',['neve'],'Neve discovers a change in the Roll’s material and conceals her first doubts instead of reporting them.',2],
  ['compact','warden-residence',['neve','jory','rhee','warden'],'Formal negotiations record the Union’s demands while the Warden’s control of the room and the Key remains absolute.',3],
  ['quiet','pelican-galley',['osh','kit'],'Kit reads the inherited Names as prayer, keeping a count older than the faith that carries it.',2],
- ['quiet','hulk-spine',['osh','saba'],'Osh recruits Saba from the darkened Hulk and learns how thoroughly the old station has contracted around survival.',2],
+ ['quiet','hulk-spine',['osh','saba','kit'],'Osh recruits Saba from the darkened Hulk and learns how thoroughly the old station has contracted around survival.',2],
  ['mercy','deck-nine',['ilse','hollin'],'Hollin joins Ilse at the hatch as failures multiply across the cold rows and duty becomes triage.',3],
  ['mercy','observation',['ilse','tamsin'],'Tamsin reports what navigation has found and accepts the precise risk of the approach Ilse asks her to make.',3],
  ['compact','hall',['neve','warden'],'Neve prepares the Roll for ceremony while the Warden’s investiture makes custody appear indistinguishable from possession.',3],
- ['compact','ring-b',['neve','calloway'],'Mother Calloway gives Neve the old Kin song and its insistence that the count must continue.',2],
+ ['compact','ring-b',['neve','calloway','jory'],'Mother Calloway gives Neve the old Kin song and its insistence that the count must continue.',2],
  ['quiet','wreck',['osh','kit','saba','corso'],'The salvage crew enters dangerous wreckage to recover equipment for Fane’s expedition.',4],
  ['quiet','wreck',['osh','kit','saba'],'A surviving recorder changes what the crew believes about the history they have been hired to disturb.',4],
  ['mercy','store',['ilse','bram','tamsin'],'Ilse and Tamsin read the strongbox charter Bram has preserved and confront the ownership motive hidden inside the landfall arithmetic.',3],
  ['mercy','observation',['ilse','kesh'],'Kesh meets Ilse beneath the growing planet and reveals how command intends to spend the sleepers’ lives.',4],
  ['compact','shaft-twelve',['neve','jory'],'At the scene of the miners’ deaths, the official account and the surviving traces refuse to agree.',4],
  ['compact','archive-stair',['neve'],'Hidden orders expose the origin of an old prohibition and the purpose of the institution Neve serves.',4],
- ['quiet','counting-house',['osh','fane'],'Fane converts obligation into surety and binds the expedition to his terms.',3],
+ ['quiet','counting-house',['osh','fane','saba','kit'],'Fane converts obligation into surety and binds the expedition to his terms.',3],
  ['quiet','chapel',['osh','lio'],'Brother Lio places the Key inside a broken religious history without claiming that history can absolve its keepers.',2],
- ['mercy','store',['ilse','bram','hollin'],'Fire and vacuum consume the quartermaster’s store, and Bram dies after preserving the record of his daughter.',5],
+ ['mercy','store',['ilse','bram','hollin','sentry'],'Fire and vacuum consume the quartermaster’s store, and Bram dies after preserving the record of his daughter.',5],
  ['mercy','ducts',['ilse','tamsin'],'Tamsin takes Bram’s book through the service ducts while Ilse remains behind to keep the rows alive.',4],
  ['compact','conservation',['neve'],'Neve reads the first line that the public ritual omits and commits herself to carrying it forward.',4],
  ['compact','hal-rooms',['neve','hal'],'Hal admits enough to help Neve act, then asks her to preserve his ignorance of the remaining plan.',4],
- ['quiet','gallows',['osh','kit','saba','corso'],'At the mining town, the crew finds the strike’s aftermath and the repeated command to keep the count.',4],
- ['quiet','interdict-field',['osh','kit','saba','corso'],'The expedition crosses the ice to the prohibited field while Fane’s observer watches them begin drilling.',4],
+ ['quiet','gallows',['osh','kit','saba','corso','observer'],'At the mining town, the crew finds the strike’s aftermath and the repeated command to keep the count.',4],
+ ['quiet','interdict-field',['osh','kit','saba','corso','observer','fieldvoice'],'The expedition crosses the ice to the prohibited field while Fane’s observer watches them begin drilling.',4],
  ['mercy','archive-locker',['ilse'],'Old drawings reveal that the ship’s founding plan anticipated the same impossible choice now presented as necessity.',4],
  ['mercy','ducts',['ilse','tamsin'],'Tamsin calculates the narrow path that can preserve the sleepers if the crew accepts the cost of a single attempt.',4],
  ['compact','ring-b',['neve','jory','calloway'],'The Watch arrests Jory in Mother Calloway’s front room while the chain of omissions around the Roll closes around Neve.',4],
@@ -136,7 +136,14 @@ export const characters={
  lio:['Brother Lio','Priest on the Hulk who keeps damaged traditions and the history attached to the Key.'],
  lund:['Doctor Sefa Lund','The Mercy’s physician and keeper of the consumables model that defines the landfall crisis.'],
  ansel:['Lieutenant Ansel','A young officer aboard the Obedient whose certainty in Navy discipline changes after Shaft Twelve.'],
- ama:['Ama Okafor','A seven-year-old child asleep in Row Thirty-One, berth twelve.']
+ ama:['Ama Okafor','A seven-year-old child asleep in Row Thirty-One, berth twelve.'],
+ watchman:['Spine Watchman','A member of the Watch who challenges the early arrival of the Ninefold delegation.'],
+ delegate:['Young Delegate','A young representative of the Ice Union at the negotiations with the Warden-General.'],
+ ferro:['Ferro','A drive engineer who works with the crew at the Deck Nine clamps.'],
+ officer:['Arresting Officer','The Watch officer who reads the detention order in Mother Calloway’s rooms.'],
+ observer:['Counting House Observer','The woman sent by Fane to keep watch over the Ninefold expedition.'],
+ sentry:['Store Watch Member','A member of the ship’s watch posted outside the quartermaster’s store.'],
+ fieldvoice:['Unidentified Expedition Member','One of Fane’s people at the drill site. The account does not specify which one speaks.']
 }
 
 export const locations={
