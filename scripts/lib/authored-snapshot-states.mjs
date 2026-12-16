@@ -16,7 +16,7 @@ export const authoredStates = new Map([
 ])
 
 const reviewedStructure = new Map([
-  ['Carmilla', 'fe3213217b9d3740e3553e6074739f709d0061f40170bdf883739d597a7a183b'],
+  ['Carmilla', 'c273414d24beaeba7d7274201c30ed3e878e702284c209b280cd48888ad76a67'],
   ['The Call of Cthulhu', '8900e970f63b5ba88183b06ec24458d6f562098ea19235194f1dacb154c0a794'],
   ['The Iliad', '379ab2ed849151ac9054e0b9f0a738637c7cb29408c51c9258d563690ca17c1e'],
   ['Os Maias', 'ceb5290526a3989eaef5d6e0219abfc552830771ea668d76223222f6683bf369'],
