@@ -40,5 +40,54 @@ const mapRoutes=[['western-road','Road to Karnstein','styria',['schloss','drunst
 const itemPlacements=events.flatMap(e=>e.involvedItemIds.map((iid,i)=>({...stamp,id:id('placement',`${e.id}-${i}`),itemId:iid,eventId:e.id,locationMarkerId:e.locationMarkerId,sortKey:i,notes:`Present during “${e.title}”.`})))
 const cover=image('world','cover','art/world.webp').id
 const world={version:18,type:'world',exportedAt:now,world:{...stamp,id:W,name:'Carmilla',description:'In an isolated Styrian schloss, a lonely young woman receives a beautiful and secretive guest whose arrival unsettles memory, affection, and the boundaries of ordinary illness.',coverImageId:cover,theme:'theme-gothic',readingMode:true,continuityStaleThreshold:5,wordTarget:countWords(narrativeText),calendar:{startYear:1870,yearSuffix:'',months:[{name:'Summer',days:100}]}},mapLayers,locationMarkers,characters,items,characterSnapshots,itemPlacements,chapters,events,sceneTexts,blobs,relationships,relationshipSnapshots:[],timelines,plotThreads,motifs,loreCategories,lorePages,knowledgeFacts,knowledgeReveals,factions,factionMemberships,characterGoals,mapRoutes,characterMovements:[],continuitySuppressions:[],crossTimelineArtifacts:[],factionRelationships:[],itemSnapshots:[],locationSnapshots:[],mapAnnotations:[],mapRegionSnapshots:[],mapRegions:[],sceneRevisions:[],timelineRelationships:[],travelModes:[],writingLogs:[]}
+// Keep the published identities separate until Spielsdorf names the visitor.
+for (const event of events) event.status = 'final'
+const reveal = id('event','14-5')
+const alias = 'Mircalla, Countess Karnstein'
+const guest = characters.find(c => c.id === id('char','carmilla'))
+guest.aliases = [alias]
+guest.aliasesFrom = [{alias, eventId:reveal}]
+chapters[14].synopsis = "Spielsdorf tells how a doctor from Gratz diagnosed Bertha’s nightly visitor when ordinary medicine failed. Armed with the physician’s warning, the General hides beside Bertha’s room and sees a black shape attack her. The General’s story ends; Laura rests among the monuments while her father studies the physician’s letter, and then Carmilla comes into the chapel."
+function addSpeaker(key, name, description, extra = {}) {
+  const characterId = id('char', key)
+  characters.push({...stamp, id:characterId, name, aliases:[], description, portraitImageId:null,
+    color:null, tags:[], isAlive:true, birthDate:null, ...extra})
+  return characterId
+}
+const millarca = addSpeaker('millarca', 'Millarca', "A lovely young lady at the Grand Duke’s masked ball, whose mother calls her by the odd name of Millarca, and who is left in General Spielsdorf’s care.",
+  {revealedAs:{characterId:guest.id, eventId:reveal}})
+relationships[3].characterBId = millarca
+for (const i of [43,44,45,46,47,48,49,50,55]) {
+  const event = events[i]
+  event.involvedCharacterIds = event.involvedCharacterIds.map(c => c === guest.id ? millarca : c)
+  for (const snapshot of characterSnapshots) {
+    if (snapshot.eventId === event.id && snapshot.characterId === guest.id) snapshot.characterId = millarca
+  }
+}
+
+const keeper = addSpeaker('housekeeper','Housekeeper','A member of the household who examines the nursery bed after Laura cries out.')
+const voice = addSpeaker('warning-voice','Warning Voice','An unseen voice that speaks to Laura in a dream on behalf of her mother.')
+for (const [i,characterId] of [[2,keeper],[3,id('char','laura')],[29,voice]]) {
+  const event = events[i]
+  const j = event.involvedCharacterIds.length
+  event.involvedCharacterIds.push(characterId)
+  const location = locationMarkers.find(m => m.id === event.locationMarkerId)
+  characterSnapshots.push({...stamp,id:id('snapshot',event.id+'-'+j),characterId,eventId:event.id,isAlive:true,
+    currentLocationMarkerId:characterId === voice ? null : location.id,
+    currentMapLayerId:characterId === voice ? null : location.mapLayerId,
+    inventoryItemIds:[],inventoryNotes:'',travelModeId:null,sortKey:i+j/100})
+}
+characterSnapshots.sort((a,b) => a.sortKey-b.sortKey)
+
+// Join continuations without opening marks, and separate Laura's reply.
+for (const [i,continuations] of [[17,[23]],[19,[5,8,9]],[21,[8]],[23,[5]],[40,[6]],[43,[8,9]],[50,[5]]]) {
+  const parts = sceneTexts[i].text.split('\n\n')
+  sceneTexts[i].text = parts.map((p,j) => (j && !continuations.includes(j) ? '\n\n' : j ? ' ' : '') + p).join('')
+}
+sceneTexts[20].text = sceneTexts[20].text.replace(/shoulder\.\s+“How romantic/, 'shoulder.\n\n“How romantic')
+const pins = JSON.parse(fs.readFileSync(path.join(root,'scripts/carmilla/speech-pins.json'),'utf8'))
+for (const event of events) {
+  if (pins[event.id]) event.speechPins = pins[event.id]
+}
 repairWorldSnapshotStatuses(world)
-fs.writeFileSync(path.join(root,'library/carmilla.pwk'),JSON.stringify(world));console.log({chapters:chapters.length,events:events.length,characters:characters.length,locations:locationMarkers.length,maps:mapLayers.length,items:items.length,images:blobs.length})
+fs.writeFileSync(path.join(root,'library/carmilla.pwk'),JSON.stringify(world)+'\n');console.log({chapters:chapters.length,events:events.length,characters:characters.length,locations:locationMarkers.length,maps:mapLayers.length,items:items.length,images:blobs.length})
