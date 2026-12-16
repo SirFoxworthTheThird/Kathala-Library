@@ -32,8 +32,24 @@ for(const fact of d.knowledgeFacts){assert.ok(eventIds.has(fact.readerLearnsAtEv
 for(const b of d.blobs)assert.ok(fs.existsSync(path.join(root,b.url)),`missing ${b.url}`)
 assert.deepEqual(d.timelines.map(x=>x.dayOffset),[-60.75,311*365-24,742*365]);for(const timeline of d.timelines){const seq=d.events.filter(e=>e.timelineId===timeline.id).map(e=>e.inWorldTime);assert.deepEqual(seq,[...seq].sort((a,b)=>a-b));let previous=null;for(const e of d.events.filter(e=>e.timelineId===timeline.id)){assert.equal(e.travelDays,previous===null?0:e.inWorldTime-previous,`${e.title}: chronology delta`);previous=e.inWorldTime}}
 const cast=(title)=>d.events.find(e=>e.title===title).involvedCharacterIds
-assert.ok(cast('Strongbox').includes('cold-choir-char-tamsin'));assert.deepEqual(new Set(cast('Arrest')),new Set(['cold-choir-char-neve','cold-choir-char-jory','cold-choir-char-calloway']));assert.deepEqual(new Set(cast('The Warden')),new Set(['cold-choir-char-tamsin','cold-choir-char-kesh']));assert.ok(cast("Rhee's Choice").includes('cold-choir-char-ansel'));assert.ok(cast('Rhee at the Vigil').includes('cold-choir-char-rhee'));assert.ok(cast('The Broadcast').includes('cold-choir-char-calloway'));assert.equal(d.events.find(e=>e.title==='The Hatch Opens').timelineId,'cold-choir-timeline-quiet');assert.equal(d.events.find(e=>e.title==='Row Thirty-One').locationMarkerId,'cold-choir-loc-row-thirty-one')
+assert.ok(cast('Strongbox').includes('cold-choir-char-tamsin'));assert.deepEqual(new Set(cast('Arrest')),new Set(['cold-choir-char-neve','cold-choir-char-jory','cold-choir-char-calloway','cold-choir-char-officer']));assert.deepEqual(new Set(cast('The Warden')),new Set(['cold-choir-char-tamsin','cold-choir-char-kesh']));assert.ok(cast("Rhee's Choice").includes('cold-choir-char-ansel'));assert.ok(cast('Rhee at the Vigil').includes('cold-choir-char-rhee'));assert.ok(cast('The Broadcast').includes('cold-choir-char-calloway'));assert.equal(d.events.find(e=>e.title==='The Hatch Opens').timelineId,'cold-choir-timeline-quiet');assert.equal(d.events.find(e=>e.title==='Row Thirty-One').locationMarkerId,'cold-choir-loc-row-thirty-one')
 validateCorrections(d)
+const reviewed=JSON.parse(fs.readFileSync(path.join(here,'speech-pins.json'),'utf8'))
+assert.deepEqual(Object.fromEntries(d.events.filter(e=>e.speechPins).map(e=>[e.id,e.speechPins])),reviewed)
+const pins=Object.values(reviewed).flat()
+assert.equal(pins.length,627)
+assert.equal(new Set(pins.map(p=>p.id)).size,pins.length)
+assert.equal(pins.filter(p=>p.speakerId===null).length,2)
+// Broadcasts and radio replies are heard from outside the scene.
+const remote=new Map([['News from Ninefold','warden'],['Burn','hollin'],['Fane in the Cold Rows','saba']])
+for(const e of d.events)for(const pin of e.speechPins??[]){
+ const speaker=pin.speakerId
+ if(speaker===null)continue
+ assert.ok(charIds.has(speaker),pin.id)
+ if(e.involvedCharacterIds.includes(speaker))continue
+ assert.equal(speaker,'cold-choir-char-'+remote.get(e.title),pin.id)
+ assert.ok(e.mentionedCharacterIds.includes(speaker),pin.id)
+}
 const manifest=JSON.parse(fs.readFileSync(path.join(here,'ARTWORK_MANIFEST.json'),'utf8'));assert.equal(manifest.total,74);assert.deepEqual(manifest.counts,{character:21,faction:6,item:9,location:33,map:4,world:1});assert.equal(d.blobs.length,74);for(const a of manifest.assets){const p=path.join(root,a.path),b=fs.readFileSync(p);assert.equal(b.length,a.bytes,`${a.id}: byte count`);assert.equal(crypto.createHash('sha256').update(b).digest('hex'),a.sha256,`${a.id}: hash`);assert.equal(webpDimensions(b)[0],a.width);assert.equal(webpDimensions(b)[1],a.height);assert.ok(a.prompt.length>100);assert.ok(['exact session prompt','reconstructed production brief'].includes(a.promptRecordType));assert.ok(a.sourceOutput||a.sourceOutputStatus==='original output identifier not retained');assert.match(a.review,/Accepted/)}
-const catalogue=JSON.parse(fs.readFileSync(path.join(root,'library/index.json'),'utf8')).entries.find(x=>x.id==='the-cold-choir');assert.ok(catalogue);assert.equal(catalogue.author,'Solomon Darko');assert.equal(catalogue.dataBytes,bytes.length);assert.equal(catalogue.notice.includes('Copyright © 2026 Solomon Darko'),true)
+const catalogue=JSON.parse(fs.readFileSync(path.join(root,'library/index.json'),'utf8')).entries.find(x=>x.id==='the-cold-choir');assert.ok(catalogue);assert.equal(catalogue.counts.characters,d.characters.length);assert.equal(catalogue.author,'Solomon Darko');assert.equal(catalogue.dataBytes,bytes.length);assert.equal(catalogue.notice.includes('Copyright © 2026 Solomon Darko'),true)
 console.log(`PASS: The Cold Choir — ${d.chapters.length} chapters, ${d.events.length} scenes, ${countWords(narrativeText).toLocaleString()} words, ${d.characters.length} characters, ${d.characterSnapshots.length} snapshots, ${d.locationMarkers.length} locations, ${d.mapLayers.length} maps, ${d.items.length} items, ${bytes.length.toLocaleString()} bytes, SHA-256 ${crypto.createHash('sha256').update(bytes).digest('hex')}.`)
