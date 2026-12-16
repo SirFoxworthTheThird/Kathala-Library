@@ -39,11 +39,20 @@ describe('The Cold Choir reading edition',()=>{
    expect(e.involvedCharacterIds.some((id:string)=>e.mentionedCharacterIds.includes(id))).toBe(false)
   }
   expect(event('Strongbox').involvedCharacterIds).toContain('cold-choir-char-tamsin')
-  expect(new Set(event('Arrest').involvedCharacterIds)).toEqual(new Set(['cold-choir-char-neve','cold-choir-char-jory','cold-choir-char-calloway']))
+  expect(new Set(event('Arrest').involvedCharacterIds)).toEqual(new Set(['cold-choir-char-neve','cold-choir-char-jory','cold-choir-char-calloway','cold-choir-char-officer']))
   expect(new Set(event('The Warden').involvedCharacterIds)).toEqual(new Set(['cold-choir-char-tamsin','cold-choir-char-kesh']))
   expect(event("Rhee's Choice").involvedCharacterIds).toContain('cold-choir-char-ansel')
   expect(event('Rhee at the Vigil').involvedCharacterIds).toContain('cold-choir-char-rhee')
   expect(event('The Broadcast').involvedCharacterIds).toContain('cold-choir-char-calloway')
+ })
+ it('attributes the arrest in person and keeps broadcasts and radio replies remote',()=>{
+  const speaks=(title:string,key:string)=>event(title).speechPins.some((pin:any)=>pin.speakerId==='cold-choir-char-'+key)
+  expect(speaks('Arrest','officer')).toBe(true)
+  for(const [title,key] of [['News from Ninefold','warden'],['Burn','hollin'],['Fane in the Cold Rows','saba']]){
+   expect(speaks(title,key)).toBe(true)
+   expect(event(title).mentionedCharacterIds).toContain('cold-choir-char-'+key)
+   expect(event(title).involvedCharacterIds).not.toContain('cold-choir-char-'+key)
+  }
  })
  it('records sleeping Ama before her awakening',()=>{
   const ama='cold-choir-char-ama'
