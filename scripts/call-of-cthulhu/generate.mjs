@@ -18,7 +18,7 @@ const blobs=[]
 function image(kind,key,path){const url=`library/call-of-cthulhu/${path??`art/${kind}/${key}.webp`}`,disk=new URL(`../../${url}`,import.meta.url);if(!fs.existsSync(disk))throw Error(`Missing ${url}`);const b=fs.readFileSync(disk);const imageId=id('image',`${kind}-${key}`);blobs.push({...stamp,id:imageId,mimeType:'image/webp',url});return{id:imageId,width:webpWidth(b),height:webpHeight(b)}}
 const mapLayers=maps.map(([key,parent,name,description],i)=>{const a=image('map',key,`maps/${key}.webp`);return{...stamp,id:id('map',key),name,description,parentMapId:parent?id('map',parent):null,imageId:a.id,imageWidth:a.width,imageHeight:a.height,scalePixelsPerUnit:null,scaleUnit:null,levelGroupId:null,levelIndex:i,levelLabel:null}})
 const locationMarkers=locations.map(([key,map,name,description,link])=>({...stamp,id:id('loc',key),name,description,mapLayerId:id('map',map),linkedMapLayerId:link?id('map',link):null,x:coords[key][0],y:coords[key][1],iconType:link?'building':'landmark',imageId:image('locations',key).id,tags:[],factionId:null}))
-const characters=characterDefs.map(([key,name,aliases,description,color])=>({...stamp,id:id('char',key),name,aliases,description,color,portraitImageId:image('characters',key).id,isAlive:!['angell','johansen','briden'].includes(key),birthDate:null,tags:[]}))
+const characters=characterDefs.map(([key,name,aliases,description,color,hasPortrait=true])=>({...stamp,id:id('char',key),name,aliases,description,color,portraitImageId:hasPortrait?image('characters',key).id:undefined,isAlive:!['angell','johansen','briden'].includes(key),birthDate:null,tags:[]}))
 const items=itemDefs.map(([key,name,description,iconType])=>({...stamp,id:id('item',key),name,description,iconType,imageId:image('items',key).id,tags:[]}))
 const chapters=[],events=[],sceneTexts=[],characterSnapshots=[],itemPlacements=[];let order=0,prev=0
 const aliveAt=(key,c,e)=>key==='angell'?c===1&&e<4:key==='briden'?!(c===3&&e===4):key==='johansen'?true:true
@@ -27,7 +27,7 @@ for(let ci=0;ci<3;ci++){
  chapters.push({...stamp,id:chapterId,timelineId:T,number:ci+1,title:s.title,synopsis:plan.map(e=>e.description).join(' '),notes:`Authorial division: ${s.sourceHeading}`,wordGoal:countWords(s.text)})
  for(let ei=0;ei<4;ei++){const e=plan[ei],eventId=id('event',`${ci+1}-${ei+1}`),day=ci*4+ei,loc=locationMarkers.find(x=>x.id===id('loc',e.location));
   const threadKeys=[ci===0?'papers':'',ci===1?'cult':'',ci===2?'sea':'',ci>0||ei>0?'correlation':''].filter(Boolean),motifKeys=[/dream|fever/i.test(e.title+e.description)?'dreams':'',/idol|relief|clay|stone|portal/i.test(e.title+e.description)?'images':'',/paper|notes|testimony|manuscript|clipping/i.test(e.title+e.description)?'documents':'',/sea|yacht|island|R’lyeh/i.test(e.title+e.description)?'sea':''].filter(Boolean)
-  events.push({...stamp,id:eventId,chapterId,timelineId:T,title:e.title,description:e.description,locationMarkerId:loc.id,involvedCharacterIds:e.cast.map(k=>id('char',k)),mentionedCharacterIds:[],involvedItemIds:e.items.map(k=>id('item',k)),threadIds:threadKeys.map(k=>id('thread',k)),motifIds:motifKeys.map(k=>id('motif',k)),sortOrder:order++,travelDays:day-prev,inWorldTime:day,tension:e.tension,tags:[],structureBeat:null,status:'complete',povCharacterId:id('char',ci===2&&ei>1?'johansen':'thurston'),isFlashback:ci===1||ci===2&&ei>1});prev=day
+  events.push({...stamp,id:eventId,chapterId,timelineId:T,title:e.title,description:e.description,locationMarkerId:loc.id,involvedCharacterIds:e.cast.map(k=>id('char',k)),mentionedCharacterIds:[],involvedItemIds:e.items.map(k=>id('item',k)),threadIds:threadKeys.map(k=>id('thread',k)),motifIds:motifKeys.map(k=>id('motif',k)),sortOrder:order++,travelDays:day-prev,inWorldTime:day,tension:e.tension,tags:[],structureBeat:null,status:'final',povCharacterId:id('char',ci===2&&ei>1?'johansen':'thurston'),isFlashback:ci===1||ci===2&&ei>1});prev=day
   const text=paras.slice(e.cut,plan[ei+1]?.cut??paras.length).join('\n\n');sceneTexts.push({...stamp,id:id('scene',`${ci+1}-${ei+1}`),eventId,text,wordCount:countWords(text)})
   e.cast.forEach((key,i)=>characterSnapshots.push({...stamp,id:id('snapshot',`${ci+1}-${ei+1}-${key}`),characterId:id('char',key),eventId,isAlive:aliveAt(key,ci+1,ei+1),currentLocationMarkerId:loc.id,currentMapLayerId:loc.mapLayerId,inventoryItemIds:e.items.filter((_,n)=>n===i).map(k=>id('item',k)),inventoryNotes:'',travelModeId:null,sortKey:ci+1+(ei+1)/10,statusNotes:`${characterDefs.find(x=>x[0]===key)[1]} ${status(key,e.title,i)}.`}))
   e.items.forEach((key,i)=>itemPlacements.push({...stamp,id:id('placement',`${ci+1}-${ei+1}-${key}`),itemId:id('item',key),eventId,locationMarkerId:loc.id,sortKey:i,notes:`Present during “${e.title}”.`}))
@@ -73,6 +73,19 @@ const mapRoutes=routeDefs.map(([k,name,map,points,routeType])=>({...stamp,id:id(
 const cover=image('world','cover','art/world.webp').id
 const world={version:18,type:'world',exportedAt:now,world:{...stamp,id:W,name:'The Call of Cthulhu',description:'Inherited papers draw a skeptical Boston scholar into a network of dreams, artifacts, police testimony, and maritime records whose fragments point beyond familiar history and geography.',coverImageId:cover,theme:'theme-horror',readingMode:true,continuityStaleThreshold:5,wordTarget:countWords(narrativeText),calendar:{startYear:1925,yearSuffix:'',months:[{name:'January',days:31},{name:'February',days:28},{name:'March',days:31},{name:'April',days:30},{name:'May',days:31},{name:'June',days:30},{name:'July',days:31},{name:'August',days:31},{name:'September',days:30},{name:'October',days:31},{name:'November',days:30},{name:'December',days:31}]}},mapLayers,locationMarkers,characters,items,characterSnapshots,itemPlacements,chapters,events,sceneTexts,blobs,relationships,relationshipSnapshots,timelines,plotThreads,motifs,loreCategories,lorePages,knowledgeFacts,knowledgeReveals,factions,factionMemberships,characterGoals,mapRoutes,characterMovements:[],continuitySuppressions:[],crossTimelineArtifacts:[],factionRelationships:[],itemSnapshots:[],locationSnapshots:[],mapAnnotations:[],mapRegionSnapshots:[],mapRegions:[],sceneRevisions:[],timelineRelationships:[],travelModes:[],writingLogs:[]}
 if(normalize(sceneTexts.map(s=>s.text).join('\n\n'))!==normalize(narrativeText))throw Error('Scene reconstruction failed')
+const pins = JSON.parse(fs.readFileSync(new URL('./speech-pins.json', import.meta.url), 'utf8'))
+for (const [eventId, speechPins] of Object.entries(pins)) {
+  const event = events.find(e => e.id === eventId)
+  if (!event) throw Error('Unknown speech scene ' + eventId)
+  event.speechPins = speechPins
+  for (const {speakerId} of speechPins) {
+    if (!speakerId) continue
+    if (!characters.some(c => c.id === speakerId)) throw Error('Unknown speaker ' + speakerId)
+    if (!event.involvedCharacterIds.includes(speakerId) && !event.mentionedCharacterIds.includes(speakerId)) {
+      event.mentionedCharacterIds.push(speakerId)
+    }
+  }
+}
 repairWorldSnapshotStatuses(world)
-fs.writeFileSync(new URL('../../library/call-of-cthulhu.pwk',import.meta.url),JSON.stringify(world))
+fs.writeFileSync(new URL('../../library/call-of-cthulhu.pwk',import.meta.url),JSON.stringify(world)+'\n')
 console.log(JSON.stringify({chapters:chapters.length,events:events.length,words:countWords(narrativeText),characters:characters.length,locations:locationMarkers.length,maps:mapLayers.length,items:items.length,images:blobs.length},null,2))

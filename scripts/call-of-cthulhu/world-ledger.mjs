@@ -41,6 +41,8 @@ export const characters = [
  ['briden','Briden',[],'An American sailor and the last companion left beside Johansen aboard the Alert.','#6b675b'],
  ['cthulhu','Cthulhu',[],'The name attached to a monstrous figure represented in clay and dark stone.','#40594e'],
  ['swanson','Captain Collins',[],'The officer who leads the police party through the Louisiana swamp.','#665d50'],
+ ["ritual-chanters","Ritual chanters",[],"The voices heard in the rites that Webb and Legrasse compare from their separate investigations.","#526962",false],
+ ["louisiana-prisoners","Louisiana prisoners",[],"The captured celebrants who tell Legrasse what their elders taught them about the chant.","#526962",false],
 ]
 
 export const items = [
