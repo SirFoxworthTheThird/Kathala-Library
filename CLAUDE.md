@@ -26,6 +26,7 @@ library/                 published as-is; this is what the app fetches
   <book>.pwb             its images, for the four books that embed them
   <book>/art|maps/       artwork the world links by relative path
   index.json             the catalogue — generated, not hand-written
+scripts/book-pages.mjs   a page per readable book, for search, built at deploy
 contract/app.ts          the parts of Kathala a world must agree with
 tests/                   the authoring rules, as tests
 docs/AUTHORING.md        the EX-* rules in prose
@@ -37,6 +38,19 @@ paths — `library/<book>/art/x.png` — so the folder name is part of every ima
 URL in every world. Renaming or restructuring it means rewriting those paths
 inside the `.pwk` files: 309 of them in *Journey to the West* alone. Left alone,
 it costs nothing.
+
+## The book pages
+
+`node scripts/stage-site.mjs` (the deploy) also writes `books/`: a page per book
+with prose, an index and a sitemap. kathala.net shows them at `/books/` by a
+rewrite in the app's `public/_redirects`, and each names its kathala.net address
+as canonical. They are generated, never committed.
+
+They keep the reader's promise, so a page carries the catalogue's own words and
+the people and places of the opening chapter only, by the names the book uses
+by then — never a description, a chapter title or a later name. The reasons,
+book by book, are at the top of the script; `tests/bookPages.test.ts` holds
+them.
 
 ## The one copy
 

@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import {fileURLToPath} from 'node:url'
+import {buildBookPages} from './book-pages.mjs'
 
 // library/ remains the authoritative source. Only the generated deployment
 // surface is copied: its library/ prefix keeps every existing image URL valid.
@@ -19,5 +20,9 @@ export function stageSite(root) {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  console.log(`stage-site: ${stageSite(fileURLToPath(new URL('../', import.meta.url)))}`)
+  const root = fileURLToPath(new URL('../', import.meta.url))
+  const output = stageSite(root)
+  // The book pages, for search: generated from the worlds, never kept in the repository (scripts/book-pages.mjs).
+  const pages = buildBookPages(root, output)
+  console.log(`stage-site: ${output}, with ${pages} book pages`)
 }
